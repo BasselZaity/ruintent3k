@@ -1,0 +1,162 @@
+[
+  {
+    "alpha": 0.05,
+    "nominal_coverage_%": 95.0,
+    "empirical_coverage_%": 95.56,
+    "q_hat": 0.0085,
+    "tau_equiv": 0.9915,
+    "avg_prediction_set_size": 0.967,
+    "escalation_rate_%": 13.89,
+    "escalation_empty_set_%": 3.33,
+    "escalation_multi_%": 0.0,
+    "escalation_oos_in_set_%": 10.56,
+    "f1_all_weighted_%": 98.14,
+    "f1_direct_weighted_%": 98.71,
+    "oos_recovery": {
+      "generated": {
+        "n": 60,
+        "escalated": 58,
+        "escalation_rate_%": 96.7,
+        "oos_in_set_%": 93.3,
+        "empty_set_%": 3.3,
+        "multi_class_%": 0.0
+      },
+      "reddit": {
+        "n": 60,
+        "escalated": 58,
+        "escalation_rate_%": 96.7,
+        "oos_in_set_%": 48.3,
+        "empty_set_%": 48.3,
+        "multi_class_%": 0.0
+      },
+      "adversarial": {
+        "n": 60,
+        "escalated": 50,
+        "escalation_rate_%": 83.3,
+        "oos_in_set_%": 13.3,
+        "empty_set_%": 70.0,
+        "multi_class_%": 0.0
+      }
+    }
+  },
+  {
+    "alpha": 0.1,
+    "nominal_coverage_%": 90.0,
+    "empirical_coverage_%": 92.78,
+    "q_hat": 0.0016,
+    "tau_equiv": 0.9984,
+    "avg_prediction_set_size": 0.937,
+    "escalation_rate_%": 15.93,
+    "escalation_empty_set_%": 6.3,
+    "escalation_multi_%": 0.0,
+    "escalation_oos_in_set_%": 9.63,
+    "f1_all_weighted_%": 98.14,
+    "f1_direct_weighted_%": 98.9,
+    "oos_recovery": {
+      "generated": {
+        "n": 60,
+        "escalated": 58,
+        "escalation_rate_%": 96.7,
+        "oos_in_set_%": 85.0,
+        "empty_set_%": 11.7,
+        "multi_class_%": 0.0
+      },
+      "reddit": {
+        "n": 60,
+        "escalated": 59,
+        "escalation_rate_%": 98.3,
+        "oos_in_set_%": 33.3,
+        "empty_set_%": 65.0,
+        "multi_class_%": 0.0
+      },
+      "adversarial": {
+        "n": 60,
+        "escalated": 53,
+        "escalation_rate_%": 88.3,
+        "oos_in_set_%": 6.7,
+        "empty_set_%": 81.7,
+        "multi_class_%": 0.0
+      }
+    }
+  },
+  {
+    "alpha": 0.15,
+    "nominal_coverage_%": 85.0,
+    "empirical_coverage_%": 88.52,
+    "q_hat": 0.0007,
+    "tau_equiv": 0.9993,
+    "avg_prediction_set_size": 0.891,
+    "escalation_rate_%": 20.0,
+    "escalation_empty_set_%": 10.93,
+    "escalation_multi_%": 0.0,
+    "escalation_oos_in_set_%": 9.07,
+    "f1_all_weighted_%": 98.14,
+    "f1_direct_weighted_%": 99.08,
+    "oos_recovery": {
+      "generated": {
+        "n": 60,
+        "escalated": 58,
+        "escalation_rate_%": 96.7,
+        "oos_in_set_%": 81.7,
+        "empty_set_%": 15.0,
+        "multi_class_%": 0.0
+      },
+      "reddit": {
+        "n": 60,
+        "escalated": 59,
+        "escalation_rate_%": 98.3,
+        "oos_in_set_%": 26.7,
+        "empty_set_%": 71.7,
+        "multi_class_%": 0.0
+      },
+      "adversarial": {
+        "n": 60,
+        "escalated": 56,
+        "escalation_rate_%": 93.3,
+        "oos_in_set_%": 5.0,
+        "empty_set_%": 88.3,
+        "multi_class_%": 0.0
+      }
+    }
+  },
+  {
+    "alpha": 0.2,
+    "nominal_coverage_%": 80.0,
+    "empirical_coverage_%": 85.93,
+    "q_hat": 0.0004,
+    "tau_equiv": 0.9996,
+    "avg_prediction_set_size": 0.865,
+    "escalation_rate_%": 22.41,
+    "escalation_empty_set_%": 13.52,
+    "escalation_multi_%": 0.0,
+    "escalation_oos_in_set_%": 8.89,
+    "f1_all_weighted_%": 98.14,
+    "f1_direct_weighted_%": 99.05,
+    "oos_recovery": {
+      "generated": {
+        "n": 60,
+        "escalated": 58,
+        "escalation_rate_%": 96.7,
+        "oos_in_set_%": 80.0,
+        "empty_set_%": 16.7,
+        "multi_class_%": 0.0
+      },
+      "reddit": {
+        "n": 60,
+        "escalated": 60,
+        "escalation_rate_%": 100.0,
+        "oos_in_set_%": 16.7,
+        "empty_set_%": 83.3,
+        "multi_class_%": 0.0
+      },
+      "adversarial": {
+        "n": 60,
+        "escalated": 58,
+        "escalation_rate_%": 96.7,
+        "oos_in_set_%": 3.3,
+        "empty_set_%": 93.3,
+        "multi_class_%": 0.0
+      }
+    }
+  }
+]

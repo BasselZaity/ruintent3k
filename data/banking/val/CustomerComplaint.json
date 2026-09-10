@@ -1,0 +1,102 @@
+[
+  {
+    "text": "можно обещанный кэшбэк не начислен",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хочу пожаловаться на обслуживание",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно неправильно списали комиссию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как ошибочно заблокировали карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не пришло уведомление о платеже",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хочу написать официальную жалобу",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "операция не прошла но деньги списаны пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно интернет-банк не открывается",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как пришёл не тот товар",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как ошибка при оплате картой онлайн",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно посылка пришла вскрытой",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "пришла СМС о списании которого не делал пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "услуга подключена без моего согласия пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно ошибочно заблокировали карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сайт не принимает мой промокод",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хочу написать официальную жалобу пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как обещанный кэшбэк не начислен",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "неправильно списали комиссию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как хочу написать официальную жалобу",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "банкомат сломан деньги не выдаёт",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно деньги не дошли до получателя",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "посылка пришла вскрытой",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно не пришло уведомление о платеже",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сроки нарушены никто не отвечает пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не могу дозвониться в поддержку",
+    "label": "CustomerComplaint"
+  }
+]

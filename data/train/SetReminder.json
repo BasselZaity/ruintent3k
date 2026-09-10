@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "Установи будильник на 7:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о лекции в четверг",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о задаче в 10:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о встрече к 14",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник в 8 часов",
+    "label": "SetReminder"
+  },
+  {
+    "text": "установи напоминание на завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание на понедельник",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на вечер",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на завтра в 08:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни позвонить маме через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о задаче в 14:45",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Уведоми меня через 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи таймер через 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник через 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни через 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне про уборку в комнате",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о звонке другу в 14",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на завтра в 7",
+    "label": "SetReminder"
+  },
+  {
+    "text": "поставь будильник на 12:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание через 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Запомни: нужно звонить маме",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о документах в 16",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи таймер на 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "поставь будильник на следующий понедельник",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о докладе",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о лекции в 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о звонке через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Разбуди меня через 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на понедельник",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи таймер на 2 часа до встречи",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече в 19:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о звонке другу в 16:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о звонке в 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне проверить почту в 9 вечера",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на послезавтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 18:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече через 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 20:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи сигнал на 18:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "поставь будильник на 6 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание в 22:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 10 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече в 5",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о задаче в 9",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о дне рождения в 20:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "поставь напоминание на встречу в понедельник",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Дай напоминание через 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о дне рождения в августе",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Уведоми меня через 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "включи таймер на 5 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о звонке в 19:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 23:45",
+    "label": "SetReminder"
+  },
+  {
+    "text": "разбуди меня в половину восьмого",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой таймер на 15 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь таймер до обеда",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 6 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи таймер до 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о задаче",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о лекции в 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни проверить почту в 10:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече с другом в 20:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о прогулке в парке",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о платеже в пятницу",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник в 6 утра завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой напоминание на 10 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне через 5 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи напоминание о пробежке в 7:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник в пятницу в 13:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни через 15 минут о звонке",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о тренировке в 19:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "напомни мне позвонить маме в шесть вечера",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай напоминание о лекции",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 7 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 8:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече в 11:45",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "напомни выпить таблетки через час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 10 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 22:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание на 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "установи ежедневное напоминание на восемь утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник в 6 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай таймер на 5 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник к вечеру",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 14:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "напомни мне о встрече в 17:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о дедлайне в 22:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Ставь таймер до 15 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник в 14:00 сегодня",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о покупках в 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о тренировке в 07:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи таймер до обеда",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник к 6 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне про встречу с друзьями",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание через 3 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на завтра в 8",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о задаче к 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи сигнал на 20:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "напомни мне про собрание завтра в десять",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Заведи будильник на завтрашний день",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о покупке в 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 7 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о покупках в магазине",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь таймер на 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание к 21:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "включи таймер на 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи таймер на 30 секунд",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече завтра в 10",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 21:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Вставь напоминание на завтра в 8:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "включи будильник на 8 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи напоминание о звонке в 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о лекции в 9:15",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой будильник на полночь",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай напоминание о звонке маме",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о обеде в 13",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Вставь будильник на 22:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о задаче в 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание на 23:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи таймер до обеда",
+    "label": "SetReminder"
+  },
+  {
+    "text": "установи таймер на двадцать минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Заведи будильник на 7:45",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в пятницу в 17",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни проверить почту через час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "включи таймер на 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи напоминание на завтра в 8",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о лекции в 19:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой таймер на 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание через 2 дня",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Создай напоминание на завтрашний день",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой будильник на 08:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 21:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни проверить батарею телефона",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи сигнал через 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи таймер на 45 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече с клиентом",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Создай напоминание о прогулке",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Создай напоминание о кофе",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи напоминание через 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о медитации в 07:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Разбуди меня в полночь",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи напоминание на завтра в 10",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне через 15 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи напоминание на 23:00 сегодня",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь таймер на 40 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Ставь будильник на 7 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Ставь напоминание на 16:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Разбуди меня в 8 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "поставь будильник на 7 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "установи таймер на 15 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи таймер на 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о звонке в 19:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь таймер на 15 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 22:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание на 2 дня",
+    "label": "SetReminder"
+  },
+  {
+    "text": "поставь таймер на полчаса",
+    "label": "SetReminder"
+  },
+  {
+    "text": "установи напоминание на 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь таймер на 5 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "напомни мне о дне рождения в 20:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече в 16:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай напоминание на вечер",
+    "label": "SetReminder"
+  },
+  {
+    "text": "включи будильник на завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 22:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай напоминание о покупках",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о лекции в 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь таймер на 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 09:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на полночь",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 13:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 23:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о прогулке в 10",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне в 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 23:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 19:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 14:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи напоминание в 20:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи сигнал на 15:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Запусти напоминание о встрече в понедельник",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о задаче в 16:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник к 8 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник в 19:45",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о звонке в 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание на 14:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 12:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 17:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Запусти напоминание о покупках в 10:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "поставь будильник на семь утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник через 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни через 30 минут о покупках",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Уведоми меня о встрече в 15:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 6 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 8 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни купить хлеб на завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник в 08:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о дедлайне завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 20:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "установи напоминание на 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне через 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай будильник на утро",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 11:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне в 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 17",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о дне рождения",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи таймер на 5 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о письме в 13:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 8:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне убрать квартиру в 18",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне через час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о дедлайне в 09:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на полночь",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о покупках в 19:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай звонок на 15 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Уведоми меня через 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о прогулке через 3 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Уведоми меня о встрече в 17:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о покупке молока",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой таймер на 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече в 20:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи таймер на 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник через 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Ставь таймер на 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о покупках",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь таймер до вечера",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 21:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник на 8",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи таймер на 25 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи таймер на 10 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Разбуди меня через 45 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай будильник на полдень",
+    "label": "SetReminder"
+  },
+  {
+    "text": "напомни мне о лекции в пятницу",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи напоминание о встрече в 17",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне через 1 час",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой таймер на 45 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече в 14:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне про звонок в 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни через 5 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о дедлайне",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о платеже в 16:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Создай напоминание через 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи будильник через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи напоминание о встрече в 10",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи напоминание о покупках",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Настрой будильник на 6 утра завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на 06:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи напоминание о встрече",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай будильник на 6 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь будильник на 10 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Уведоми меня о обеде в 13:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Уведоми меня в 21:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о лекарствах в 9 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни через полчаса",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни через 15 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Ставь таймер до обеда",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай таймер на 5 часов",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание о звонке",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай напоминание о прогулке",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о событии через 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о встрече в 15",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи напоминание на завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне в 20:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече с клиентом в 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи будильник на завтрашний день",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни в 3 дня в 4 вечера",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни мне о звонке в 17:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание на завтра в 9",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в пятницу",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Сделай напоминание о звонке",
+    "label": "SetReminder"
+  }
+]

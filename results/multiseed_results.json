@@ -1,0 +1,92 @@
+{
+  "mbert": {
+    "f1_weighted": "97.40 \u00b1 0.26",
+    "f1_macro": "97.40",
+    "oos_f1": "93.75 \u00b1 1.13",
+    "latency_ms": "2.2",
+    "seeds": [
+      97.21,
+      97.03,
+      97.76,
+      97.4,
+      97.58
+    ],
+    "n_seeds": 5,
+    "total_time_min": 27.7
+  },
+  "xlmr": {
+    "f1_weighted": "97.85 \u00b1 0.28",
+    "f1_macro": "97.85",
+    "oos_f1": "95.04 \u00b1 0.50",
+    "latency_ms": "2.2",
+    "seeds": [
+      98.15,
+      97.4,
+      98.15,
+      97.77,
+      97.78
+    ],
+    "n_seeds": 5,
+    "total_time_min": 31.4
+  },
+  "distilbert": {
+    "f1_weighted": "97.10 \u00b1 0.28",
+    "f1_macro": "97.10",
+    "oos_f1": "94.10 \u00b1 1.57",
+    "latency_ms": "1.1",
+    "seeds": [
+      97.21,
+      97.39,
+      96.85,
+      96.69,
+      97.38
+    ],
+    "n_seeds": 5,
+    "total_time_min": 12.2
+  },
+  "minilm": {
+    "f1_weighted": "97.76 \u00b1 0.12",
+    "f1_macro": "97.76",
+    "oos_f1": "95.21 \u00b1 0.62",
+    "latency_ms": "0.8",
+    "seeds": [
+      97.75,
+      97.57,
+      97.76,
+      97.96,
+      97.77
+    ],
+    "n_seeds": 5,
+    "total_time_min": 11.1
+  },
+  "rubert": {
+    "f1_weighted": "97.43 \u00b1 0.36",
+    "f1_macro": "97.43",
+    "oos_f1": "94.83 \u00b1 0.85",
+    "latency_ms": "2.2",
+    "seeds": [
+      97.95,
+      97.02,
+      97.57,
+      97.59,
+      97.01
+    ],
+    "n_seeds": 5,
+    "total_time_min": 20.5
+  },
+  "labse": {
+    "f1_weighted": "98.29 \u00b1 0.36",
+    "f1_macro": "98.29",
+    "oos_f1": "95.66 \u00b1 0.96",
+    "latency_ms": "2.2",
+    "seeds": [
+      98.89,
+      98.14,
+      97.96,
+      98.52,
+      97.96
+    ],
+    "n_seeds": 5,
+    "total_time_min": 32.2
+  }
+}

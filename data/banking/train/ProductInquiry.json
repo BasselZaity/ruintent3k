@@ -1,0 +1,402 @@
+[
+  {
+    "text": "как как отличить оригинал от подделки",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "кто производитель этого товара",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно описание этого товара на русском",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какова мощность микроволновки",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно есть ли гарантия на этот товар",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли этот товар в ближайшем магазине",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно какая мощность у этого пылесоса",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли у телевизора смарт функции",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какой вес этого ноутбука пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "сколько стоит этот ноутбук пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно какой размер подойдёт для этой обуви",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какой процессор стоит в этом ноутбуке",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "расскажи всё об этом товаре пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "сколько хватает аккумулятора в ноутбуке пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно есть ли у куртки капюшон",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "совместим ли этот чехол с моим телефоном",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно сколько хватает аккумулятора в ноутбуке",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли у плиты электроподжиг пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как когда снизится цена на этот товар",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "сколько стоит этот ноутбук",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно какова мощность микроволновки",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как когда будет в наличии",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "в каком цвете есть эта куртка пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли аналог этого товара пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли у телевизора смарт функции",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какой размер подойдёт для этой обуви пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как зарядное устройство включено в комплект",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли аналог этого товара",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как какова мощность микроволновки",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно есть ли у плиты электроподжиг",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как в каких магазинах есть этот товар",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно водонепроницаема ли эта куртка",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "условия гарантийного обслуживания",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли акция на это",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "из какого материала сделан диван",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли этот телефон в наличии",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какие характеристики у этого телевизора",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли возможность примерки пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно какой размерный ряд у этих кроссовок",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли этот холодильник в другом цвете",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "камера этого телефона сколько мегапикселей пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно совместим ли с Windows 11",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "совместим ли с Windows 11 пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "описание этого товара на русском пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "расскажи про этот товар подробнее пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "этот товар новый или восстановленный",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "в каких магазинах есть этот товар пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно когда поступит новая коллекция",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "каков срок годности продукта",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли акция на это пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли этот телефон в наличии пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как из какого материала сделан диван",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как водонепроницаема ли эта куртка",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как объём жёсткого диска ноутбука",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как какой срок доставки",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли этот товар в ближайшем магазине",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как какой объём батареи в телефоне",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли скидка по промокоду",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как совместим ли этот чехол с моим телефоном",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли этот товар в ближайшем магазине пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "совместимы ли эти наушники с айфоном пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно какой процессор стоит в этом ноутбуке",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "когда будет в наличии",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "когда будет в наличии пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли аналог дешевле",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какова мощность микроволновки пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли этот холодильник в другом цвете",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какой вес этого ноутбука",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "расскажи про этот товар подробнее",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какой срок доставки пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно сравни два этих товара",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "кто производитель этого товара пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какое разрешение у этого монитора пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как совместимы ли эти наушники с айфоном",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли гарантия на этот товар",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "в каком цвете есть эта куртка",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно когда снизится цена на этот товар",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли скидки на холодильники",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно из какого материала сделан диван",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно какое разрешение у этого монитора",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно объём жёсткого диска ноутбука",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно условия гарантийного обслуживания",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как сколько стоит доставка",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как какая мощность у этого пылесоса",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как расскажи про этот товар подробнее",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какой размерный ряд у этих кроссовок пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно есть ли акция на это",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "зарядное устройство включено в комплект",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как есть ли аналог этого товара",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно каков срок годности продукта",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как расскажи всё об этом товаре",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно совместимы ли эти наушники с айфоном",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "какой размерный ряд у этих кроссовок",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли аналог дешевле пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как этот товар новый или восстановленный",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно кто производитель этого товара",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "этот товар новый или восстановленный пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "в каких магазинах есть этот товар",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как какие характеристики у этого телевизора",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "есть ли у плиты электроподжиг",
+    "label": "ProductInquiry"
+  }
+]

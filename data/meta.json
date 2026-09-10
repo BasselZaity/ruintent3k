@@ -1,0 +1,20 @@
+{
+  "model": "qwen3:14b",
+  "target_per_class": 400,
+  "classes": [
+    "BookOrOrder",
+    "SetReminder",
+    "GetInformation",
+    "SmartHomeControl",
+    "Navigation",
+    "PlayMedia",
+    "CheckStatus",
+    "Communication",
+    "OOS"
+  ],
+  "splits": {
+    "train": 280,
+    "val": 60,
+    "test": 60
+  }
+}

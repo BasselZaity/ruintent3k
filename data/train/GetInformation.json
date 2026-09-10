@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "Почему птицы летают на юг?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое космическая станция?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда будет солнечный день?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто такой Стив Джобс?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас курс евро к рублю?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за художник Ван Гог?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какое сегодня время в Токио?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие новости в политике сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал «Мастера и Маргарита»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда будет солнечное затмение?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда увидят комету в этом году?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит \"поджарить\" на английском?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как будет погода завтра в Калининграде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит килограмм яблок?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда начинается учебный год?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какое расстояние до Екатеринбурга?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что нового в мире науки?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая сегодня погода в Москве?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое инфляция в экономике?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм вышел вчера?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что делает таракан в доме?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сегодня праздник?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сегодня курс доллара к рублю?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит яблоко в магазине?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за явление северное сияние?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм \"Матрица\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто автор песни \"Катюша\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие уроки в школе завтра?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за праздник 12 апреля?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за способы упаковать?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за книга «Мастер и Маргарита»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие виды динозавров существовали?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Где находится Сингапур?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс биткоина на сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит молоко в магазине?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие фильмы вышли в этом месяце?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит бензин АИ-95?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой самый высокий вулкан?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие новости о спутнике?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за страна в Европе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "что такое квантовая механика",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое гипотеза Планка?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько лет живёт кит?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит билет в парк?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Скажи, какая погода в Казани сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой был курс рубля в 2000 году?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой химический элемент это?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто автор песни «Дорога»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "какой курс евро сегодня",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за книга «Невидимый город»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие новости с Кубы?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто выиграл \"Человека-паука\" в кинотеатре?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас курс биткоина к рублю?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в Канаде сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой автор книги \"Преступление и наказание\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие страны в Африке?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс биткоина сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое квантовые компьютеры?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс биткоина на днях?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в новостях сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда открыли Египетские пирамиды?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько времени до заката?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой самый высокий памятник в мире?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сегодня праздник в Казахстане?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое гиперборея?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что интересного в музыке?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что будет с дождем в Сочи?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда наступит весна в Сибири?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Новосибирске?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал «Евгений Онегин»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что нового в науке за неделю?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Расскажи про историю Кремля",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое гомеопатия?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое криптовалюта?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько длится день в Калининграде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько градусов в кипящей воде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется эта композиция?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько градусов в Крыму сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за компания Tesla?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит слово «пандемия»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура сейчас в Москве?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода сейчас на улице?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сегодня курс евро к рублю?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Почему листья меняют цвет?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто автор песни «Кукушка»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда будет следующий солнечный затмение?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за звук с неба?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое квантовая физика?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое гипноз?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Москве сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм «Титаник»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за планета Венера?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда будет солнечный день в Калининграде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая сейчас погода в Крыму?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто автор \"Преступления и наказания\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит бензин АИ-95 сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит билет на поезд?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в Космосе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что делает в данный момент Михаил Порой?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм с Мэттью МакГонахи?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "какая сейчас погода на улице",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие сегодня главные события?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс франка на сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "сколько километров от Москвы до Питера",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Калининграде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за птица на картинке?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда откроется выставка?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сезон сейчас в Австралии?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за сериал \"Мindhunter\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Почему луна меняет форму?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в Казани сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс рубля к евро?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие страны входят в ЕС?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода была вчера в Екатеринбурге?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой самый высокий гора?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Калининграде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что нового в мире за последние дни?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Москве вечером?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько весит космическая станция?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в мире сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется столица Японии?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Почему звезды светят?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой прогноз на завтра в Новосибирске?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас курс биткоина?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие фильмы вышли в этом году?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие сейчас тренды в моде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что сегодня в газете «Ведомости»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит макбук?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в Космосе сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "как переводится слово cloud на русский",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько лет Эйфелевой башне?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Париже сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за звезда на небе сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что нового в мире искусства?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое квантовая механика?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит бензин сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что вчера происходило в мире?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько весит Луна?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется река в Канаде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие фильмы на премьере?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит выражение \"на седьмом небе\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за звезда в созвездии Ориона?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал «Мцыри»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда празднуют Новый год в Китае?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько лет живёт Великая Отечественная война?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда был основан Санкт-Петербург?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько воды на Земле?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как сейчас светит солнце в Казани?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит \"пойти на поводу у чувств\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в заголовках сегодняшних газет?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие фильмы вышли в прокат?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто изобрёл электрический свет?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие фильмы сегодня в прокате?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто играет в фильме \"Звёздные войны\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит \"смех сквозь зубы\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто играет в фильме \"Тёмный рыцарь\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в новостях сегодня утром?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит биткоин сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое нейропластичность?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько ядер у атома водорода?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой урожай будет в этом году?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько сейчас градусов в Питере?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс евро на сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое вирус коронавируса?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько населения в Токио?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за река Нил?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит билет в кино?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие есть виды кошек?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Казани сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас час в Токио?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в интернете сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас сезон в Антарктиде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас курс японской йены?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Токио сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за место Невская губа?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как сейчас погода в Новосибирске?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал роман \"Мцыри\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Антарктиде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько км до ближайшего автобуса?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое биохимия?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой язык говорят в Италии?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто изобрёл телефон?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется художник Моне?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое квантовые вычисления?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько километров в милях?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс доллара на сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм «Криминальное чтиво»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал \"Войну и мир\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "что говорят в новостях сегодня",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие новости по футболу?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько в Москве сегодня снега?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал песню «Катюша»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в Бразилии сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько весит слон африканский?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за звезда Сириус?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько градусов в Новосибирске?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько градусов в Москве на улице?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за музыка в тренде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется река в Кении?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое вулкан?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в мире произошло вчера?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется столица Бразилии?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за книга \"1984\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько людей в России?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько км в милях?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что нового в технологиях?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько времени до обеда?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое космическая стан",
+    "label": "GetInformation"
+  },
+  {
+    "text": "когда день рождения Пушкина",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое библия?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в спорте сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что входит в «золотой фонд»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас день недели?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал роман \"Война и мир\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда будет матч \"Россия - Испания\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Расскажи, кто такой Наполеон?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто играет в «Матче всех звёзд»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько градусов в Казани?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас уровень воды в Волге?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в новостях про спорт?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько видов птиц в мире?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой автор пьесы «Гамлет»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая река в Кении?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько людей живёт в России?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто снял фильм \"Большой Лебовски\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто президент США?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько лет Москве?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Краснодаре завтра?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько вулканов на Камчатке?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за праздник 9 мая?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за планета Марс?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется столица Канады?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие новости в спорте вчера?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в заголовках про Курскую область?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм «Матрица»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс евро сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда начинается магнитный шторм?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Краснодаре сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда стартует сериал \"Твинс\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за сериал «Мир Дикого Запада»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Якутске сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за событие 12 мая?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется этот фильм?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за процесс вулканизации?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за соревнование «Большая награда»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое атом?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько километров в марафоне?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие сегодня важные события?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько весит кит-полосатик?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас месяц?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько литров в баке?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм \"Пираты Карибского моря\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько лет существует Великая Отечественная война?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой снег в Сибири завтра?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется главный город Франции?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько весит тонна?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит на Кавказе сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие книги посоветуешь прочесть?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое солнечная система?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто выиграл Олимпиаду 2022?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто автор песни «Калинка»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько воды в озере Байкал?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие новости о космосе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое космос?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой был рекорд в прыжках в высоту?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за город Москва?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит биткоин сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за событие в Казани завтра?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется столица Индии?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сегодня праздник в Канаде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что входит в состав газа?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие уроки сегодня в школе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что делает лев в лесу?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в мире сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что означает слово «эпичный»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс доллара сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Уточни, какое время до поезда?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие страны в Южной Америке?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит литр молока в магазине?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой курс юаня сегодня?",
+    "label": "GetInformation"
+  }
+]

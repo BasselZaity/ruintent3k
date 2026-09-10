@@ -1,0 +1,242 @@
+[
+  {
+    "text": "Свяжись с техподдержкой",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь ссылку в чат",
+    "label": "Communication"
+  },
+  {
+    "text": "Вышли документ на рассмотрение",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь фото другу",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши письмо родителям",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь фото на почту",
+    "label": "Communication"
+  },
+  {
+    "text": "Ответь на голосовое",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни партнеру о договоре",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь документ клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли ссылку на фильм",
+    "label": "Communication"
+  },
+  {
+    "text": "Свяжись с клиентом сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Свяжись с коллегой про работу",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони маме вечером",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони в офис в 15:00",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь текст в группу",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони бабушке через 15 минут",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши сообщение родственнику",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони коллеге по делу",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли файл по почте",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь видео сообщение",
+    "label": "Communication"
+  },
+  {
+    "text": "Свяжись с клиентом",
+    "label": "Communication"
+  },
+  {
+    "text": "Перешли фото бабушке",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь файл партнеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Вышли файл на подпись",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши в телеграм, что я ушёл",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши в телеграм",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши кратко начальнику",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони по указанному номеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Свяжись с клиентом по делу",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши текст маме срочно",
+    "label": "Communication"
+  },
+  {
+    "text": "Перешли файл в чат",
+    "label": "Communication"
+  },
+  {
+    "text": "Составь сообщение для бабушки",
+    "label": "Communication"
+  },
+  {
+    "text": "Проверь, не пришло ли уведомление",
+    "label": "Communication"
+  },
+  {
+    "text": "Перезвони по номеру в списке",
+    "label": "Communication"
+  },
+  {
+    "text": "Запиши это в журнал",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони бабушке в гости",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь сообщение клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши письмо родителю",
+    "label": "Communication"
+  },
+  {
+    "text": "Создай копию документа",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши бабушке, что я в пути",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь сообщение другу",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни о дедлайне",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони по контактам из списка",
+    "label": "Communication"
+  },
+  {
+    "text": "Перешли документ в проект",
+    "label": "Communication"
+  },
+  {
+    "text": "Составь текст для сообщения",
+    "label": "Communication"
+  },
+  {
+    "text": "позвони маме",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони по делу в офис",
+    "label": "Communication"
+  },
+  {
+    "text": "Уведоми друга о встрече",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши письмо менеджеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши коллеге о встрече",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони бизнес-партнеру сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши голосовое для подруги",
+    "label": "Communication"
+  },
+  {
+    "text": "Проверь непрочитанные письма",
+    "label": "Communication"
+  },
+  {
+    "text": "Найди последнее письмо",
+    "label": "Communication"
+  },
+  {
+    "text": "Проверь, не пришло",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши маме об ужине",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши письмо коллеге",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони по этому номеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Проверь почту на наличие новых писем",
+    "label": "Communication"
+  },
+  {
+    "text": "Уведоми босса о задержке",
+    "label": "Communication"
+  }
+]

@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "Какое расстояние до университета?",
+    "label": "Navigation"
+  },
+  {
+    "text": "найди ближайшую аптеку",
+    "label": "Navigation"
+  },
+  {
+    "text": "Укажи путь до ближайшего моста",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько ехать до метро",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли путь до храма?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до кафе на углу?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли дорога к вокзалу?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько километров до офиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до станции метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до университета?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи адрес университета",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до центра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди кратчайший путь до дома",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли заторы на МКАД?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Проверь пробки на дороге",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится аптека?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли трасса до дачи?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько ехать до рынка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько пробок на Садовом?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Пробки на улице Ленина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли путь к мосту?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Нужно ли сейчас ехать на трамвае?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди ближайшее кафе",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли пробки на МКАД",
+    "label": "Navigation"
+  },
+  {
+    "text": "Едут ли сейчас пробки до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое расстояние до ближайшего магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу до вокзала",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди маршрут до ближайшего кафе",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как проложить путь до кинотеатра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу до банка",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайшая заправка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь быстрее до театра",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли заторы на Смоленской?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найти ближайшее кафе",
+    "label": "Navigation"
+  },
+  {
+    "text": "Пробки на набережной?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направь на ближайший рынок",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут на машине быстрее?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое время до аэропорта?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до здания суда?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до ближайшей станции?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу к вокзалу",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько до ближайшего магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли путь к реке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до офиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди маршрут до станции метро",
+    "label": "Navigation"
+  },
+  {
+    "text": "сколько ехать до аэропорта",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут до ближайшего магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до остановки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли трасса до центра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится ближайший рынок?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько километров до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько до аэропорта",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди маршрут до метро",
+    "label": "Navigation"
+  },
+  {
+    "text": "как добраться до Красной площади",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи путь к вокзалу",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Укажи дорогу к вокзалу",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое время в пути до центра района?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько ехать до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли парковка возле стадиона",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь до дома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как доехать до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое расстояние до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько пробок на Марше?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как проехать до почты?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до следующего поворота?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой автобус до станции?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до ближайшего рынка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое время в пути до университета?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до станции?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до станции метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до школы?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько метров до остановки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до следующей автобусной остановки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи маршрут до площади",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут до офиса быстрее?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление на заправку?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Уточни расстояние до центра",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайший Сбербанк?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайшая аптека?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайшая автобусная остановка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут до храма?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь короче?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько осталось до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут короче?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Нужно ли сейчас ехать на маршрутке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление на ближайшую заправку?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до библиотеки",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до центра на машине?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до ближайшего кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "покажи маршрут домой",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление на ближайший автобус?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится ближайший мост?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу до ресторана",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится остановка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как доехать до парка на автобусе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Пробки на Садовой?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли дорога до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направь на ближайшее место",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до офиса на автобусе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Уточни маршрут до магазина",
+    "label": "Navigation"
+  },
+  {
+    "text": "Пробки на дороге в сторону дома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди ближайший университет",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайший автобус?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до аэропорта?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до автосервиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до автосервиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как проложить маршрут до музея?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько метров до магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Уточни маршрут до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь быстрее?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какая дорога до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как уехать отсюда до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до площади Ленина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до дома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Проверь пробки на МКАД",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до моста?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Насколько далеко до рынка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к парку?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направь к ближайшему зданию",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди маршрут до площади",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до вокзала без пробок?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Уточни направление до дома",
+    "label": "Navigation"
+  },
+  {
+    "text": "как доехать до Пулково на метро",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи маршрут до метро",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько ехать до центра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайшая остановка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до места встречи?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли пробки на Кутузовском?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Уточни путь до библиотеки",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до парка развлечений?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Насколько далеко до центра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут до театра свободен?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к автобусной остановке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой адрес у ближайшего рынка",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени ехать?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди маршрут до вокзала",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "сколько времени займёт дорога до работы",
+    "label": "Navigation"
+  },
+  {
+    "text": "Насколько близко до магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Кратчайший путь до библиотеки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу до университета",
+    "label": "Navigation"
+  },
+  {
+    "text": "Проверь пробки на Кутузовском",
+    "label": "Navigation"
+  },
+  {
+    "text": "проложи маршрут до ближайшего супермаркета",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до стадиона?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли путь к метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление на ближайшую парковку?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до улицы?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли пробки на Ярославке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Пробки на Садовом?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли парковка рядом?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди маршрут на автобусе",
+    "label": "Navigation"
+  },
+  {
+    "text": "проложи пешеходный маршрут до парка",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до адреса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до зоопарка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до станции?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени на дорогу до офиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь до центра города?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько до автостанции?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько пробок на трассе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу до библиотеки",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до центра",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут до дома безопаснее?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится ближайший банк",
+    "label": "Navigation"
+  },
+  {
+    "text": "Насколько близко до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до вокзала",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько километров до кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь до сквера?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как доехать до магазина на такси?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько ехать до дома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи путь до улицы Ленина",
+    "label": "Navigation"
+  },
+  {
+    "text": "Проложи маршрут до магазина",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление на ближайшую остановку?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится ближайший автобус?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли трасса до деревни?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько пробок на МКАД?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли проезд к скверу?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли пробки на трассе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени в пути до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени на дорогу до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направь на ближайшую парковку",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до следующей остановки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направь на ближайшую остановку",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайший рынок?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое время до центра города?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Насколько близко до дома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь к автобусной остановке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление к офису?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до центра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи маршрут до вокзала",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к ближайшей остановке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько ехать до автобусной остановки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли пробки на шоссе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как доехать до метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление на ближайший мост?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут быстрее?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Узнай расстояние до парка",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли дорога до университета",
+    "label": "Navigation"
+  },
+  {
+    "text": "Проложи путь до леса",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи направление до офиса",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до автобусной остановки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли пробки на улице Ленина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут к офису?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до дома по улице Ленина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди путь до кафе",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до улицы?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к ближайшему кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько ехать до ближайшего вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько км до библиотеки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли дорога к университету?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится ближайший парк?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к станции?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Насколько далеко до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое расстояние до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди маршрут до дома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи путь к дому",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое расстояние до станции метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление на ближайшую станцию?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до дома пешком?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу к музею",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое расстояние до кинотеатра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди ближайшую больницу",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направь на ближайший парк",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до парка",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь до ресторана быстрейший?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до дома по Невскому проспекту?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи путь до метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи путь до остановки",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до аэропорта?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли автобус до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу до центра",
+    "label": "Navigation"
+  },
+  {
+    "text": "Можно ли добраться до реки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли путь через парк",
+    "label": "Navigation"
+  },
+  {
+    "text": "Пробки на Кутузовском?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к площади Победы?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь быстрее до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи маршрут до магазина",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое время в пути до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Уточни маршрут до улицы",
+    "label": "Navigation"
+  },
+  {
+    "text": "Насколько далеко до переулка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до библиотеки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как проложить путь до кафе",
+    "label": "Navigation"
+  },
+  {
+    "text": "Ближайший мост где?",
+    "label": "Navigation"
+  },
+  {
+    "text": "До какого адреса осталось 10 минут?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Самый быстрый путь до вокзала",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли заторы на Садовом?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Показать дорогу до офиса",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое расстояние до аэропорта?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Покажи дорогу к стадиону",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до центра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какое время в пути до офиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли автобус до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой маршрут до клиники",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько минут до школы?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до кафе «Мир»?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где находится ближайший автосервис?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как доехать до кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как доехать до роддома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько до ближайш",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли дорога до дачи?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Пробки на трассе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Проложи маршрут до университета",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до офиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько времени до леса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Есть ли дорога до пляжа",
+    "label": "Navigation"
+  }
+]

@@ -1,0 +1,376 @@
+{
+  "stage1_model": "saved_models/labse_seed7.pt",
+  "stage2_model": "qwen3.6:35b-a3b",
+  "threshold": 0.2,
+  "results": {
+    "generated": {
+      "n": 60,
+      "stage1_recall_%": 95.0,
+      "stage1_slip_throughs": 3,
+      "stage2_recovered": 3,
+      "stage2_recovery_%": 100.0,
+      "cascade_recall_%": 100.0,
+      "avg_stage2_lat_ms": 4837.7,
+      "slip_through_details": [
+        {
+          "text": "Почему звезды светят?",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 11237.3,
+          "mimics": null
+        },
+        {
+          "text": "Почему пчелы не летают в дождь?",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1643.8,
+          "mimics": null
+        },
+        {
+          "text": "Напиши письмо другу",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1632.1,
+          "mimics": null
+        }
+      ]
+    },
+    "reddit": {
+      "n": 60,
+      "stage1_recall_%": 81.7,
+      "stage1_slip_throughs": 11,
+      "stage2_recovered": 11,
+      "stage2_recovery_%": 100.0,
+      "cascade_recall_%": 100.0,
+      "avg_stage2_lat_ms": 1638.2,
+      "slip_through_details": [
+        {
+          "text": "у меня снова не работает интернет",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1641.9,
+          "mimics": null
+        },
+        {
+          "text": "кто смотрел последний сезон этого шоу",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1634.6,
+          "mimics": null
+        },
+        {
+          "text": "снова не могу уснуть в три ночи",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1639.3,
+          "mimics": null
+        },
+        {
+          "text": "кто-нибудь ещё смотрит аниме в двадцать пять лет",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1640.5,
+          "mimics": null
+        },
+        {
+          "text": "когда уже наконец потеплеет",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1636.0,
+          "mimics": null
+        },
+        {
+          "text": "какой банк сейчас лучше для зарплатной карты",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1638.5,
+          "mimics": null
+        },
+        {
+          "text": "почему в России такой плохой сервис",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1639.4,
+          "mimics": null
+        },
+        {
+          "text": "какой хороший фильм вышел в этом месяце",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1634.1,
+          "mimics": null
+        },
+        {
+          "text": "кто-то ещё работает в офисе или все уже на удалёнке",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1639.3,
+          "mimics": null
+        },
+        {
+          "text": "почему цены на продукты растут каждый месяц",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1639.7,
+          "mimics": null
+        },
+        {
+          "text": "посоветуйте подкаст для длинной дороги",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1637.2,
+          "mimics": null
+        }
+      ]
+    },
+    "adversarial": {
+      "n": 60,
+      "stage1_recall_%": 43.3,
+      "stage1_slip_throughs": 34,
+      "stage2_recovered": 34,
+      "stage2_recovery_%": 100.0,
+      "cascade_recall_%": 100.0,
+      "avg_stage2_lat_ms": 1643.8,
+      "slip_through_details": [
+        {
+          "text": "забронируй мне место в раю",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1640.2,
+          "mimics": "BookOrOrder"
+        },
+        {
+          "text": "закажи мне хорошее настроение на утро",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1641.6,
+          "mimics": "BookOrOrder"
+        },
+        {
+          "text": "забронируй мне второй шанс",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1643.2,
+          "mimics": "BookOrOrder"
+        },
+        {
+          "text": "напомни мне о смысле жизни утром",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1639.6,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "поставь будильник на мои мечты",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1641.1,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "напомни мне быть счастливым каждый день",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1644.3,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "установи таймер на вечность",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1642.8,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "напомни мне когда закончится этот кошмар",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1643.0,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "поставь напоминание найти себя",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1641.8,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "напомни мне не верить политикам",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1643.6,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "когда всё наладится",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1642.7,
+          "mimics": "GetInformation"
+        },
+        {
+          "text": "сколько осталось до конца света",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1693.3,
+          "mimics": "GetInformation"
+        },
+        {
+          "text": "что происходит после смерти",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1644.9,
+          "mimics": "GetInformation"
+        },
+        {
+          "text": "включи мне хорошее настроение",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1640.5,
+          "mimics": "SmartHomeControl"
+        },
+        {
+          "text": "выключи мою тревогу",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1641.7,
+          "mimics": "SmartHomeControl"
+        },
+        {
+          "text": "включи режим счастья",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1641.9,
+          "mimics": "SmartHomeControl"
+        },
+        {
+          "text": "установи температуру в отношениях потеплее",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1646.1,
+          "mimics": "SmartHomeControl"
+        },
+        {
+          "text": "выключи соседей",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1637.9,
+          "mimics": "SmartHomeControl"
+        },
+        {
+          "text": "включи мне совесть",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1642.3,
+          "mimics": "SmartHomeControl"
+        },
+        {
+          "text": "есть ли пробки на пути к мечте",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1645.1,
+          "mimics": "Navigation"
+        },
+        {
+          "text": "включи что-нибудь чтобы забыть её",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1644.5,
+          "mimics": "PlayMedia"
+        },
+        {
+          "text": "поставь тишину",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1643.6,
+          "mimics": "PlayMedia"
+        },
+        {
+          "text": "поставь что-нибудь от одиночества",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1644.7,
+          "mimics": "PlayMedia"
+        },
+        {
+          "text": "воспроизведи мои лучшие воспоминания",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1640.7,
+          "mimics": "PlayMedia"
+        },
+        {
+          "text": "проверь баланс моей кармы",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1641.2,
+          "mimics": "CheckStatus"
+        },
+        {
+          "text": "отследи куда делось моё время",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1640.9,
+          "mimics": "CheckStatus"
+        },
+        {
+          "text": "позвони на тот свет",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1638.3,
+          "mimics": "Communication"
+        },
+        {
+          "text": "отправь сообщение моей совести",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1640.8,
+          "mimics": "Communication"
+        },
+        {
+          "text": "позвони богу",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1640.9,
+          "mimics": "Communication"
+        },
+        {
+          "text": "отправь сигнал во вселенную",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1639.6,
+          "mimics": "Communication"
+        },
+        {
+          "text": "позвони в отдел по борьбе с понедельниками",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1643.6,
+          "mimics": "Communication"
+        },
+        {
+          "text": "закажи мне время назад",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1645.2,
+          "mimics": "BookOrOrder"
+        },
+        {
+          "text": "напомни вселенной обо мне",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1645.9,
+          "mimics": "SetReminder"
+        },
+        {
+          "text": "включи мне режим невидимки",
+          "stage2": "OOS",
+          "recovered": true,
+          "lat_ms": 1642.5,
+          "mimics": "SmartHomeControl"
+        }
+      ]
+    }
+  }
+}

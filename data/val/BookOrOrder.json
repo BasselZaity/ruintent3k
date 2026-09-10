@@ -1,0 +1,242 @@
+[
+  {
+    "text": "Закажи такси до аэропорта завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй такси на следующий день",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Организуй бронь билетов на концерт",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи билеты на поезд до Москвы",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Заказать такси до вокзала вечером",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи еду на завтрак в 9 утра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй машину на такси",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в субботу в 18:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронируй место в парке на выходные",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй место в театре на 19:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай бронь на поезд в Казань",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на еду в 21:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи доставку еды на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на доставку",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь еду из лавки",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи доставку пиццы с сыром",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи еду на обед в 14:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на суши",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в баре на сегодня",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи доставку куриной пиццы",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на концерт группы «Неруд»",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Вызови такси к метро в 10:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи билеты в театр на завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в пятницу в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до вокзала",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси на встречу с друзьями",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в кафе на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до дома через 30 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй билеты на поезд до Екатеринбурга",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй место в театре",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронируй номер в отеле на утро",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй такси до аэр",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь еду из пizzerии",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Заказать столик в ресторане на ужин",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на выставку в центре",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи пиццу на вечер",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси на вокзал в 9 утра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси к метро в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в ресторане на 3 человека",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь пиццу из \"Моно\" на дом",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси в пятницу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй такси до аэропорта в 06:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до дома через 10 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь билета на самолёт в пятницу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй билеты на поезд в Санкт-Петербург",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до центра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй кабинет в клинике на понедельник",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в ресторане",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи пиццу на доставку",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика на завтра в 19:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Вызови такси к 17:30 на улицу Ленина",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси в аэропорт сегодня",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на ужин в ресторане",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи доставку суши на вечер",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в кафе \"Карамель\"",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи еду на дом",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй такси на следующую ночь",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в кафе на 3 человека",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на выставку в музее",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на матч «Спартака»",
+    "label": "BookOrOrder"
+  }
+]

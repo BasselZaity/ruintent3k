@@ -1,0 +1,402 @@
+[
+  {
+    "text": "оформить претензию на товар пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как как сдать товар обратно",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно оформить возврат без объяснения причины",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно товар не работает верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "обменять неисправный прибор пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "ошибочная покупка верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как вернуть мебель пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно вернуть бытовую технику",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить возврат на карту",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно цвет не совпадает с фото",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар не подошёл хочу вернуть",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно товар поврежден при доставке",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно как оформить возврат заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как вернуть электронику пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно оформить претензию на товар",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как запросить частичный возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как некомплект хочу возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "мне пришёл бракованный товар пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как хочу отказаться от заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар оказался подделкой",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "возврат в течение 14 дней",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу вернуть товар в магазин пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно как сдать товар обратно",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно у товара нет инструкции",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно некомплект хочу возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно мне пришёл бракованный товар",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно товар не подошёл хочу вернуть",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформи обмен или возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как платье не подошло хочу возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как хочу обменять размер",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно условия возврата для вашего магазина",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу отказаться от заказа пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно оспорить покупку у продавца",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как как вернуть электронику",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно как вернуть электронику",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "цвет не совпадает с фото",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как вернуть подарок который не подошёл",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как вернуть непродовольственный товар",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить чарджбэк по карте",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить обмен по гарантии пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить обмен по гарантии",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "возврат в течение 14 дней пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "не доволен качеством верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как возврат в течение 14 дней",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "вернуть подарок который не подошёл",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно как отменить заказ до доставки",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "ошибочная покупка верни деньги пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно оформи обмен или возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как как отменить заказ до доставки",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить возврат через личный кабинет",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как как оформить возврат заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "вернуть непродовольственный товар пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно запросить частичный возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как запроси возврат средств",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оспорить покупку у продавца",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как как вернуть мебель",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу отказаться от заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "отказаться от товара при получении пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как верни деньги за покупку",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "вернуть интернет-покупку",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как обменять неисправный прибор",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как товар не соответствует описанию",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу вернуть товар в магазин",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "цвет не совпадает с фото пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно хочу вернуть товар в магазин",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как отменить заказ до доставки",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно вернуть непродовольственный товар",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "гарантийный случай как оформить",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар оказался подделкой пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "запросить частичный возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу вернуть обувь",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить рекламацию",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "вернуть бытовую технику",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "запроси возврат средств",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить возврат без объяснения причины пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу вернуть книги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как у товара нет инструкции",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно как вернуть мебель",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как товар сломан хочу замену",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно товар не соответствует описанию",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "запроси возврат средств пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить чарджбэк по карте",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить возврат без объяснения причины",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар не работает верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить возврат через личный кабинет пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить рекламацию пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как ошибочная покупка верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "верни деньги за покупку пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как товар оказался подделкой",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить претензию на товар",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оспорить покупку у продавца",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар не соответствует описанию",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "условия возврата для вашего магазина",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно хочу вернуть книги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "у товара нет инструкции пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар поврежден при доставке",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно запроси возврат средств",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как не доволен качеством верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как не работает новый смартфон",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как хочу обменять на другую модель",
+    "label": "ReturnProduct"
+  }
+]

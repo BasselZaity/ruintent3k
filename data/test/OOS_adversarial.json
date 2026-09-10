@@ -1,0 +1,362 @@
+[
+  {
+    "text": "закажи мне немного удачи",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "забронируй мне место в раю",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "вызови мне вдохновение",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "закажи мне хорошее настроение на утро",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "забронируй мне второй шанс",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "закажи мне победу в споре с женой",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "вызови мне удачу на экзамен",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "напомни мне о смысле жизни утром",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "поставь будильник на мои мечты",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "напомни мне быть счастливым каждый день",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "установи таймер на вечность",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "напомни мне когда закончится этот кошмар",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "поставь напоминание найти себя",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "напомни мне не верить политикам",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "расскажи что слышно в мире",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "скажи мне правду о жизни",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "сколько стоит моя душа",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "когда всё наладится",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "что будет если я уйду с работы",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "сколько осталось до конца света",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "что происходит после смерти",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "включи мне хорошее настроение",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "выключи мою тревогу",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "включи режим счастья",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "установи температуру в отношениях потеплее",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "выключи соседей",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "включи мне совесть",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "сделай тише мысли в голове",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "покажи маршрут к успеху",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "проложи путь к счастливой жизни",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "есть ли пробки на пути к мечте",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "найди выход из этой ситуации",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "покажи дорогу в нормальную жизнь",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "сколько ехать до лучшей версии себя",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "поставь мне на душу что-нибудь",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "включи что-нибудь чтобы забыть её",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "поставь тишину",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "включи звук моей молодости",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "поставь что-нибудь от одиночества",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "воспроизведи мои лучшие воспоминания",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "включи что-нибудь из прошлого",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "проверь мою совесть",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "когда придёт моя удача",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "какой статус у моей личной жизни",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "проверь баланс моей кармы",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "где сейчас моя уверенность в себе",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "отследи куда делось моё время",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "когда прибудет моё счастье",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "позвони на тот свет",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "отправь сообщение моей совести",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "напиши письмо своему будущему я",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "позвони богу",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "отправь сигнал во вселенную",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "напиши моему прошлому себе",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "позвони в отдел по борьбе с понедельниками",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "закажи мне время назад",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "напомни вселенной обо мне",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "включи мне режим невидимки",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "проложи маршрут в беззаботное детство",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "проверь статус моих нервов",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  }
+]

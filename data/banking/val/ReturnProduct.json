@@ -1,0 +1,102 @@
+[
+  {
+    "text": "оформи обмен или возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно хочу отказаться от заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить возврат заказа пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар сломан хочу замену",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "платье не подошло хочу возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как товар не подошёл хочу вернуть",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно вернуть одежду ненадлежащего качества",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как сдать товар обратно",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как вернуть товар без чека",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить возврат без объяснения причины",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как товар поврежден при доставке",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как товар не работает верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар не соответствует описанию пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как вернуть мебель",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу обменять на другую модель пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как оформить возврат заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как хочу вернуть книги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно хочу вернуть обувь",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как цвет не совпадает с фото",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "некомплект хочу возврат пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно хочу обменять размер",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оспорить покупку у продавца пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "получил не тот товар",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно гарантийный случай как оформить",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "хочу вернуть книги пожалуйста",
+    "label": "ReturnProduct"
+  }
+]

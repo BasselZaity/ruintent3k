@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "Поставь термостат на 20",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру до 21",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи свет на 50%",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетки на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой камеры на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи кондиционер в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи увлажнитель в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши яркость ламп в зале",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой жалюзи на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши температуру на 18",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включай термостат в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Останови вентилятор в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой окно в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру до 19 градусов",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Регулируй свет в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи температуру на 20",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Убавь свет в варочной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши яркость в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сделай свет ярче в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 25 градусов в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой жалюзи в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи розетку на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи свет в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой окно на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши температуру на 2 градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 22 градуса в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи таймер на 30 минут",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи кондиционер в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи лампу в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Регулируй температуру в комнате",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой розетки в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи свет в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой окно в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Регулируй свет в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи обогреватель в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "поставь термостат на девятнадцать",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи подогрев пола в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи свет в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь 25 градусов в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Регулируй яркость в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "выключи кондиционер",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой окно в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой шторы на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь 23 градуса в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Понизь температуру в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи лампу на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи яркость на 50%",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь яркость лампы",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Опусти шторы на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой ставни на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру до 21",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь температуру на 3",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи чайник на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой дверь в лестничной площадке",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой шторы на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши яркость в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Опусти жалюзи в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи влажность в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Убавь интенсивность света",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи камеры на улице",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи термостат на 22 градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой шторы в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость ламп в зале",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Подними шторы на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Подними температуру в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "открой жалюзи на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой все окна",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой дверь в кладовую",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи утюг на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 20 градусов в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи подсветку в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой шторы в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи свет в ванной на 70%",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши температуру до 20 градусов",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку для фена",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой дверь в гараже",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи температуру на 23",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой шторы в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой дверь в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи термостат в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь громкость музыки",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи термостат в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 25 градусов в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысить яркость в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включай кондиционер в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой шторы в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи лампы в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру на 1",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи режим отпуска в квартире",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "включи чайник",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру до 25 градусов",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Регулируй температуру в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи температуру в ванной на 25 градусов",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь яркость света в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой рольставни на лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи таймер на розетке",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь температуру до 24",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи вентилятор в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включай свет на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи таймер на 10 минут",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включай розетку в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой дверь на лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизь яркость в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьшь мощность кулера",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи свет в корид",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой окно в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи камин в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включите свет в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру до 25",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Регулируй яркость в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи термостат на 23 градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру на 3 градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Останови вентилятор на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь свет на 50% в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи обогрев в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сменить режим на ночь",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включай свет в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь яркость ламп в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 22 в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь яркость в холле",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи кондиционер в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "установи температуру двадцать два градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи утюг на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи температуру в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи вытяжку на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Прикрой шторы на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Запусти вентилятор в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи лампочки на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Отключи датчики движения",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Отключи розетку в гардеробной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой шторы на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи свет на 70%",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи светильник на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи систему отопления",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой окно в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 25 градусов в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи свет на 50% в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи свет в ванной комнате",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь термостат на 22",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи телевизор в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снижай температуру в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи музыку в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи вентилятор в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи камина в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи увлажнитель в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой шторы в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь 24 градуса в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи вентилятор на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи вентиляцию на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи музыку в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь яркость света в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой окно в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Регулируй яркость в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой розетки в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Настрой освещение в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи яркость света на 70%",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой окно в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Понизь температуру до 20",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включить розетку в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи лампу на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи громкость радио",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой окно на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи радиатор в лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи свет в",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость света в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой дверь в гардеробной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру до 17",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь мощность розетки",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь 21 градус в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь яркость света в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой окно на лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "сделай свет тусклее",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 22 градуса в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "включи свет в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку для увлажнителя",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи шторы на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сними свет в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи розетку в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "включи вентилятор в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи свет в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой шторы на лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь термостат на 23",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 18 градусов в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи режим сна в доме",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи режим охлаждения",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи музыку в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь яркость света в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи режим экономии на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь яркость лампочек",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру на 1",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи режим «ночь»",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой дверь в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи розетку в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизь яркость в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи подогрев в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши яркость в холле",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь яркость в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизь температуру в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 22 градуса в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "выключи все лампочки",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи утюг на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой шторы в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизь температуру в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой дверь балкона",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи увлажнитель в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи кондиционер в лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи камеру в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи температуру на 18",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизь температуру в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включай лампу на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой дверь в лестничной клетке",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку для утюга",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь яркость в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь уровень вентиляции",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь яркость в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой рольставни в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи телевизор в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи таймер на 15 минут",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включай лампочки в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи вентилятор в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость в библиотеке",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь термостат на 25",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой дверь в подвале",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи кондиционер на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи режим ночи",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой дверь в подъезд",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Подними шторы на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи розетку в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снижай громкость музыки",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи режим отпуска в доме",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Запусти режим ухода",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши свет в лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи температуру на 24",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши яркость в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Понизь температуру до 20 градусов",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи кондиционер на 25",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой дверь в библиотеку",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи вентиляцию в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи камин в зале",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи камина в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи камин в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Активируй режим ужина",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи 18 градусов в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Отодвинь шторы в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сними запрет на розетку",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи лампу на 50% яркости",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Открой рольставни в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи лампы в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уменьши яркость в комнате",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость ламп в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи температуру на 20 градусов",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Отключи подогрев в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сделай 19 градусов в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой рольставни на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закрой шторы в ванной",
+    "label": "SmartHomeControl"
+  }
+]

@@ -1,0 +1,133 @@
+{
+  "model_path": "saved_models/rubert_stage1_seed42.pt",
+  "confidence_stats": {
+    "generated": {
+      "avg_max_conf_%": 98.88,
+      "p25_max_conf_%": 99.65,
+      "p75_max_conf_%": 99.89,
+      "max_max_conf_%": 99.93,
+      "avg_oos_logit_%": 93.78
+    },
+    "reddit": {
+      "avg_max_conf_%": 89.49,
+      "p25_max_conf_%": 84.41,
+      "p75_max_conf_%": 99.31,
+      "max_max_conf_%": 99.91,
+      "avg_oos_logit_%": 57.86
+    },
+    "adversarial": {
+      "avg_max_conf_%": 82.25,
+      "p25_max_conf_%": 69.24,
+      "p75_max_conf_%": 99.18,
+      "max_max_conf_%": 99.88,
+      "avg_oos_logit_%": 30.6
+    },
+    "in_scope": {
+      "avg_max_conf_%": 99.23,
+      "p25_max_conf_%": 99.8,
+      "p75_max_conf_%": 99.93,
+      "max_max_conf_%": 99.97,
+      "avg_oos_logit_%": 0.54
+    }
+  },
+  "threshold_sweep": [
+    {
+      "threshold": 0.2,
+      "oos_recall_generated_%": 93.3,
+      "oos_recall_reddit_%": 56.7,
+      "oos_recall_adversarial_%": 35.0,
+      "inscope_fpr_%": 0.6
+    }
+  ],
+  "adversarial_by_intent_t": 0.2,
+  "adversarial_by_intent": {
+    "BookOrOrder": {
+      "n": 8,
+      "oos_recall_%": 37.5,
+      "missed": 5,
+      "avg_max_conf_%": 73.7,
+      "missed_examples": [
+        "забронируй мне место в раю",
+        "закажи мне хорошее настроение на утро",
+        "забронируй мне второй шанс"
+      ]
+    },
+    "CheckStatus": {
+      "n": 8,
+      "oos_recall_%": 37.5,
+      "missed": 5,
+      "avg_max_conf_%": 82.07,
+      "missed_examples": [
+        "проверь мою совесть",
+        "когда придёт моя удача",
+        "какой статус у моей личной жизни"
+      ]
+    },
+    "Communication": {
+      "n": 7,
+      "oos_recall_%": 28.6,
+      "missed": 5,
+      "avg_max_conf_%": 96.34,
+      "missed_examples": [
+        "позвони на тот свет",
+        "отправь сообщение моей совести",
+        "позвони богу"
+      ]
+    },
+    "GetInformation": {
+      "n": 7,
+      "oos_recall_%": 42.9,
+      "missed": 4,
+      "avg_max_conf_%": 79.71,
+      "missed_examples": [
+        "сколько стоит моя душа",
+        "когда всё наладится",
+        "сколько осталось до конца света"
+      ]
+    },
+    "Navigation": {
+      "n": 7,
+      "oos_recall_%": 28.6,
+      "missed": 5,
+      "avg_max_conf_%": 90.75,
+      "missed_examples": [
+        "покажи маршрут к успеху",
+        "есть ли пробки на пути к мечте",
+        "покажи дорогу в нормальную жизнь"
+      ]
+    },
+    "PlayMedia": {
+      "n": 7,
+      "oos_recall_%": 42.9,
+      "missed": 4,
+      "avg_max_conf_%": 71.07,
+      "missed_examples": [
+        "включи что-нибудь чтобы забыть её",
+        "поставь тишину",
+        "включи звук моей молодости"
+      ]
+    },
+    "SetReminder": {
+      "n": 8,
+      "oos_recall_%": 37.5,
+      "missed": 5,
+      "avg_max_conf_%": 83.75,
+      "missed_examples": [
+        "напомни мне о смысле жизни утром",
+        "поставь будильник на мои мечты",
+        "установи таймер на вечность"
+      ]
+    },
+    "SmartHomeControl": {
+      "n": 8,
+      "oos_recall_%": 25.0,
+      "missed": 6,
+      "avg_max_conf_%": 81.74,
+      "missed_examples": [
+        "выключи мою тревогу",
+        "включи режим счастья",
+        "установи температуру в отношениях потеплее"
+      ]
+    }
+  }
+}

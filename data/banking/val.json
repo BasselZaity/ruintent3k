@@ -1,0 +1,802 @@
+[
+  {
+    "text": "можно перечисли взнос по договору",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "показать последние операции по счёту",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "внести платёж по ипотеке пожалуйста",
+    "label": "PayBill"
+  },
+  {
+    "text": "получить предодобренный кредит",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "можно интернет-банк не открывается",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "оплатить обучение ребёнка пожалуйста",
+    "label": "PayBill"
+  },
+  {
+    "text": "как открыть сберегательный счёт на ребёнка",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "есть ли деньги на счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно открыть счёт в иностранной валюте",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "некомплект хочу возврат пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "расскажи всё об этом товаре",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как где мой заказ с Яндекс Маркета",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "сделай перевод на расчётный счёт пожалуйста",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "сделай перевод на реквизиты",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "есть ли у куртки капюшон",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно деньги не дошли до получателя",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "отправь деньги за рубеж",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "какой объём батареи в телефоне",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "не пришло уведомление о платеже",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как узнай сколько на карте Мир",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как условия гарантийного обслуживания",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "товар сломан хочу замену",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно зарядное устройство включено в комплект",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "оформить карту с бесплатным обслуживанием пожалуйста",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "как хочу вернуть книги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно вернуть одежду ненадлежащего качества",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно что происходит с моей доставкой",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "как оформить возврат заказа пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно обещанный кэшбэк не начислен",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно есть ли возможность примерки",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно остаток по кредитной линии",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "какая мощность у этого пылесоса пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "статус доставки из Яндекс Еды пожалуйста",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно переведи деньги на депозит",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "оформи обмен или возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "неправильно списали комиссию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно узнать сколько на карте мир",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как заявка на рефинансирование ипотеки",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "как хочу открыть валютный счёт",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "как товар не работает верни деньги",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "переведи денег сестре",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "как проверить мой депозит",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "где моя посылка с Wildberries пожалуйста",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно проверить баланс перед оплатой",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно заказ в пути уже неделю",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "посылка пришла вскрытой",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "проверь мой депозит пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "погасить остаток долга",
+    "label": "PayBill"
+  },
+  {
+    "text": "платье не подошло хочу возврат",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно хочу открыть депозит на год",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "оформить возврат без объяснения причины",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "сделай перевод на расчётный счёт",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "переведи аванс за работу пожалуйста",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "как ошибочно заблокировали карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хочу вернуть книги пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно перечисли деньги на карту Тинькофф",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "перечисли арендную плату пожалуйста",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "сколько ждать доставку пожалуйста",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно сколько бонусных баллов накопилось",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "пришла СМС о списании которого не делал пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сколько бонусных баллов накопилось пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "переведи деньги на карту ВТБ пожалуйста",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "можно хочу обменять размер",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно заявка на обеспеченный кредит",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "как перечисли деньги на карту Тинькофф",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "можно ошибочно заблокировали карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "заявка на обеспеченный кредит пожалуйста",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "посылка на таможне что происходит",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "как показать все мои счета и остатки",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как какой лимит на снятие наличных",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как отправить деньги на другой счёт",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "можно сколько стоит этот ноутбук",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "заплатить за страховку",
+    "label": "PayBill"
+  },
+  {
+    "text": "оспорить покупку у продавца пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "оформить карту без посещения банка",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "как заявка на кредитную линию",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "сколько стоит доставка пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "оплати мобильный телефон",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно есть ли этот телефон в наличии",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно переведи денег сестре",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "можно есть ли в этом товаре сертификат",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно где сейчас моя посылка",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "заплатить за охрану пожалуйста",
+    "label": "PayBill"
+  },
+  {
+    "text": "как перевести аванс за работу",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "проверь мой кредитный лимит",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "оформить зарплатный проект",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "хочу пожаловаться на обслуживание",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хватит ли денег на покупку пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно не пришло уведомление о платеже",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно оплатить коммуналку онлайн",
+    "label": "PayBill"
+  },
+  {
+    "text": "как вернуть товар без чека",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "узнать статус посылки из Китая пожалуйста",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "хочу написать официальную жалобу пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сколько денег осталось на счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнать сколько на карте мир пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как где сейчас моя посылка",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "отследить международную посылку пожалуйста",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно заплатить за воду",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно сделай перевод на расчётный счёт",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "есть ли скидки на холодильники пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как товар поврежден при доставке",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно сколько денег можно снять сейчас",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно посылка пришла вскрытой",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно узнать сумму на накопительном счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "в каком отделении DHL мой груз",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "как сдать товар обратно",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как перечисли задаток за квартиру",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "отправь деньги через быстрые платежи",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "как как оформить корпоративную карту",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "сколько хватает аккумулятора в ноутбуке",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как оформить возврат заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "есть ли акция на это",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как открыть счёт для некоммерческой организации",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "хочу обменять на другую модель пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "товар не соответствует описанию пожалуйста",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как хочу получить карту платиновую",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "можно оплати коммунальные услуги",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно когда будет в наличии",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как цвет не совпадает с фото",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как ошибка при оплате картой онлайн",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как узнать сумму на накопительном счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно хватит ли денег на покупку",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "дата доставки моего заказа пожалуйста",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно хочу открыть расчётный счёт",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "водонепроницаема ли эта куртка",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "оплатить медицинские услуги пожалуйста",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно статус посылки которую отправил я",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "когда отправят мой заказ со склада",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "как товар не подошёл хочу вернуть",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "как отправь пять тысяч по СБП",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "проверь мой депозит",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как внести плату за гараж",
+    "label": "PayBill"
+  },
+  {
+    "text": "как хочу написать официальную жалобу",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "остаток по кредитной линии",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как оплатитьть взнос в товарищество",
+    "label": "PayBill"
+  },
+  {
+    "text": "оплатить штраф за нарушение",
+    "label": "PayBill"
+  },
+  {
+    "text": "переведи тысячу рублей Андрею",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "оформить кэшбэк карту пожалуйста",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "хочу написать официальную жалобу",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "оплатить счёт из поликлиники пожалуйста",
+    "label": "PayBill"
+  },
+  {
+    "text": "как есть ли в этом товаре сертификат",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно заплатить за школьное питание",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно оплатить обучение ребёнка",
+    "label": "PayBill"
+  },
+  {
+    "text": "услуга подключена без моего согласия пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "погаси кредит",
+    "label": "PayBill"
+  },
+  {
+    "text": "как вернуть мебель",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "можно неправильно списали комиссию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "проверить баланс перед оплатой пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как пришёл не тот товар",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как узнать задолженность по карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "заплатить за вывоз мусора",
+    "label": "PayBill"
+  },
+  {
+    "text": "как сделай перевод в счёт уплаты долга",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "как узнай где посылка",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно хочу отказаться от заказа",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "статус доставки моего товара",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "как хочу открыть депозит на год",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "можно есть ли скидка по промокоду",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как перечисли деньги в фонд",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "как обещанный кэшбэк не начислен",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно оплатить взнос в товарищество",
+    "label": "PayBill"
+  },
+  {
+    "text": "хочу рефинансировать кредит",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "заказ помечен как доставленный но не получил пожалуйста",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "как открыть ИИС",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "трекинг номер заказа проверить",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "как какой размер подойдёт для этой обуви",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как хочу инвестировать через банк",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "заплатить за школьное питание",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно открыть счёт для некоммерческой организации",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "как внести ежемесячный платёж",
+    "label": "PayBill"
+  },
+  {
+    "text": "когда открывается пункт выдачи",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "есть ли этот холодильник в другом цвете пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "оплата электроэнергии пожалуйста",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно погасить задолженность по кредитной карте",
+    "label": "PayBill"
+  },
+  {
+    "text": "можно переведи деньги коллеге",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "можно гарантийный случай как оформить",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "операция не прошла но деньги списаны пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно оплатить страховой взнос",
+    "label": "PayBill"
+  },
+  {
+    "text": "сайт не принимает мой промокод",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не могу дозвониться в поддержку",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сроки нарушены никто не отвечает пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "что происходит с моей доставкой",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно ли купить в рассрочку",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "почему заказ до сих пор не доставлен",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "какой процессор стоит в этом ноутбуке пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "можно хочу вернуть обувь",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "перевести деньги работнику пожалуйста",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "доставка задержана по какой причине",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "можно в каком пункте выдачи моя посылка",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "есть ли гарантия на этот товар",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "получил не тот товар",
+    "label": "ReturnProduct"
+  },
+  {
+    "text": "банкомат сломан деньги не выдаёт",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "отследить заказ по номеру",
+    "label": "TrackOrder"
+  },
+  {
+    "text": "есть ли гарантия на этот товар пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "как заплатить за страховку",
+    "label": "PayBill"
+  },
+  {
+    "text": "когда снизится цена на этот товар пожалуйста",
+    "label": "ProductInquiry"
+  },
+  {
+    "text": "переведи пятьсот на телефон мамы пожалуйста",
+    "label": "TransferMoney"
+  },
+  {
+    "text": "открыть счёт для ИП пожалуйста",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "можно есть ли задолженность по карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "заявка на автокредит",
+    "label": "OpenAccount"
+  },
+  {
+    "text": "можно заявка на реструктуризацию долга",
+    "label": "OpenAccount"
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "text": "Вызови такси к 20:00 на улицу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты в кино на вечер",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в ресторане на завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй номер в отеле на завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в кафе на завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до вокзала в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в ресторане на ужин",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на доставку еды из пиццерии",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи доставку пирожков",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до работы в 8:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на выставку \"Лето\"",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до вокзала через час",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в 19:00 на четверых",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь торт на день рождения",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до дома с премиум-услугами",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь билетов на концерт",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси через 10 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Заказать такси через 10 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь суши на работу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на доставку суши",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на такси в 19:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на курьерскую доставку",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи пиццу с доставкой через 20 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "вызови такси до аэропорта",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на самолёт в 19:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в кафе на завтра в 18:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи суши с доставкой на обед",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик на 4 человека",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси до парка в 15:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй билет на поезд до Сочи",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Оформи заказ пиццы из ресторана",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай предзаказ на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на матч \"Спартак\" – \"Зенит\"",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Заказать доставку еды в 18:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи доставку салата",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси на работу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронируй билеты на выставку в Москве",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи суши на ужин к 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сделай заказ на столик в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь бургер из фастфуда до дома",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси в ближайшее время",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в баре на двоих",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купить билеты на матч в ст",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в кафе на выходные",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в кафе на улице",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь пиццу домой к 19:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй номер в гостинице на ночь",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй билеты на концерт в пятницу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на выставку \"Зимний сад\"",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Вызови такси в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь билетов на поезд в Питер",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на концерт в парке",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь стола в ресторане на 5 человек",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в ресторане на сегодня",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Вызови такси к 17:30 на площадь",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Купи билеты на концерт",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи доставку пиццы на дом",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик на вечер",
+    "label": "BookOrOrder"
+  }
+]

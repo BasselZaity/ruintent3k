@@ -1,0 +1,2162 @@
+[
+  {
+    "text": "Напомни клиенту о встрече",
+    "label": "Communication"
+  },
+  {
+    "text": "Уточни, пришла ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что значит быть собой?",
+    "label": "OOS"
+  },
+  {
+    "text": "Забронируй номер в гостинице на ночь",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сколько минут до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Снизь яркость в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи все приборы",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Кто создал первый компьютер?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько до конца оплаты?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Напомни о прогулке в 17:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Забронируй билет на поезд до Сочи",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Какие сегодня утренние новости?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как научиться играть на скрипке?",
+    "label": "OOS"
+  },
+  {
+    "text": "Купи билеты в кино на вечер",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси через 10 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Выключи розетку в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Есть ли маршрут до театра через парк?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сравни яблоко и грушу по вкусу",
+    "label": "OOS"
+  },
+  {
+    "text": "Напомни о лекции в 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи таймер на 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Звони родственнику позже",
+    "label": "Communication"
+  },
+  {
+    "text": "Найди пропущенные звонки",
+    "label": "Communication"
+  },
+  {
+    "text": "Составь меню на завтрак",
+    "label": "OOS"
+  },
+  {
+    "text": "Когда начинается дачный сезон?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сделай заказ на столик в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Как пройти к зданию банка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь до университета быстрее?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Вызови такси в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Оставь голосовое для друга",
+    "label": "Communication"
+  },
+  {
+    "text": "Дай напоминание через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь напоминание через 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Закажи доставку пирожков",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Что нового в мире сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сделай звонок бабушке",
+    "label": "Communication"
+  },
+  {
+    "text": "напомни мне о покупках в четверг",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Когда была основана Париж?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как пройти к остановке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди подкаст \"Бумер\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Поставь термостат на 18",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Найди старое письмо",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони другу срочно",
+    "label": "Communication"
+  },
+  {
+    "text": "Включи подкаст \"Тайны мира\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Воспроизведи подкаст \"Слушай, я говорю\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Где ближайший банкомат?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как добраться до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как объяснить любовь машине?",
+    "label": "OOS"
+  },
+  {
+    "text": "Напомни о дедлайне в 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напиши сообщение партнеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Вспомни, как учили в школе",
+    "label": "OOS"
+  },
+  {
+    "text": "Почему звезды светят?",
+    "label": "OOS"
+  },
+  {
+    "text": "Купить билеты на матч в ст",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Как улучшить память?",
+    "label": "OOS"
+  },
+  {
+    "text": "Направь на ближайшую станцию",
+    "label": "Navigation"
+  },
+  {
+    "text": "Проверь, пришёл ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "сделай видеозвонок сестре",
+    "label": "Communication"
+  },
+  {
+    "text": "Доставили ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Включи аудио \"Звёздные войны\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Какое расстояние до озера?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Включи лампу на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сделай заказ на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Регулируй шторы в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Как объяснить ребенку теорию относительности?",
+    "label": "OOS"
+  },
+  {
+    "text": "Где находится ближайшая станция?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Установи напоминание о звонке",
+    "label": "Communication"
+  },
+  {
+    "text": "Поставь будильник на 6 часов",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Пришли смс подруге с утра",
+    "label": "Communication"
+  },
+  {
+    "text": "Выключи чайник на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сравни книги и фильмы",
+    "label": "OOS"
+  },
+  {
+    "text": "Как стать известным писателем?",
+    "label": "OOS"
+  },
+  {
+    "text": "Что делает человека уникальным?",
+    "label": "OOS"
+  },
+  {
+    "text": "Уведоми о новом сообщении",
+    "label": "Communication"
+  },
+  {
+    "text": "Доставь пиццу домой к 19:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Выключи шторы в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Что такое вакцинация?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Забронируй столик в кафе на улице",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Надо ли брать зонт в Новосибирске?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Объясни, что такое душа",
+    "label": "OOS"
+  },
+  {
+    "text": "Как доехать до аэропорта?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Бронируй билеты на выставку в Москве",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Уведоми меня в 13:15",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Купи билеты на самолёт в 19:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Пришли голосовое сообщение",
+    "label": "Communication"
+  },
+  {
+    "text": "Сколько градусов кипит вода?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько км до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Напиши историю про космос",
+    "label": "OOS"
+  },
+  {
+    "text": "Сделай заказ на доставку суши",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сколько до прибытия рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько км до площади?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Воспроизведи видео \"Космос\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Установи будильник на 06:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи сериал \"Доктор Хаус\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Уточни, не пришёл ли?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Закажи такси до вокзала в 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Ставь будильник на 22:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Запусти видео с кошками",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Напомни через 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Как добраться до ближайшего магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Бронь билетов на концерт",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Отправь письмо клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Запиши голосовое для работы",
+    "label": "Communication"
+  },
+  {
+    "text": "Проверь, не сел ли водитель",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Закрой шторы в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Доставь бургер из фастфуда до дома",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Что за звезда на небе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Есть ли дорога до моста?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди альбом группы \"Любэ\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Проверь, не закрылся ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, оплачен ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Забронируй столик на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Перешли фото в группу",
+    "label": "Communication"
+  },
+  {
+    "text": "Установи 18 градусов в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Воспроизведи сериал \"Доктор Хаус\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Как идёт мой рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какое расстояние до библиотеки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Бронь столика в кафе на выходные",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Какая погода в Японии сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Проверь пробки на набережной",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди плейлист \"Мир и гармония\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Воспроизведи музыку \"Санкт-Петербург\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Какая погода сейчас в Казани?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Проверь, не оплатили ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до востановления?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как пройти к аптеке?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Установи таймер до ужина",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о покупках через 30 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Вызови такси к 20:00 на улицу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Расскажи о путешествии в Африку",
+    "label": "OOS"
+  },
+  {
+    "text": "Напомни о покупках в 17",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Помоги составить сценарий для фильма",
+    "label": "OOS"
+  },
+  {
+    "text": "Включи будильник на 09:45",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Послушай подкаст по психологии",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Проверь статус моего заказа",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой курс доллара сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Напомни о звонке в 10",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Закажи пиццу с доставкой через 20 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Доставь суши на работу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Свяжись с коллегой сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Сделай напоминание о звонке другу",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи фильм \"Интерстеллар\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Напомни о встрече вчера",
+    "label": "Communication"
+  },
+  {
+    "text": "Закажи доставку салата",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Повысь уровень освещения",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Подтверди, не оплачен ли?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Включи кондиционер в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Пришли файл на почту",
+    "label": "Communication"
+  },
+  {
+    "text": "Остаток на счету?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Включай свет в лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сделай предзаказ на завтрак",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "поставь что-нибудь для фона",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Включи вентилятор на кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Проверь пробки на улице Ленина",
+    "label": "Navigation"
+  },
+  {
+    "text": "Дай знать о посылке",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Воспроизведи музыку для работы",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "вызови такси до аэропорта",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сколько времени до ужина?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Свяжись с менеджером",
+    "label": "Communication"
+  },
+  {
+    "text": "напиши мне стихотворение про кота",
+    "label": "OOS"
+  },
+  {
+    "text": "Сколько времени до остановки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Посмотри сериал \"Метод\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Напомни мне о звонке в 15:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Расскажи про миф о Персее",
+    "label": "OOS"
+  },
+  {
+    "text": "Сколько на балансе?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Позвони коллеге через полчаса",
+    "label": "Communication"
+  },
+  {
+    "text": "Какое расстояние до театра?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Что делает Илон Маск сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал роман «Анна Каренина»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой был самый холодный зимний день?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Закажи такси до дома с премиум-услугами",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "поставь радио Европа Плюс",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Включи видео с утренними улицами",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Как улучшить слух?",
+    "label": "OOS"
+  },
+  {
+    "text": "Сколько стоит авиабилет в Париж?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как понять, что ты прав?",
+    "label": "OOS"
+  },
+  {
+    "text": "Найди песню \"Зима\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Забери сообщение от коллеги",
+    "label": "Communication"
+  },
+  {
+    "text": "Как выбрать подарок для бабушки?",
+    "label": "OOS"
+  },
+  {
+    "text": "Включай вентилятор в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Найди плейлист для медитации",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Сколько весит слон?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Проверь, не отменён ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли маршрут до школы?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Закажи такси до парка в 15:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Найди рецепт здорового завтрака",
+    "label": "OOS"
+  },
+  {
+    "text": "Составь письмо партнеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Запусти ролик с дождём",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Установи таймер через 45 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о звонке в 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Снизи температуру в лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Напомни о покупках через 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Напомни о встрече в 18:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Какое расстояние до кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Повысь температуру на 2 градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Как приготовить домашний ко",
+    "label": "OOS"
+  },
+  {
+    "text": "Напомни о покупках в магазине",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Запусти сериал \"Страна драконов\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "опусти шторы в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Ставь будильник на 8 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Узнай, сколько осталось денег",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Включи освещение в офисе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закажи такси до работы в 8:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Есть ли обновления по посылке?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какие сегодня главные новости?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Отправь сообщение в группу",
+    "label": "Communication"
+  },
+  {
+    "text": "Кто автор песни \"Калинка\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько осталось до офиса?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Отправь голосовое на почту",
+    "label": "Communication"
+  },
+  {
+    "text": "Забронируй столик на 4 человека",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Что такое искусственный интеллект?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Закажи суши с доставкой на обед",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сколько длится беременность у кошек?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько дней в году?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Направление на ближайшую автобусную остановку?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Запусти видео \"Джазовая ночь\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Открой окно на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи отопление в лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Скажи, какой статус у посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сделай напоминание на следующий день",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Покажи фильм \"Побег из Шоушенка\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Как пройти к центру города?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Напомни через 3 дня",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Кто написал «Войну и мир»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Купи билеты на концерт",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Есть ли пробки на дороге до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сделай заказ на доставку еды из пиццерии",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Настрой будильник на завтра в 9",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Вызови такси к 17:30 на площадь",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Почему пчелы не летают в дождь?",
+    "label": "OOS"
+  },
+  {
+    "text": "Отправь голосовое для друга",
+    "label": "Communication"
+  },
+  {
+    "text": "Забронируй столик в ресторане на ужин",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Что такое фейерверки?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сделай заказ на такси в 19:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Закажи такси в ближайшее время",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Узнай, где мой заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда мой рейс улетит?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Выключи розетку в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Что с моим заказом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Напомни через 20 минут",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Какие уроки завтра в школе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда придет моя посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Напомни о встрече в 20:00 сегодня",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Расскажи анекдот про программистов",
+    "label": "OOS"
+  },
+  {
+    "text": "Когда будет полнолуние?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Запиши голосовое для коллеги",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни о дне рождения",
+    "label": "Communication"
+  },
+  {
+    "text": "Включи будильник в 23:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Снизи уровень света в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Дай подкаст \"Технологии будущего\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Включи музыку \"Танцевальная ночь\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Поставь видео \"Музыка мира\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Расскажи о жизни динозавров?",
+    "label": "OOS"
+  },
+  {
+    "text": "Где сейчас мой заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Расскажи анекдот про программиста",
+    "label": "OOS"
+  },
+  {
+    "text": "Сыграй мне песню \"Любовь\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Напиши стихотворение про дождь",
+    "label": "OOS"
+  },
+  {
+    "text": "Какие новости сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Проиграй видео \"Космос\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Какие страны в Европе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Придумай загадку про звёзды",
+    "label": "OOS"
+  },
+  {
+    "text": "Напиши смс бабушке",
+    "label": "Communication"
+  },
+  {
+    "text": "Какие новости в спорте?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какое расстояние до метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как научиться говорить на английском",
+    "label": "OOS"
+  },
+  {
+    "text": "Составь анекдот про утку",
+    "label": "OOS"
+  },
+  {
+    "text": "Найди путь до университета?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько осталось до поступления?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не оплатили ли?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Закрой шторы на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь напоминание о встрече завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Проверь статус посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Пришёл ли посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь статус рейса, плиз",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Отправь письмо коллеге",
+    "label": "Communication"
+  },
+  {
+    "text": "Уточни, не оплатили ли?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Напомни о встречах в 10:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Слушай видео с пением птиц",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Какие сегодня погодные прогнозы?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит с погодой в Краснодаре?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Разбуди меня в 6 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Покажи маршрут до университета",
+    "label": "Navigation"
+  },
+  {
+    "text": "Поставь напоминание в 19:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Поставь плейлист \"Танцевальная ночь\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Какой курс японской йены сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Напомни мне через 4 дня",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Как обстоят дела с заказом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Выключи шторы в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Воспроизведи видео \"Путешествия по Европе\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Расстояние до аптеки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Посылка уже в пути?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Выключи радио в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сделай звонок по контакту",
+    "label": "Communication"
+  },
+  {
+    "text": "Как пройти к вокзалу?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько километров до магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Скажи, кто автор песни \"Дым\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как стать известным музыкантом?",
+    "label": "OOS"
+  },
+  {
+    "text": "Спроси, как я могу помочь тебе",
+    "label": "OOS"
+  },
+  {
+    "text": "Сделай мне список идей для проекта",
+    "label": "OOS"
+  },
+  {
+    "text": "Уведоми о задержке",
+    "label": "Communication"
+  },
+  {
+    "text": "Выключи увлажнитель в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Как начать свой бизнес?",
+    "label": "OOS"
+  },
+  {
+    "text": "Как идёт бронирование?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Бронь билетов на поезд в Питер",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сколько времени в пути?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Оформи заказ пиццы из ресторана",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Объясни, почему ночью темно",
+    "label": "OOS"
+  },
+  {
+    "text": "Сделай перезвон клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Установи напоминание на вечер",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Забронируй столик в ресторане на завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Уменьши яркость лампы",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Выключи лампу в кухне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Пришли уведомление клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Выключи свет в лоджии",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Напомни о встрече завтра в 10:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Доставь торт на день рождения",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Покажи, как танцевать брейкданс",
+    "label": "OOS"
+  },
+  {
+    "text": "Открой окно в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Помоги написать сценарий",
+    "label": "OOS"
+  },
+  {
+    "text": "Включи таймер на 2 часа",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Установи температуру на 22",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Установи будильник в 7 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Позвони коллеге по работе",
+    "label": "Communication"
+  },
+  {
+    "text": "Установи шторы на 30%",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Какой путь свободен от пробок?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Кто знает, где моя посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "напомни купить молоко по дороге домой",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Подскажи, как стать смелее",
+    "label": "OOS"
+  },
+  {
+    "text": "Заведи будильник на 11:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Насколько далеко до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Отправь письмо на работу",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни о звонке к 18:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Как идёт заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли у меня посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Купи билеты на выставку \"Лето\"",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Позвони коллеге срочно",
+    "label": "Communication"
+  },
+  {
+    "text": "Где мой номер рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сохранить письмо в папку",
+    "label": "Communication"
+  },
+  {
+    "text": "Купи билеты на матч \"Спартак\" – \"Зенит\"",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Отправь файл коллеге",
+    "label": "Communication"
+  },
+  {
+    "text": "Увеличь температуру на 2",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Уведоми сотрудника о срочном деле",
+    "label": "Communication"
+  },
+  {
+    "text": "Забронируй билеты на концерт в пятницу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Какой маршрут до вокзала?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Воспроизведи подкаст \"История дня\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Напиши сообщение другу",
+    "label": "Communication"
+  },
+  {
+    "text": "Сколько минут до дома?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Напиши письмо другу",
+    "label": "OOS"
+  },
+  {
+    "text": "Выключи термостат в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Какой курс евро сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в тренде на YouTube?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие сегодня футбольные результаты?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Поставь напоминание о встрече в пятницу",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Забронируй столик на вечер",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Посмотри статус посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Включи режим сна в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Как называется эта песня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Купи билеты на концерт в парке",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Расстояние до магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как сделать вкусный салат?",
+    "label": "OOS"
+  },
+  {
+    "text": "Сколько градусов на улице сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Установи напоминание о встрече с врачом",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Какой путь до дома короче?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Включи альбом \"Барсук\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Сыграй песню \"Родина моя\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Включи музыку \"Солнечный день\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Включи камеры в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Повысь температуру до 22 градусов",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Увеличь яркость в прихожей",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи интенсивность света",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Узнай, где моя посылка!",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Откликнуться на сообщение",
+    "label": "Communication"
+  },
+  {
+    "text": "Воспроизведи клип на \"Кораблик\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Укажи путь до леса",
+    "label": "Navigation"
+  },
+  {
+    "text": "Где ближайшая станция метро?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько километров до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Направление к центру города?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Включи напоминание на завтра в 9",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Какой был курс доллара вчера?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Купи билеты на выставку \"Зимний сад\"",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Забронируй столик в кафе на завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Как убедиться в правде?",
+    "label": "OOS"
+  },
+  {
+    "text": "Как научиться шить костюмы?",
+    "label": "OOS"
+  },
+  {
+    "text": "Что значит слово «епифань»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Закрой окно на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Сколько до прибытия?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Воспроизведи онлайн-радио \"Эхо Москвы\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Воспроизведи трек \"Любовь на расстоянии\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Позвони через 15 минут",
+    "label": "Communication"
+  },
+  {
+    "text": "Сделай заказ на курьерскую доставку",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Найди видео с танцующими дельфинами",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Включи песню \"Алиса в стране чудес\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Поставь напоминание на следующей неделе",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Снизи температуру на 2 градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Включи подкаст \"Путешествия по миру\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Поставь сериал \"Сверхъестественное\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Какие события в истории 1945 года?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Позвони клиенту через час",
+    "label": "Communication"
+  },
+  {
+    "text": "Бронь столика в ресторане на сегодня",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Бронь столика в баре на двоих",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Найди плейлист для работы",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Сделай звонок клиенту через 10 минут",
+    "label": "Communication"
+  },
+  {
+    "text": "Расскажи о жизни пчел",
+    "label": "OOS"
+  },
+  {
+    "text": "Включи подкаст про космос",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Подумай, как улучшить мир",
+    "label": "OOS"
+  },
+  {
+    "text": "Заказать такси через 10 минут",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Как добраться до аптеки?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Выключи розетку в детской",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Напиши письмо партнеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Как пройти до почты?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Какой путь до химчистки короче?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Включи камин в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Расскажи, как жить без интернета",
+    "label": "OOS"
+  },
+  {
+    "text": "Сделай видеозвонок родителям",
+    "label": "Communication"
+  },
+  {
+    "text": "Объясни, как управлять временем",
+    "label": "OOS"
+  },
+  {
+    "text": "Закрой дверь в подъезд",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закажи такси на работу",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Установи режим отопления",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Узнай, не отклонился ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Включай телевизор в гостиной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Узнай статус водителя",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Поставь напоминание на завтра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Включи подкаст \"Радио России\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Сколько времени до полуночи?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что нового в науке?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что делать, если боюсь летать?",
+    "label": "OOS"
+  },
+  {
+    "text": "Отправь видео в сообщение",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни через 1 час о уборке",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Есть ли пробки сейчас?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди плейлист с джазом",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Выключи кондиционер в кабинете",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Пришли сообщение другу сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Где мои деньги?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не просрочил ли посылку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Заказать доставку еды в 18:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Сыграй видео \"Танцы на улице\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Покажи видео в чат",
+    "label": "Communication"
+  },
+  {
+    "text": "Уведоми о задержке в поезде",
+    "label": "Communication"
+  },
+  {
+    "text": "Как там мой заказ из магазина?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Установи температуру на 24 градуса",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Напомни о встрече в 19:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Как сделать косметику без химии?",
+    "label": "OOS"
+  },
+  {
+    "text": "Отключи розетку в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Мой заказ задерживается?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Бронь столика в 19:00 на четверых",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Какой путь до университета?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как у моего заказа дела?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Воспроизведи видео с путешествиями",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Установи будильник на 12 часов",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Какой маршрут к университету?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Включи радио \"Русский Радио\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Позвони родителям прямо сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Как пройти к магазину?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Закажи доставку пиццы на дом",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Повысь температуру на 1 градус",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Снизи яркость лампы на балконе",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Где мой трансфер?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не пришёл ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой сейчас курс фунта к рублю?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Включи термостат в комнате",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Что такое генетика?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Казани сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Объясни, как жить без денег",
+    "label": "OOS"
+  },
+  {
+    "text": "Куда ехать до банка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Как пройти к кафе?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Открой видео с танцующими дельфинами",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Пришли голосовое в вайбер",
+    "label": "Communication"
+  },
+  {
+    "text": "Не опоздал ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "помоги написать резюме",
+    "label": "OOS"
+  },
+  {
+    "text": "Что такое климатические изменения?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Включи ночник в гардеробной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Напомни мне о телефонном звонке",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Что такое метеорит?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько км до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Напомни мне о отдыхе в 20:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Покажи сериал \"Наркотики\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Составь мне загадку про овощи",
+    "label": "OOS"
+  },
+  {
+    "text": "Что происходит в Сирии сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит на Кавказе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Расскажи о жизни в подводном мире",
+    "label": "OOS"
+  },
+  {
+    "text": "Как разогреть кофе в холодном помещении",
+    "label": "OOS"
+  },
+  {
+    "text": "Включи подкаст \"Любовь и семья\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Отправь электронное письмо клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли текст отцу сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Обновился ли статус?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Установи 19 градусов в спальне",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Объясни, почему небо синее?",
+    "label": "OOS"
+  },
+  {
+    "text": "Включи свет в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Какие уроки в школе на этой неделе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Позвони мне через час",
+    "label": "Communication"
+  },
+  {
+    "text": "проверь статус доставки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Выключи свет в коридоре",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Проиграй подкаст \"Секреты успеха\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Уточни детали у партнёра",
+    "label": "Communication"
+  },
+  {
+    "text": "Какие новости о политике?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Выключи розетку для фена",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Объясни, почему снится кошмар",
+    "label": "OOS"
+  },
+  {
+    "text": "Забронируй номер в отеле на завтра",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Какие фильмы снял Кристофер Нолан?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Заведи будильник на 10 утра",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Бронь стола в ресторане на 5 человек",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Включи вентилятор в зале",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Поставь напоминание в 22:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Воспроизведи видео \"Танцы в темноте\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Воспроизведи песню \"Солнце\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Найди ближайшее метро",
+    "label": "Navigation"
+  },
+  {
+    "text": "Включи музыку в стиле джаз",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Что с моим рейсом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какие уроки будут завтра в школе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Подскажи, как выучить иностранный язык",
+    "label": "OOS"
+  },
+  {
+    "text": "Расскажи, что такое биография?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Увеличь яркость в ванной",
+    "label": "SmartHomeControl"
+  },
+  {
+    "text": "Закажи суши на ужин к 20:00",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Проверь, не пришёл ли товар",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Расскажи, как изменить мир к лучшему",
+    "label": "OOS"
+  },
+  {
+    "text": "Поставь подкаст \"Звёздные войны\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Напиши сообщение коллеге",
+    "label": "Communication"
+  },
+  {
+    "text": "Какой кратчайший путь?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Напиши учителю о проблеме",
+    "label": "Communication"
+  },
+  {
+    "text": "Что за река в Канаде?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Напомни о дедлайне в 18:30",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Что с погодой в Казани?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Покажи, как устроить идеальный день",
+    "label": "OOS"
+  },
+  {
+    "text": "Сколько ехать до ближайшего магазина?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Найди подкаст \"Тайны истории\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Уточни маршрут до парка?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Сколько стоит бензин в Казани?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как сделать кулич на Пасху?",
+    "label": "OOS"
+  },
+  {
+    "text": "Как там мои деньги?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Кто играет в сериале \"Сумерки\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какое время в пути до площади Победы?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Уведоми меня о встрече в 14:00",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Статус моего рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Напомни о встрече в 10",
+    "label": "Communication"
+  },
+  {
+    "text": "Какой путь до больницы короче?",
+    "label": "Navigation"
+  },
+  {
+    "text": "Закажи такси до вокзала через час",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Проверь мою посылку",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Поставь подкаст \"Музыка 24\"",
+    "label": "PlayMedia"
+  },
+  {
+    "text": "Напомни мне позвонить другу в 7",
+    "label": "SetReminder"
+  },
+  {
+    "text": "проверь баланс на счёте",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Создай напоминание о встрече",
+    "label": "SetReminder"
+  },
+  {
+    "text": "Бронь столика в кафе на завтра в 18:30",
+    "label": "BookOrOrder"
+  },
+  {
+    "text": "Напомни мне о прогулке в 19:00",
+    "label": "SetReminder"
+  }
+]

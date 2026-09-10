@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "Проверь баланс на карте",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь статус моей посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь статус заказа",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какие у меня деньги на счёте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько до посылки осталось?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит мой рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с рейсом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мои вещи?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Скажи, есть ли бронь",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус рейса, скажи",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотрю статус посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус заказа №456?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не закончилась ли оплата",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Куда отправили мою посылку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточните, отправили ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли бронь на завтра?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какие новости по заказу?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до баланса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не отложили ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Каков статус моего заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда будет оплачен заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда придет посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько стоит поездка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "когда прибудет мой заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не ушёл ли баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Отследи статус посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у моего баланса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Спроси, не отложили ли посылку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни статус посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не украдли ли мою посылку",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда отгрузят заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, пришёл ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до появления?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь рейс SU123",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько на моей карте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не отменён ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько до поступления?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, где мой заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, оплачен ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько на счету?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь статус рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай статус моего рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мои документы на посылку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Информируй о статусе баланса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли статус у рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько ждать посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какая сейчас сумма на балансе?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как идёт бронь?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с моей посылкой?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Осталось до заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько до появления?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с моим балансом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не отложили ли посылку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотри, где посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось на счету?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Подтверди, оплатили ли?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какие новости по посылке?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, где посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь статус баланса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не утерян ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какие изменения в статусе?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Осталось до рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не отложили ли доставку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит бронь?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что по посылке?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда закроется заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус моего счета?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Осталось до посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не пришла ли посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мой номер посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Моя посылка опоздала?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как там моя доставка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как там моя посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как обстоят дела с балансом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай баланс на карте",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда приходит посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Информация по балансу?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь статус заказа, пожалуйста",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как идёт посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Показывай статус посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, отправили ли посылку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда поступит заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда отправят посылку?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уже в пути?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не потерялась ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит поездка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, отправили ли посылку",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "где сейчас мой водитель такси",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где сейчас моя посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Спроси, не отправили ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не пришёл ли водитель",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Оплачен ли мой заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "где моя посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, не задержали ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Подтверди, не пришла ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда закончится баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не задержался ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как там мои вещи?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Оплатил ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какие деньги на карте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "когда будет мой заказ из ресторана",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус моего заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как идет поездка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Каков статус моего баланса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, отправили ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда обновится баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Покажи статус баланса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "какой статус моего рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит мой заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли бронь?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с моим бронированием?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как идёт оплата?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с заказом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, отправили ли посылку",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не ушёл ли баланс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь статус моего рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не утерян ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько до окончания оплаты?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотри статус рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не сорвался ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько уже прошло времени на рейсе?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Подтверди, не прибыл ли поезд",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Скоро ли прибудет посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не задержался ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда отправят мою бронь?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотри статус баланса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверьте статус рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько денег осталось?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как там посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда начнется рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мои багажные бирки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не утерян ли посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни статус рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда закроется счёт?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Чего ждать от посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Подтверждён ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай статус посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, пришёл ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Расскажи о статусе рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, не отменен ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточните, пришла ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Осталось до получения?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где водитель сейчас?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотри, не пришла ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где находится мой заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, оплатили ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Остался ли багаж?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не задержали ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не отменён ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не пришёл ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, пришла ли посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус моего трансфера?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, оплатили ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "сколько денег на карте",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда посылка приедет?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как идёт доставка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мой заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда будет посылка из магазина?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотри, не пришёл ли товар",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Каков текущий статус?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай статус рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотри, пришёл ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни статус баланса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не опоздал ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Определи, отправили ли посылку",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, пришла ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мой трансферный номер?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не ушёл ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не сгорел ли баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Подтверди, оплатили ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не истёк ли срок",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не пришёл ли?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как там водитель?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Обновился ли баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Покажи баланс на карте",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит статус рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Покажи статус бронирования",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как с посылкой?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мои документы?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не отложили ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Куда направлен рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не опоздал ли поезд",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как дела с заказом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где мой заказ сейчас?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Ушёл ли баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не отменён ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли деньги на счёте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не прибыл ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь баланс карты",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли мои посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось на счёте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда будет посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у брони?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с посылкой?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не закончился ли баланс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не пришёл ли товар",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось по рейсу?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не пришла ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит моя посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у моей посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как идёт рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Покажи, завершился ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни статус заказа",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не завершился ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у моего заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, не прибыл ли поезд",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не пришёл ли заказ, спроси",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Осталось ли место в рейсе?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит мое задание?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с балансом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус моего водителя?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Спроси о статусе посылки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Остался ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, не сгорел ли баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у моей заявки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда приедет трансфер?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "когда отправят мой заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Покажи, сколько осталось на балансе",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не сгорел ли баланс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как проходит доставка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, улетел ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой баланс у меня?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что с моим б",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Выясни, не отменен ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой баланс на карте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не потерялась ли посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не утерян ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось на счете?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда будет готов заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Осталось ли на счёте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Покажи статус рейса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не пришла ли посылка",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, пришёл ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус заказа, пожалуйста",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, не сорвался ли рейс",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько на счёте?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус посылки, пожалуйста",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько ещё ждать?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Что там с заказом?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Посмотри баланс на карте",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус моего заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как там мой заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Прибыл ли рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Куда уехал водитель?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не пришёл ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Как идёт мой заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где находится рейс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Статус моей посылки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не прибыл ли товар?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, есть ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до оплаты?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где находится посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни, не отменили ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай, пришёл ли заказ",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай статус баланса",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько осталось до поставки?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Есть ли у меня баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Куда ушла посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус рейса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Какой статус у баланса?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Когда закончится счёт?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Мой рейс уже прибыл?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько до заказа?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Где находится моя посылка?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Не оплатили ли заказ?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Проверь, не потеряли ли посылку",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Остался ли баланс?",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Уточни статус доставки",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Узнай статус посылки сейчас",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "отследи мою посылку",
+    "label": "CheckStatus"
+  },
+  {
+    "text": "Сколько на карте?",
+    "label": "CheckStatus"
+  }
+]

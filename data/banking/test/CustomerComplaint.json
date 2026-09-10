@@ -1,0 +1,142 @@
+[
+  {
+    "text": "можно приложение не работает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как меня обманули с заказом",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как банк нарушил договор",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как транзакция отклонена без причины",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "пришла СМС о списании которого не делал",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "некорректно начислены проценты пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно сайт не принимает мой промокод",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно транзакция отклонена без причины",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно банк нарушил договор",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хочу пожаловаться на обслуживание пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "качество товара очень низкое",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно служба поддержки не отвечает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "обещанный кэшбэк не начислен пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как двойное списание средств",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не получил кэшбэк",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "обещанный кэшбэк не начислен",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "посылка пришла вскрытой пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "платёж завис уже третий день",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно двойное списание средств",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сотрудник дал неверную информацию пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "ошибочно заблокировали карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "почему такие высокие комиссии",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "в выписке ошибка по дате",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как банк не принимает мою карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "вернули не полную сумму",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "служба поддержки не отвечает пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "банк нарушил договор пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "платёж завис уже третий день пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как не могу дозвониться в поддержку",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как хочу обратиться в Центробанк",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как товар не соответствует описанию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "двойное списание средств",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно качество товара очень низкое",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как неправильный курс при конвертации",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "интернет-банк не открывается пожалуйста",
+    "label": "CustomerComplaint"
+  }
+]

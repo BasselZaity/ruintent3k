@@ -1,0 +1,37 @@
+[
+  {
+    "fraction": 0.1,
+    "n_train": 252,
+    "f1_weighted": 92.14,
+    "oos_f1": 90.91,
+    "latency_ms": 12.5
+  },
+  {
+    "fraction": 0.25,
+    "n_train": 630,
+    "f1_weighted": 97.04,
+    "oos_f1": 98.31,
+    "latency_ms": 12.2
+  },
+  {
+    "fraction": 0.5,
+    "n_train": 1260,
+    "f1_weighted": 97.77,
+    "oos_f1": 95.8,
+    "latency_ms": 13.3
+  },
+  {
+    "fraction": 0.75,
+    "n_train": 1890,
+    "f1_weighted": 97.95,
+    "oos_f1": 95.8,
+    "latency_ms": 13.1
+  },
+  {
+    "fraction": 1.0,
+    "n_train": 2520,
+    "f1_weighted": 96.09,
+    "oos_f1": 94.21,
+    "latency_ms": 12.2
+  }
+]

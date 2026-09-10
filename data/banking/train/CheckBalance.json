@@ -1,0 +1,402 @@
+[
+  {
+    "text": "узнать баланс кредитной карты пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как как много денег на моём вкладе сейчас",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно покажи баланс счёта",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько на карте для путешествий",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно проверь баланс моей карты",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно есть ли деньги на счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько денег на моей дебетовке",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "какой у меня остаток на карточке",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "какой лимит на снятие наличных пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "баланс на конец вчерашнего дня",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно покажи мой овердрафт",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько денег можно снять сейчас",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно узнать задолженность по карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "покажи баланс долларового счёта пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как какой баланс на кошельке",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько осталось до лимита",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнай мой лимит по карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько денег на резервном счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько денег на резервном счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько можно потратить",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько денег осталось на счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "проверить остаток средств",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнать статус моего вклада",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно покажи баланс долларового счёта",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как показать мой овердрафт",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как показать мой текущий баланс",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "какой долг по кредитной карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько у меня на счёте прямо сейчас",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнай баланс моего вклада",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как баланс на конец вчерашнего дня",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как много денег на моём вкладе сейчас",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно мой текущий баланс по кредиту",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "покажи мой текущий баланс",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "покажи мой овердрафт",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько можно потратить",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "покажи все мои счета и остатки пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "проверь баланс моей карты пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как узнай мой лимит по карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "хватит ли денег на покупку",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как мой текущий баланс по кредиту",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как есть ли деньги на счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько у меня на счёте прямо сейчас пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько у меня на счёте прямо сейчас",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно баланс на конец вчерашнего дня",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько у меня на счёте прямо сейчас",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "какой у меня остаток на карточке пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно проверь баланс в евро",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько на дебетовой карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько дней до следующего платежа пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько денег на моей дебетовке",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно узнай баланс моего вклада",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнай мой лимит по карте пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько можно потратить",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно узнай мой лимит по карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько на карте для путешествий",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько денег у меня на карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как проверить баланс моей карты",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как узнать статус моего вклада",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнать баланс кредитной карты",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько денег на резервном счёте пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно какой у меня остаток на карточке",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "есть ли задолженность по карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько на дебетовой карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как показать баланс долларового счёта",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько потрачено в этом месяце",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнать задолженность по карте пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно проверить остаток средств",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "покажи все мои счета и остатки",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "какой лимит на снятие наличных",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько бонусных баллов накопилось",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько списали в прошлом месяце",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как показать последние операции по счёту",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "проверить остаток средств пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "остаток по кредитной линии пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как проверить остаток средств",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько списали в прошлом месяце",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно проверь мой кредитный лимит",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "показать последние операции по счёту пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "проверь мой кредитный лимит пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как сколько списали в прошлом месяце",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько потрачено в этом месяце пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно баланс по всем картам пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько денег осталось на счёте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно узнай сколько на карте Мир",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно узнать статус моего вклада",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнай сколько на карте Мир",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "баланс по всем картам пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно проверь баланс счёта для бизнеса",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько дней до следующего платежа",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как проверить баланс в евро",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько денег на моей дебетовке пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "узнай сколько на карте Мир пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно проверь мой депозит",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно сколько денег у меня на карте",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как узнай баланс моего вклада",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "мой текущий баланс по кредиту пожалуйста",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "сколько бонусных баллов накопилось",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "как остаток по кредитной линии",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "можно покажи мой текущий баланс",
+    "label": "CheckBalance"
+  },
+  {
+    "text": "покажи баланс счёта пожалуйста",
+    "label": "CheckBalance"
+  }
+]

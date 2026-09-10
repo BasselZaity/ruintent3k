@@ -1,0 +1,402 @@
+[
+  {
+    "text": "как нет ответа на мою претензию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "мошеннические операции по карте",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "ошибка при оплате картой онлайн пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как мошеннические операции по карте",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "меня обманули с заказом пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно меня обманули с заказом",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "кредитная заявка отклонена без объяснений",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как перевод завис в обработке",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не пришло уведомление о платеже пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как карта заблокирована без причины",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "долго ждать у кассы в вашем банке пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как почему такие высокие комиссии",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не могу дозвониться в поддержку пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно потерял деньги из-за ошибки системы",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "карту украли пожалуйста заблокируйте пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "кредитная заявка отклонена без объяснений пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не могу войти в личный кабинет",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно сроки нарушены никто не отвечает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно банк не принимает мою карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "у меня списали лишние деньги",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "некорректно начислены проценты",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как банкомат сломан деньги не выдаёт",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "интернет-банк не открывается",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "мошеннические операции по карте пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "операция не прошла но деньги списаны",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно долго ждать у кассы в вашем банке",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хочу обратиться в Центробанк пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "приложение не работает пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как некорректно начислены проценты",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно кредитная заявка отклонена без объяснений",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "товар не соответствует описанию пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сроки нарушены никто не отвечает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "банк не принимает мою карту",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "карта заблокирована без причины пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "ошибка при оплате картой онлайн",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не могу войти в личный кабинет пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как неправильно списали комиссию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно вернули не полную сумму",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно операция не прошла но деньги списаны",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как операция не прошла но деньги списаны",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно не могу войти в личный кабинет",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно не могу дозвониться в поддержку",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как не прошёл платёж хотя деньги есть",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "двойное списание средств пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как платёж завис уже третий день",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно не прошёл платёж хотя деньги есть",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно карта заблокирована без причины",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "неправильный курс при конвертации",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не прошёл платёж хотя деньги есть",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "служба поддержки не отвечает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как хочу пожаловаться на обслуживание",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как долго ждать у кассы в вашем банке",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как пришла СМС о списании которого не делал",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно товар не соответствует описанию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как услуга подключена без моего согласия",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно почему такие высокие комиссии",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "курьер не приехал в оговоренное время",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "карта заблокирована без причины",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно в выписке ошибка по дате",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "неправильный курс при конвертации пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "в выписке ошибка по дате пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно сотрудник дал неверную информацию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как в выписке ошибка по дате",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как карту украли пожалуйста заблокируйте",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "хочу обратиться в Центробанк",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как приложение не работает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "долго ждать у кассы в вашем банке",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как служба поддержки не отвечает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно ошибка при оплате картой онлайн",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "мне хамит ваш сотрудник пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как сотрудник дал неверную информацию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "меня обманули с заказом",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как не пришло уведомление о платеже",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "карту украли пожалуйста заблокируйте",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как потерял деньги из-за ошибки системы",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "деньги не дошли до получателя пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "потерял деньги из-за ошибки системы",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как сроки нарушены никто не отвечает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно пришла СМС о списании которого не делал",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно банкомат сломан деньги не выдаёт",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сайт не принимает мой промокод пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "транзакция отклонена без причины",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно услуга подключена без моего согласия",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как не могу войти в личный кабинет",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "приложение не работает",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как приложение вылетает при оплате",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "сотрудник дал неверную информацию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "качество товара очень низкое пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "мне хамит ваш сотрудник",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно перевод завис в обработке",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "не прошёл платёж хотя деньги есть пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как вернули не полную сумму",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "почему такие высокие комиссии пожалуйста",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно у меня списали лишние деньги",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "можно курьер не приехал в оговоренное время",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как кредитная заявка отклонена без объяснений",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "нет ответа на мою претензию",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "как деньги не дошли до получателя",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "перевод завис в обработке",
+    "label": "CustomerComplaint"
+  },
+  {
+    "text": "приложение вылетает при оплате пожалуйста",
+    "label": "CustomerComplaint"
+  }
+]

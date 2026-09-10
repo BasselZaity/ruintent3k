@@ -1,0 +1,20 @@
+{
+  "domain": "banking_ecommerce_support",
+  "source": "hand_crafted",
+  "classes": [
+    "CheckBalance",
+    "TransferMoney",
+    "PayBill",
+    "TrackOrder",
+    "ReturnProduct",
+    "ProductInquiry",
+    "CustomerComplaint",
+    "OpenAccount"
+  ],
+  "splits": {
+    "train": 100,
+    "val": 25,
+    "test": 35
+  },
+  "total": 1280
+}

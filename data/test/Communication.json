@@ -1,0 +1,242 @@
+[
+  {
+    "text": "Запиши голосовое для коллеги",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли текст отцу сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни о встрече вчера",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни о встрече в 10",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши смс бабушке",
+    "label": "Communication"
+  },
+  {
+    "text": "Покажи видео в чат",
+    "label": "Communication"
+  },
+  {
+    "text": "Сделай перезвон клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "сделай видеозвонок сестре",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь сообщение в группу",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли сообщение другу сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Уточни детали у партнёра",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши сообщение коллеге",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши письмо партнеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Уведоми о новом сообщении",
+    "label": "Communication"
+  },
+  {
+    "text": "Запиши голосовое для работы",
+    "label": "Communication"
+  },
+  {
+    "text": "Свяжись с менеджером",
+    "label": "Communication"
+  },
+  {
+    "text": "Уведоми сотрудника о срочном деле",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли голосовое сообщение",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли файл на почту",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони коллеге по работе",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь электронное письмо клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони мне через час",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони коллеге через полчаса",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони клиенту через час",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь письмо коллеге",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши учителю о проблеме",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь голосовое на почту",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли уведомление клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Сделай звонок бабушке",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони через 15 минут",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони коллеге срочно",
+    "label": "Communication"
+  },
+  {
+    "text": "Свяжись с коллегой сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши сообщение партнеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Оставь голосовое для друга",
+    "label": "Communication"
+  },
+  {
+    "text": "Найди пропущенные звонки",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни о дне рождения",
+    "label": "Communication"
+  },
+  {
+    "text": "Напомни клиенту о встрече",
+    "label": "Communication"
+  },
+  {
+    "text": "Уведоми о задержке",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь письмо на работу",
+    "label": "Communication"
+  },
+  {
+    "text": "Забери сообщение от коллеги",
+    "label": "Communication"
+  },
+  {
+    "text": "Откликнуться на сообщение",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони другу срочно",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь видео в сообщение",
+    "label": "Communication"
+  },
+  {
+    "text": "Напиши сообщение другу",
+    "label": "Communication"
+  },
+  {
+    "text": "Перешли фото в группу",
+    "label": "Communication"
+  },
+  {
+    "text": "Уведоми о задержке в поезде",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь файл коллеге",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь голосовое для друга",
+    "label": "Communication"
+  },
+  {
+    "text": "Установи напоминание о звонке",
+    "label": "Communication"
+  },
+  {
+    "text": "Сделай звонок по контакту",
+    "label": "Communication"
+  },
+  {
+    "text": "Сделай видеозвонок родителям",
+    "label": "Communication"
+  },
+  {
+    "text": "Позвони родителям прямо сейчас",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли голосовое в вайбер",
+    "label": "Communication"
+  },
+  {
+    "text": "Отправь письмо клиенту",
+    "label": "Communication"
+  },
+  {
+    "text": "Звони родственнику позже",
+    "label": "Communication"
+  },
+  {
+    "text": "Сохранить письмо в папку",
+    "label": "Communication"
+  },
+  {
+    "text": "Найди старое письмо",
+    "label": "Communication"
+  },
+  {
+    "text": "Сделай звонок клиенту через 10 минут",
+    "label": "Communication"
+  },
+  {
+    "text": "Составь письмо партнеру",
+    "label": "Communication"
+  },
+  {
+    "text": "Пришли смс подруге с утра",
+    "label": "Communication"
+  }
+]

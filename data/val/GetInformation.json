@@ -1,0 +1,242 @@
+[
+  {
+    "text": "Какая температура в Екатеринбурге?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "какая температура кипения воды",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит iPhone 15 сейчас?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько лет существует Россия?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал стихи о севере?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какое озеро самое глубокое?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько сейчас стоит бензин?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за событие в Казани?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие улицы в Москве самые широкие?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой прогноз на завтра в Краснодаре?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Расскажи о последних событиях в спорте",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в заголовках про политику?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Питере?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое гравитация?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие фильмы идут в кинотеатре?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется столи",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас курс евро?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой у Китая президент?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Когда будет следующий запуск SpaceX?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько людей на Земле?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм «Пацаны»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что в новостях про космос?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит слово \"эврика\"?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Новосибирске?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое квантовый компьютер?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется книга Достоевского?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Почему дождь падает вниз?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит бензин в Москве?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за фильм «Побег из Шоушенка»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько литров воды в океане?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что происходит в Канаде сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая температура в Казани?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие сегодня хоккейные матчи?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие новости в мире сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "кто изобрёл интернет",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стран в Европе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что делает кошка, когда спит?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит перелёт в Тбилиси?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой будет дождь в Новосибирске?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Как называется столица Италии?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит бензин в США?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько стоит монета 1985 года?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что нового в кино на этой неделе?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое вирус?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Почему небо голубое?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Кто написал роман «Преступление и наказание»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за новость в СМИ сегодня?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сегодня курс биткоина?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "сколько стоит доллар",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие сегодня акции?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какая погода в Санкт-Петербурге завтра?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сейчас курс рубля к доллару?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какой сегодня прогноз по метео?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что такое инфляция?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что за проект SpaceX?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Какие страны в Азии?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Сколько литров в баке у машины?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что включает в себя космос?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит слово «эпидемия»?",
+    "label": "GetInformation"
+  },
+  {
+    "text": "Что значит \"гипербола\"?",
+    "label": "GetInformation"
+  }
+]

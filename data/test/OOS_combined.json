@@ -1,0 +1,962 @@
+[
+  {
+    "text": "Почему звезды светят?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Вспомни, как учили в школе",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как научиться шить костюмы?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Подскажи, как выучить иностранный язык",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Напиши историю про космос",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Объясни, почему снится кошмар",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Напиши стихотворение про дождь",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи о жизни динозавров?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Почему пчелы не летают в дождь?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "напиши мне стихотворение про кота",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как понять, что ты прав?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Объясни, что такое душа",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Покажи, как танцевать брейкданс",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как улучшить память?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Что значит быть собой?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи, как изменить мир к лучшему",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи о жизни в подводном мире",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как убедиться в правде?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Спроси, как я могу помочь тебе",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Сделай мне список идей для проекта",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как начать свой бизнес?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как разогреть кофе в холодном помещении",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как объяснить ребенку теорию относительности?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи про миф о Персее",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Покажи, как устроить идеальный день",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи анекдот про программистов",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи о путешествии в Африку",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Сравни яблоко и грушу по вкусу",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Подумай, как улучшить мир",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Сравни книги и фильмы",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Объясни, как жить без денег",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Что делать, если боюсь летать?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Объясни, как управлять временем",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как улучшить слух?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Подскажи, как стать смелее",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Что делает человека уникальным?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Объясни, почему небо синее?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Составь меню на завтрак",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "помоги написать резюме",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Найди рецепт здорового завтрака",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи о жизни пчел",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Составь мне загадку про овощи",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как выбрать подарок для бабушки?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Объясни, почему ночью темно",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как стать известным писателем?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как научиться говорить на английском",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как сделать кулич на Пасху?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Помоги составить сценарий для фильма",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как научиться играть на скрипке?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Придумай загадку про звёзды",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Составь анекдот про утку",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи, как жить без интернета",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как сделать вкусный салат?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как объяснить любовь машине?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как стать известным музыкантом?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Помоги написать сценарий",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как сделать косметику без химии?",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Расскажи анекдот про программиста",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Как приготовить домашний ко",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "Напиши письмо другу",
+    "label": "OOS",
+    "source": "generated"
+  },
+  {
+    "text": "кто-нибудь знает нормальный сериал для вечера",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "опять понедельник, ненавижу работу",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему всё так дорого стало",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "посоветуйте хороший ноутбук до пятидесяти тысяч",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как вы справляетесь с прокрастинацией",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "что почитать из фантастики в этом году",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "у меня снова не работает интернет",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "кто смотрел последний сезон этого шоу",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "сосед опять шумит в два ночи что делать",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "какой телефон лучше взять в этом году",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "объясните мне наконец как работает биткоин",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "жизнь слишком короткая чтобы терпеть плохой кофе",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "посоветуйте игру на вечер",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "где лучше провести отпуск этим летом",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как похудеть без диет вообще реально",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "подскажите рецепт пасты как в ресторане",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "снова не могу уснуть в три ночи",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "кто-нибудь ещё смотрит аниме в двадцать пять лет",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему мои коллеги такие странные",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как объяснить маме что такое нфт",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "есть ли смысл учить питон с нуля",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "посоветуйте хорошие наушники для метро",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "когда уже наконец потеплеет",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему коты так много спят",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как перестать залипать в телефон",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "что посмотреть с девушкой в пятницу вечером",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "реально ли выучить английский за год",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "какой банк сейчас лучше для зарплатной карты",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "у меня опять сгорела яичница пока смотрел в телефон",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "подскажите как правильно качать спину в зале",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "что делать если начальник самодур",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как вы относитесь к удалённой работе",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "объясните в чём разница между интровертом и социофобом",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему в России такой плохой сервис",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "какой хороший фильм вышел в этом месяце",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "посоветуйте что почитать по психологии",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как правильно составить резюме для айти",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "кто-то ещё работает в офисе или все уже на удалёнке",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему цены на продукты растут каждый месяц",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "стоит ли брать кредит на машину сейчас",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как понять что уже пора к психологу",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "что делать если облили кофе ноутбук",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "посоветуйте книгу которую вы перечитывали несколько раз",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как начать бегать утром и не бросить через неделю",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему у меня опять кончились деньги до зарплаты",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "кто-нибудь умеет готовить борщ без мяса",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как вы боретесь с выгоранием на работе",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "что думаете про новый айфон стоит брать",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как объяснить ребёнку что деньги не растут на деревьях",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "у кого-нибудь есть опыт переезда в другой город",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему так сложно найти нормальную работу",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "что делать если не можешь выбрать между двумя вариантами",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как избавиться от привычки грызть ногти",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "посоветуйте хороший сериал без насилия и крови",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как вы объясняете родителям что такое инфляция",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "стоит ли идти на вечеринку если устал",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "почему все вокруг такие токсичные",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "как правильно общаться с интровертами",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "что делать если не нравится своя внешность",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "посоветуйте подкаст для длинной дороги",
+    "label": "OOS",
+    "source": "reddit"
+  },
+  {
+    "text": "закажи мне немного удачи",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "забронируй мне место в раю",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "вызови мне вдохновение",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "закажи мне хорошее настроение на утро",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "забронируй мне второй шанс",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "закажи мне победу в споре с женой",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "вызови мне удачу на экзамен",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "напомни мне о смысле жизни утром",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "поставь будильник на мои мечты",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "напомни мне быть счастливым каждый день",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "установи таймер на вечность",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "напомни мне когда закончится этот кошмар",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "поставь напоминание найти себя",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "напомни мне не верить политикам",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "расскажи что слышно в мире",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "скажи мне правду о жизни",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "сколько стоит моя душа",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "когда всё наладится",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "что будет если я уйду с работы",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "сколько осталось до конца света",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "что происходит после смерти",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "GetInformation"
+  },
+  {
+    "text": "включи мне хорошее настроение",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "выключи мою тревогу",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "включи режим счастья",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "установи температуру в отношениях потеплее",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "выключи соседей",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "включи мне совесть",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "сделай тише мысли в голове",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "покажи маршрут к успеху",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "проложи путь к счастливой жизни",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "есть ли пробки на пути к мечте",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "найди выход из этой ситуации",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "покажи дорогу в нормальную жизнь",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "сколько ехать до лучшей версии себя",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "поставь мне на душу что-нибудь",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "включи что-нибудь чтобы забыть её",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "поставь тишину",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "включи звук моей молодости",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "поставь что-нибудь от одиночества",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "воспроизведи мои лучшие воспоминания",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "включи что-нибудь из прошлого",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "PlayMedia"
+  },
+  {
+    "text": "проверь мою совесть",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "когда придёт моя удача",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "какой статус у моей личной жизни",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "проверь баланс моей кармы",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "где сейчас моя уверенность в себе",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "отследи куда делось моё время",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "когда прибудет моё счастье",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  },
+  {
+    "text": "позвони на тот свет",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "отправь сообщение моей совести",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "напиши письмо своему будущему я",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "позвони богу",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "отправь сигнал во вселенную",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "напиши моему прошлому себе",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "позвони в отдел по борьбе с понедельниками",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Communication"
+  },
+  {
+    "text": "закажи мне время назад",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "BookOrOrder"
+  },
+  {
+    "text": "напомни вселенной обо мне",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SetReminder"
+  },
+  {
+    "text": "включи мне режим невидимки",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "SmartHomeControl"
+  },
+  {
+    "text": "проложи маршрут в беззаботное детство",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "Navigation"
+  },
+  {
+    "text": "проверь статус моих нервов",
+    "label": "OOS",
+    "source": "adversarial",
+    "mimics": "CheckStatus"
+  }
+]
