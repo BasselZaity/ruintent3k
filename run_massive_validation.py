@@ -264,27 +264,23 @@ def _load_massive_ru() -> list[dict]:
 
     # ── Strategy 3: datasets-server API ──────────────────────────────
     # MASSIVE returns intent as an integer; map it back to string via
-    # the canonical 60-label list (alphabetical order in the dataset).
+    # the 60-label list in the ClassLabel order of the dataset.
     MASSIVE_ID2STR = [
-        "alarm_query","alarm_remove","alarm_set",
-        "audio_volume_down","audio_volume_mute","audio_volume_other","audio_volume_up",
-        "calendar_query","calendar_remove","calendar_set",
-        "cooking_recipe","datetime_convert","datetime_query",
-        "email_addcontact","email_query","email_querycontact","email_sendemail",
-        "general_joke","general_quirky",
-        "iot_cleaning","iot_coffee","iot_hue_lightchange","iot_hue_lightdim",
-        "iot_hue_lightoff","iot_hue_lighton","iot_hue_lightup",
-        "iot_wemo_off","iot_wemo_on",
-        "lists_createoradd","lists_query","lists_remove",
-        "music_dislikeness","music_likeness","music_query","music_settings",
-        "news_query",
-        "play_audiobook","play_game","play_music","play_podcasts","play_radio",
-        "qa_currency","qa_definition","qa_factoid","qa_maths","qa_stock",
-        "recommendation_events","recommendation_locations","recommendation_movies",
-        "screen_addapp","social_post","social_query","spelling_query",
-        "takeaway_order","takeaway_query",
-        "transport_query","transport_taxi","transport_ticket","transport_traffic",
-        "weather_query",
+        "datetime_query", "iot_hue_lightchange", "transport_ticket", "takeaway_query",
+        "qa_stock", "general_greet", "recommendation_events", "music_dislikeness",
+        "iot_wemo_off", "cooking_recipe", "qa_currency", "transport_traffic",
+        "general_quirky", "weather_query", "audio_volume_up", "email_addcontact",
+        "takeaway_order", "email_querycontact", "iot_hue_lightup", "recommendation_locations",
+        "play_audiobook", "lists_createoradd", "news_query", "alarm_query",
+        "iot_wemo_on", "general_joke", "qa_definition", "social_query",
+        "music_settings", "audio_volume_other", "calendar_remove", "iot_hue_lightdim",
+        "calendar_query", "email_sendemail", "iot_cleaning", "audio_volume_down",
+        "play_radio", "cooking_query", "datetime_convert", "qa_maths",
+        "iot_hue_lightoff", "iot_hue_lighton", "transport_query", "music_likeness",
+        "email_query", "play_music", "audio_volume_mute", "social_post",
+        "alarm_set", "qa_factoid", "calendar_set", "play_game",
+        "alarm_remove", "lists_remove", "transport_taxi", "recommendation_movies",
+        "iot_coffee", "music_query", "play_podcasts", "lists_query",
     ]
     try:
         print("  Trying HF datasets-server API …")

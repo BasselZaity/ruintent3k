@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+saved_models/
+*.log
+__MACOSX/
+.DS_Store
