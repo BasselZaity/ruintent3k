@@ -29,10 +29,15 @@ ollama list           # check available models
 
 ## Step 1 — Dataset
 
-The scripts in this repo expect the dataset to already exist under `data/`
-(`data/train.json`, `data/val.json`, `data/test.json`, plus per-class files
-under `data/train/`, `data/val/`, `data/test/`), and, for the cross-domain
-transfer experiment, `data/banking/` in the same layout.
+The dataset is included under `data/`: `train.json` (2,520 utterances),
+`val.json` (540), `test.json` (540: 480 in-scope and 60 OOS-Gen), and the OOS
+tiers `test/OOS_reddit.json` and `test/OOS_adversarial.json` (60 each), 3,720
+utterances in total. The cross-domain transfer data are under `data/banking/`
+(1,280 utterances, 160 per class; also referred to as RuBanking-1.3k).
+
+In-scope and OOS-Gen utterances were expanded from 10 hand-written seeds per
+class with a local Qwen-family model. The second-stage models also belong to
+the Qwen family.
 
 ## Step 2 — Train CNN-BiLSTM + All Baselines
 
@@ -103,7 +108,8 @@ Stage-2 prompting strategy.
 python ablation_stage2.py --stage2_model qwen3:14b
 ```
 
-Output: `results/ablation_results.json`.
+Output: `results/ablation_results.json` (not stored here). The reported values
+are in `results/extra/ablation_fixed.json`.
 
 ## Run the Core Pipeline at Once
 
@@ -166,7 +172,7 @@ python run_conformal_cascade.py
 python run_confidence_inversion_study.py
 # -> results/extra/confidence_inversion_comparison.json
 
-# External zero-shot validation on the MASSIVE (ru-RU) dataset
+# MASSIVE (ru-RU): stored results withdrawn, see "Corrections"; rerun needed
 pip install datasets   # beyond requirements.txt
 python run_massive_validation.py
 # -> results/extra/massive_validation.json (+ per-model massive_*_seed7.json)
@@ -182,6 +188,21 @@ python run_reproducible_cascade.py --dry_run   # print selected seed only, no LL
 # -> results/escalation_curve.json, results/extra/cascade_oos_recovery.json,
 #    results/extra/massive_validation.json
 ```
+
+## End-to-End Cascade Evaluation
+
+Runs all 660 test utterances through the gates for five LaBSE seeds. The saved
+first-stage logits (`results/revision4/logits_cache.npz`) and LLM answers
+(`results/e2e/raw_*.jsonl`) are included, so the summaries are rebuilt without
+a GPU and without calling a language model:
+
+```bash
+python run_e2e_all_seeds.py --llm qwen3:14b --api openai --workers 8
+python run_e2e_all_seeds.py --llm qwen2.5:32b --workers 8
+```
+
+Standard deviations in `results/e2e/summary_*.json` use n-1; the dissertation
+reports the population form (n).
 
 ## File Structure
 
@@ -207,17 +228,19 @@ python run_reproducible_cascade.py --dry_run   # print selected seed only, no LL
 ├── run_cross_domain_transfer.py      # transfer vs. from-scratch on RuBanking-400
 ├── run_reproducible_cascade.py       # re-run cascade experiments with LaBSE
 ├── requirements.txt
-├── data/                             # dataset (gitignored — provide separately)
+├── run_e2e_all_seeds.py              # end-to-end cascade, 5 seeds
+├── analyse_e2e.py                    # detailed end-to-end analysis
+├── run_revision_experiments.py       # 5-seed calibration and transfer
+├── run_revision4_experiments.py      # 20 retrained models, gates per tier
+├── run_review_audit.py               # train/test overlap audit
+├── data/                             # dataset
 ├── saved_models/                     # trained model checkpoints (gitignored, regenerate via Step 2)
 └── results/                          # JSON results + tables
     └── extra/                        # supplementary-experiment outputs
 ```
 
-`data/` and `saved_models/` are not tracked in the repository. `saved_models/`
-is regenerated locally via Step 2; `data/` must be provided separately in the
-layout described in Step 1. The `results/` and `results/extra/`
-JSON/PNG files in this repo are the outputs produced by the original run and
-are kept as a reference; scripts overwrite them in place when re-run.
+`saved_models/` is not tracked; regenerate it with Step 2. The files in
+`results/` are outputs of the original runs; scripts overwrite them when re-run.
 
 ## Produced Tables
 
@@ -229,16 +252,21 @@ are kept as a reference; scripts overwrite them in place when re-run.
 | XI    | `ablation_stage2.py` | Stage-2 prompt ablation |
 | XII   | `router.py --compare_llms` | LLM fallback comparison (qwen3/llama3/mistral) |
 
-## Notes on Stage-2 Models (vs. paper)
+## Stage-2 Models
 
-The paper uses Claude 3.5 Sonnet (API). This codebase uses Ollama:
+Served locally: qwen2.5:3b, qwen2.5:7b, qwen2.5:32b, qwen3:14b, qwen3:30b-a3b
+and qwen3.6:35b-a3b. The end-to-end evaluation uses qwen3:14b and qwen2.5:32b.
 
-| Paper model         | Ollama equivalent       |
-|---------------------|-------------------------|
-| Claude 3.5 Sonnet   | qwen3:14b               |
-| Claude Haiku 3.5    | qwen3:1.7b / llama3.2   |
-| Qwen3-1.7B          | qwen3:1.7b              |
-| GigaChat-Max        | mistral / mixtral       |
+## Corrections (December 2026)
+
+- **MASSIVE results withdrawn.** The earlier `data/ru-RU.jsonl` had wrong intent
+  labels: integer labels were decoded in alphabetical order instead of the
+  dataset's own order. All values computed from it, including the 9.80%
+  weighted F1 and the confidence-inversion study, are invalid. The labels and the script are fixed; the evaluation
+  has not been rerun yet.
+- **Transfer results** now cover five seeds instead of two.
+- **Prompt ablation:** the outdated `results/ablation_results.json` was removed.
+- **End-to-end evaluation** data and scripts were added.
 
 ## License
 
