@@ -35,6 +35,11 @@ tiers `test/OOS_reddit.json` and `test/OOS_adversarial.json` (60 each), 3,720
 utterances in total. The cross-domain transfer data are under `data/banking/`
 (1,280 utterances, 160 per class; also referred to as RuBanking-1.3k).
 
+`OOS_reddit.json` contains author-written informal queries imitating forum and
+Reddit style. They are not posts collected from Reddit; the file name and the
+`"source": "reddit"` field denote style, not origin. `OOS_adversarial.json` is
+also author-written.
+
 In-scope and OOS-Gen utterances were expanded from 10 hand-written seeds per
 class with a local Qwen-family model. The second-stage models also belong to
 the Qwen family.
@@ -168,15 +173,6 @@ python run_cascade_oos.py --model qwen3:14b --threshold 0.20
 python run_conformal_cascade.py
 # -> results/extra/conformal_cascade.json
 
-# Confidence-inversion study (Section 5.7): trains/evaluates 3 models in-process
-python run_confidence_inversion_study.py
-# -> results/extra/confidence_inversion_comparison.json
-
-# MASSIVE (ru-RU): stored results withdrawn, see "Corrections"; rerun needed
-pip install datasets   # beyond requirements.txt
-python run_massive_validation.py
-# -> results/extra/massive_validation.json (+ per-model massive_*_seed7.json)
-
 # Cross-domain transfer: RuIntent-3k checkpoint vs. from-scratch, on RuBanking-400
 # (expects data/banking/ to already exist)
 python run_cross_domain_transfer.py
@@ -185,8 +181,7 @@ python run_cross_domain_transfer.py
 # Re-runs the cascade experiments using LaBSE instead of ruBERT as Stage-1
 python run_reproducible_cascade.py
 python run_reproducible_cascade.py --dry_run   # print selected seed only, no LLM calls
-# -> results/escalation_curve.json, results/extra/cascade_oos_recovery.json,
-#    results/extra/massive_validation.json
+# -> results/escalation_curve.json, results/extra/cascade_oos_recovery.json
 ```
 
 ## End-to-End Cascade Evaluation
@@ -223,8 +218,6 @@ reports the population form (n).
 ├── run_oos_analysis.py               # OOS detection by subtype + threshold sweep
 ├── run_cascade_oos.py                # cascade OOS recovery
 ├── run_conformal_cascade.py          # split conformal prediction
-├── run_confidence_inversion_study.py # confidence-inversion hypothesis (Section 5.7)
-├── run_massive_validation.py         # external validation on MASSIVE (ru-RU)
 ├── run_cross_domain_transfer.py      # transfer vs. from-scratch on RuBanking-400
 ├── run_reproducible_cascade.py       # re-run cascade experiments with LaBSE
 ├── requirements.txt
@@ -259,11 +252,12 @@ and qwen3.6:35b-a3b. The end-to-end evaluation uses qwen3:14b and qwen2.5:32b.
 
 ## Corrections (December 2026)
 
-- **MASSIVE results withdrawn.** The earlier `data/ru-RU.jsonl` had wrong intent
-  labels: integer labels were decoded in alphabetical order instead of the
-  dataset's own order. All values computed from it, including the 9.80%
-  weighted F1 and the confidence-inversion study, are invalid. The labels and the script are fixed; the evaluation
-  has not been rerun yet.
+- **MASSIVE experiment removed.** An exploratory zero-shot run on MASSIVE (ru-RU)
+  used incorrectly decoded intent labels. Its values, including those in earlier
+  commits, are invalid and should not be used. MASSIVE is not evaluated in this
+  work.
+- **OOS-Reddit description corrected.** These queries are author-written and only
+  imitate forum and Reddit style.
 - **Transfer results** now cover five seeds instead of two.
 - **Prompt ablation:** the outdated `results/ablation_results.json` was removed.
 - **End-to-end evaluation** data and scripts were added.
