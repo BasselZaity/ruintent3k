@@ -6,7 +6,6 @@ Steps performed:
   1. Evaluate all 5 LaBSE seeds → pick closest to 5-seed mean → use for both experiments
   2. Re-run threshold sweep  → results/escalation_curve.json
   3. Re-run cascade OOS recovery → results/extra/cascade_oos_recovery.json
-  4. Re-run MASSIVE validation → results/extra/massive_validation.json
 
 Usage:
     cd experiments/
@@ -262,26 +261,6 @@ def run_cascade_oos(stage1_path: str, stage1_f1: float, dry_run: bool):
     print()
 
 
-# ── step 5: MASSIVE validation ───────────────────────────────────────────────
-
-def run_massive(rubert_path: str, dry_run: bool):
-    print("=" * 60)
-    print("Step 4: MASSIVE zero-shot validation (LaBSE median seed)")
-    print("=" * 60)
-
-    import subprocess
-    cmd = [
-        sys.executable, str(SCRIPT_DIR / "run_massive_validation.py"),
-        "--model_path", rubert_path,
-    ]
-    if dry_run:
-        print(f"  [dry_run] would run: {' '.join(cmd)}\n")
-        return
-    print(f"  Running: {' '.join(cmd)}")
-    subprocess.run(cmd, check=True)
-    print()
-
-
 # ── main ─────────────────────────────────────────────────────────────────────
 
 def main():
@@ -309,14 +288,12 @@ def main():
 
     run_threshold_sweep(rubert_path, rubert_f1, dry_run=False)
     run_cascade_oos(stage1_path, stage1_f1, dry_run=False)
-    run_massive(rubert_path, dry_run=False)
 
     print("=" * 60)
     print("All cascade experiments complete.")
-    print("Update the paper build script with new results from:")
+    print("Results:")
     print(f"  {RESULTS_DIR}/escalation_curve.json")
     print(f"  {RESULTS_DIR}/extra/cascade_oos_recovery.json")
-    print(f"  {RESULTS_DIR}/extra/massive_validation.json")
     print("=" * 60)
 
 

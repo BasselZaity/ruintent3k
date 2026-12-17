@@ -3,7 +3,7 @@ run_oos_analysis.py
 ===================
 Evaluates Stage-1 OOS detection across three subsets:
   • generated   — LLM-generated OOS (original test set)
-  • reddit      — colloquial Russian internet-style OOS
+  • reddit      — author-written informal queries imitating forum and Reddit style
   • adversarial — phrases that mimic in-scope intents
 
 Also sweeps thresholds to find the operating point where OOS recall
