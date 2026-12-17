@@ -1,0 +1,2976 @@
+{
+  "meta": {
+    "llm": "qwen2.5:32b",
+    "classifier": "labse",
+    "seeds": [
+      42,
+      7,
+      13,
+      21,
+      99
+    ],
+    "api": "ollama",
+    "workers": 8
+  },
+  "summary": {
+    "classifier_only": {
+      "inscope_accuracy": {
+        "mean": 98.62,
+        "sd": 0.24
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.25,
+        "sd": 0.44
+      },
+      "inscope_false_rejection": {
+        "mean": 0.25,
+        "sd": 0.18
+      },
+      "inscope_misrouted": {
+        "mean": 1.12,
+        "sd": 0.19
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_recall": {
+        "mean": 95.67,
+        "sd": 1.49
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_recall": {
+        "mean": 73.0,
+        "sd": 4.63
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_recall": {
+        "mean": 35.67,
+        "sd": 9.97
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 0.0,
+        "sd": 0.0
+      }
+    },
+    "llm_only": {
+      "inscope_accuracy": {
+        "mean": 98.04,
+        "sd": 0.11
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.1,
+        "sd": 0.16
+      },
+      "inscope_false_rejection": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.84,
+        "sd": 0.17
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 100.0,
+        "sd": 0.0
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 100.0,
+        "sd": 0.0
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 100.0,
+        "sd": 0.0
+      },
+      "adv_recall": {
+        "mean": 57.33,
+        "sd": 0.91
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 100.0,
+        "sd": 0.0
+      },
+      "llm_ms_p50": {
+        "mean": 1478.94,
+        "sd": 7.71
+      },
+      "llm_ms_p95": {
+        "mean": 1553.86,
+        "sd": 10.98
+      }
+    },
+    "fixed_0.5": {
+      "inscope_accuracy": {
+        "mean": 98.62,
+        "sd": 0.24
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.19,
+        "sd": 0.38
+      },
+      "inscope_false_rejection": {
+        "mean": 0.25,
+        "sd": 0.18
+      },
+      "inscope_misrouted": {
+        "mean": 1.12,
+        "sd": 0.12
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "gen_recall": {
+        "mean": 95.33,
+        "sd": 1.4
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 0.33,
+        "sd": 0.75
+      },
+      "reddit_recall": {
+        "mean": 76.67,
+        "sd": 2.64
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 10.0,
+        "sd": 6.35
+      },
+      "adv_recall": {
+        "mean": 39.0,
+        "sd": 7.69
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 13.0,
+        "sd": 7.21
+      },
+      "llm_ms_p50": {
+        "mean": 1477.12,
+        "sd": 19.25
+      },
+      "llm_ms_p95": {
+        "mean": 1525.8,
+        "sd": 31.21
+      }
+    },
+    "fixed_0.6": {
+      "inscope_accuracy": {
+        "mean": 98.75,
+        "sd": 0.15
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.25,
+        "sd": 0.26
+      },
+      "inscope_false_rejection": {
+        "mean": 0.21,
+        "sd": 0.15
+      },
+      "inscope_misrouted": {
+        "mean": 1.04,
+        "sd": 0.26
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 0.75,
+        "sd": 0.38
+      },
+      "gen_recall": {
+        "mean": 95.0,
+        "sd": 1.18
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 0.67,
+        "sd": 0.91
+      },
+      "reddit_recall": {
+        "mean": 77.34,
+        "sd": 3.84
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 17.0,
+        "sd": 6.6
+      },
+      "adv_recall": {
+        "mean": 40.33,
+        "sd": 5.19
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 21.67,
+        "sd": 9.35
+      },
+      "llm_ms_p50": {
+        "mean": 1480.9,
+        "sd": 19.82
+      },
+      "llm_ms_p95": {
+        "mean": 1523.74,
+        "sd": 12.81
+      }
+    },
+    "fixed_0.7": {
+      "inscope_accuracy": {
+        "mean": 98.83,
+        "sd": 0.19
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.36,
+        "sd": 0.24
+      },
+      "inscope_false_rejection": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.04,
+        "sd": 0.26
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 1.33,
+        "sd": 0.51
+      },
+      "gen_recall": {
+        "mean": 95.0,
+        "sd": 1.18
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 1.67,
+        "sd": 2.04
+      },
+      "reddit_recall": {
+        "mean": 78.0,
+        "sd": 3.61
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 25.67,
+        "sd": 5.96
+      },
+      "adv_recall": {
+        "mean": 42.33,
+        "sd": 6.63
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 32.33,
+        "sd": 10.11
+      },
+      "llm_ms_p50": {
+        "mean": 1480.48,
+        "sd": 19.54
+      },
+      "llm_ms_p95": {
+        "mean": 1528.48,
+        "sd": 10.95
+      }
+    },
+    "fixed_0.75": {
+      "inscope_accuracy": {
+        "mean": 98.79,
+        "sd": 0.35
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.3,
+        "sd": 0.39
+      },
+      "inscope_false_rejection": {
+        "mean": 0.17,
+        "sd": 0.18
+      },
+      "inscope_misrouted": {
+        "mean": 1.04,
+        "sd": 0.39
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 1.62,
+        "sd": 0.58
+      },
+      "gen_recall": {
+        "mean": 94.67,
+        "sd": 0.75
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 2.67,
+        "sd": 1.49
+      },
+      "reddit_recall": {
+        "mean": 77.67,
+        "sd": 4.18
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 29.33,
+        "sd": 8.04
+      },
+      "adv_recall": {
+        "mean": 44.67,
+        "sd": 6.91
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 39.67,
+        "sd": 9.82
+      },
+      "llm_ms_p50": {
+        "mean": 1480.24,
+        "sd": 18.43
+      },
+      "llm_ms_p95": {
+        "mean": 1528.22,
+        "sd": 6.3
+      }
+    },
+    "fixed_0.8": {
+      "inscope_accuracy": {
+        "mean": 98.83,
+        "sd": 0.32
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.3,
+        "sd": 0.39
+      },
+      "inscope_false_rejection": {
+        "mean": 0.17,
+        "sd": 0.09
+      },
+      "inscope_misrouted": {
+        "mean": 1.0,
+        "sd": 0.4
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 1.96,
+        "sd": 0.84
+      },
+      "gen_recall": {
+        "mean": 94.67,
+        "sd": 0.75
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 3.33,
+        "sd": 1.67
+      },
+      "reddit_recall": {
+        "mean": 76.67,
+        "sd": 4.08
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 35.0,
+        "sd": 9.36
+      },
+      "adv_recall": {
+        "mean": 45.67,
+        "sd": 5.84
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 45.67,
+        "sd": 8.71
+      },
+      "llm_ms_p50": {
+        "mean": 1479.98,
+        "sd": 16.52
+      },
+      "llm_ms_p95": {
+        "mean": 1534.26,
+        "sd": 18.63
+      }
+    },
+    "fixed_0.9": {
+      "inscope_accuracy": {
+        "mean": 98.67,
+        "sd": 0.28
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.07,
+        "sd": 0.48
+      },
+      "inscope_false_rejection": {
+        "mean": 0.17,
+        "sd": 0.09
+      },
+      "inscope_misrouted": {
+        "mean": 1.17,
+        "sd": 0.35
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 2.83,
+        "sd": 1.07
+      },
+      "gen_recall": {
+        "mean": 94.0,
+        "sd": 1.49
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 6.0,
+        "sd": 3.46
+      },
+      "reddit_recall": {
+        "mean": 75.33,
+        "sd": 5.19
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 45.0,
+        "sd": 9.21
+      },
+      "adv_recall": {
+        "mean": 47.0,
+        "sd": 5.7
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 60.67,
+        "sd": 11.46
+      },
+      "llm_ms_p50": {
+        "mean": 1478.4,
+        "sd": 16.17
+      },
+      "llm_ms_p95": {
+        "mean": 1533.32,
+        "sd": 16.5
+      }
+    },
+    "fixed_0.99_raw+oos": {
+      "inscope_accuracy": {
+        "mean": 98.5,
+        "sd": 0.31
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.72,
+        "sd": 0.26
+      },
+      "inscope_false_rejection": {
+        "mean": 0.08,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.42,
+        "sd": 0.31
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 7.88,
+        "sd": 6.18
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 97.67,
+        "sd": 0.91
+      },
+      "reddit_recall": {
+        "mean": 74.33,
+        "sd": 4.95
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 98.33,
+        "sd": 2.04
+      },
+      "adv_recall": {
+        "mean": 50.33,
+        "sd": 2.74
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 85.67,
+        "sd": 8.63
+      },
+      "llm_ms_p50": {
+        "mean": 1480.28,
+        "sd": 10.01
+      },
+      "llm_ms_p95": {
+        "mean": 1524.8,
+        "sd": 4.62
+      }
+    },
+    "calibrated_0.05": {
+      "inscope_accuracy": {
+        "mean": 98.58,
+        "sd": 0.23
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.84,
+        "sd": 0.21
+      },
+      "inscope_false_rejection": {
+        "mean": 0.08,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.33,
+        "sd": 0.24
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 3.84,
+        "sd": 0.76
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 97.0,
+        "sd": 0.74
+      },
+      "reddit_recall": {
+        "mean": 74.0,
+        "sd": 4.5
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 95.67,
+        "sd": 1.9
+      },
+      "adv_recall": {
+        "mean": 48.0,
+        "sd": 4.63
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 79.33,
+        "sd": 8.38
+      },
+      "llm_ms_p50": {
+        "mean": 1480.62,
+        "sd": 9.51
+      },
+      "llm_ms_p95": {
+        "mean": 1518.94,
+        "sd": 5.52
+      }
+    },
+    "energy_0.05": {
+      "inscope_accuracy": {
+        "mean": 98.75,
+        "sd": 0.26
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 99.07,
+        "sd": 0.24
+      },
+      "inscope_false_rejection": {
+        "mean": 0.08,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.17,
+        "sd": 0.28
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 4.75,
+        "sd": 1.06
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 97.67,
+        "sd": 0.91
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 98.66,
+        "sd": 0.75
+      },
+      "adv_recall": {
+        "mean": 51.33,
+        "sd": 2.47
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 86.66,
+        "sd": 7.73
+      },
+      "llm_ms_p50": {
+        "mean": 1480.62,
+        "sd": 10.35
+      },
+      "llm_ms_p95": {
+        "mean": 1524.06,
+        "sd": 9.08
+      }
+    },
+    "calibrated_0.10": {
+      "inscope_accuracy": {
+        "mean": 98.41,
+        "sd": 0.19
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.61,
+        "sd": 0.13
+      },
+      "inscope_false_rejection": {
+        "mean": 0.08,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.5,
+        "sd": 0.23
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 7.42,
+        "sd": 0.85
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 98.0,
+        "sd": 0.74
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 98.33,
+        "sd": 1.18
+      },
+      "adv_recall": {
+        "mean": 51.67,
+        "sd": 3.12
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 88.67,
+        "sd": 4.77
+      },
+      "llm_ms_p50": {
+        "mean": 1480.88,
+        "sd": 9.3
+      },
+      "llm_ms_p95": {
+        "mean": 1529.98,
+        "sd": 7.6
+      }
+    },
+    "energy_0.10": {
+      "inscope_accuracy": {
+        "mean": 98.54,
+        "sd": 0.26
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.78,
+        "sd": 0.24
+      },
+      "inscope_false_rejection": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.33,
+        "sd": 0.35
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 8.46,
+        "sd": 1.15
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 98.0,
+        "sd": 0.74
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 99.0,
+        "sd": 0.91
+      },
+      "adv_recall": {
+        "mean": 53.33,
+        "sd": 2.04
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 90.67,
+        "sd": 5.48
+      },
+      "llm_ms_p50": {
+        "mean": 1481.14,
+        "sd": 9.47
+      },
+      "llm_ms_p95": {
+        "mean": 1532.3,
+        "sd": 7.25
+      }
+    },
+    "calibrated_0.15": {
+      "inscope_accuracy": {
+        "mean": 98.37,
+        "sd": 0.18
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.55,
+        "sd": 0.2
+      },
+      "inscope_false_rejection": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.5,
+        "sd": 0.23
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 11.08,
+        "sd": 0.7
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 98.33,
+        "sd": 0.0
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 99.0,
+        "sd": 0.91
+      },
+      "adv_recall": {
+        "mean": 53.0,
+        "sd": 3.2
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 92.33,
+        "sd": 3.25
+      },
+      "llm_ms_p50": {
+        "mean": 1480.58,
+        "sd": 9.13
+      },
+      "llm_ms_p95": {
+        "mean": 1533.16,
+        "sd": 6.36
+      }
+    },
+    "energy_0.15": {
+      "inscope_accuracy": {
+        "mean": 98.46,
+        "sd": 0.19
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.67,
+        "sd": 0.16
+      },
+      "inscope_false_rejection": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.42,
+        "sd": 0.27
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 13.21,
+        "sd": 2.43
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 98.33,
+        "sd": 0.0
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 99.67,
+        "sd": 0.75
+      },
+      "adv_recall": {
+        "mean": 54.67,
+        "sd": 1.83
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 95.0,
+        "sd": 2.04
+      },
+      "llm_ms_p50": {
+        "mean": 1481.5,
+        "sd": 8.44
+      },
+      "llm_ms_p95": {
+        "mean": 1538.46,
+        "sd": 10.83
+      }
+    },
+    "calibrated_0.20": {
+      "inscope_accuracy": {
+        "mean": 98.33,
+        "sd": 0.21
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.5,
+        "sd": 0.24
+      },
+      "inscope_false_rejection": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.54,
+        "sd": 0.24
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 15.42,
+        "sd": 1.13
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 98.66,
+        "sd": 0.75
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 99.67,
+        "sd": 0.75
+      },
+      "adv_recall": {
+        "mean": 53.67,
+        "sd": 2.74
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 94.0,
+        "sd": 3.25
+      },
+      "llm_ms_p50": {
+        "mean": 1480.76,
+        "sd": 8.79
+      },
+      "llm_ms_p95": {
+        "mean": 1535.4,
+        "sd": 6.91
+      }
+    },
+    "energy_0.20": {
+      "inscope_accuracy": {
+        "mean": 98.37,
+        "sd": 0.18
+      },
+      "inscope_accuracy_filtered": {
+        "mean": 98.55,
+        "sd": 0.2
+      },
+      "inscope_false_rejection": {
+        "mean": 0.13,
+        "sd": 0.12
+      },
+      "inscope_misrouted": {
+        "mean": 1.5,
+        "sd": 0.23
+      },
+      "inscope_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "inscope_escalated": {
+        "mean": 19.63,
+        "sd": 3.22
+      },
+      "gen_recall": {
+        "mean": 84.0,
+        "sd": 3.25
+      },
+      "gen_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "gen_escalated": {
+        "mean": 98.33,
+        "sd": 0.0
+      },
+      "reddit_recall": {
+        "mean": 74.67,
+        "sd": 4.47
+      },
+      "reddit_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "reddit_escalated": {
+        "mean": 100.0,
+        "sd": 0.0
+      },
+      "adv_recall": {
+        "mean": 56.0,
+        "sd": 1.9
+      },
+      "adv_invalid": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "adv_escalated": {
+        "mean": 97.33,
+        "sd": 2.24
+      },
+      "llm_ms_p50": {
+        "mean": 1481.26,
+        "sd": 8.2
+      },
+      "llm_ms_p95": {
+        "mean": 1540.02,
+        "sd": 9.56
+      }
+    }
+  },
+  "per_seed": [
+    {
+      "gate": "classifier_only",
+      "seed": 42,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.0,
+      "gen_recall": 96.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 75.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 0.0,
+      "adv_recall": 45.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 0.0
+    },
+    {
+      "gate": "llm_only",
+      "seed": 42,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 97.98,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 100.0,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 100.0,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 58.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 100.0,
+      "llm_ms_p50": 1481.6,
+      "llm_ms_p95": 1557.8
+    },
+    {
+      "gate": "fixed_0.5",
+      "seed": 42,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.0,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 3.33,
+      "adv_recall": 48.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 6.67,
+      "llm_ms_p50": 1468.7,
+      "llm_ms_p95": 1519.3
+    },
+    {
+      "gate": "fixed_0.6",
+      "seed": 42,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.42,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 11.67,
+      "adv_recall": 45.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 13.33,
+      "llm_ms_p50": 1490.3,
+      "llm_ms_p95": 1525.0
+    },
+    {
+      "gate": "fixed_0.7",
+      "seed": 42,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.04,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 21.67,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 30.0,
+      "llm_ms_p50": 1490.5,
+      "llm_ms_p95": 1522.9
+    },
+    {
+      "gate": "fixed_0.75",
+      "seed": 42,
+      "inscope_accuracy": 99.17,
+      "inscope_accuracy_filtered": 99.71,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.62,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.46,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 25.0,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 35.0,
+      "llm_ms_p50": 1490.3,
+      "llm_ms_p95": 1523.1
+    },
+    {
+      "gate": "fixed_0.8",
+      "seed": 42,
+      "inscope_accuracy": 99.17,
+      "inscope_accuracy_filtered": 99.71,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.62,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.46,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 28.33,
+      "adv_recall": 48.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 43.33,
+      "llm_ms_p50": 1490.2,
+      "llm_ms_p95": 1522.6
+    },
+    {
+      "gate": "fixed_0.9",
+      "seed": 42,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 2.08,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 3.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 36.67,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 71.67,
+      "llm_ms_p50": 1482.4,
+      "llm_ms_p95": 1521.5
+    },
+    {
+      "gate": "fixed_0.99_raw+oos",
+      "seed": 42,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 4.38,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1486.2,
+      "llm_ms_p95": 1521.7
+    },
+    {
+      "gate": "calibrated_0.05",
+      "seed": 42,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 4.38,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1486.2,
+      "llm_ms_p95": 1521.7
+    },
+    {
+      "gate": "energy_0.05",
+      "seed": 42,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 5.0,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 55.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 93.33,
+      "llm_ms_p50": 1486.6,
+      "llm_ms_p95": 1522.8
+    },
+    {
+      "gate": "calibrated_0.10",
+      "seed": 42,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 7.5,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 95.0,
+      "llm_ms_p50": 1486.1,
+      "llm_ms_p95": 1523.1
+    },
+    {
+      "gate": "energy_0.10",
+      "seed": 42,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 7.71,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 95.0,
+      "llm_ms_p50": 1486.3,
+      "llm_ms_p95": 1523.1
+    },
+    {
+      "gate": "calibrated_0.15",
+      "seed": 42,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.27,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 11.04,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 58.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 96.67,
+      "llm_ms_p50": 1484.9,
+      "llm_ms_p95": 1525.3
+    },
+    {
+      "gate": "energy_0.15",
+      "seed": 42,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 10.83,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 96.67,
+      "llm_ms_p50": 1486.4,
+      "llm_ms_p95": 1527.0
+    },
+    {
+      "gate": "calibrated_0.20",
+      "seed": 42,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.27,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 14.79,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 100.0,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 58.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 98.33,
+      "llm_ms_p50": 1484.7,
+      "llm_ms_p95": 1526.9
+    },
+    {
+      "gate": "energy_0.20",
+      "seed": 42,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 15.0,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 58.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 98.33,
+      "llm_ms_p50": 1486.0,
+      "llm_ms_p95": 1529.3
+    },
+    {
+      "gate": "classifier_only",
+      "seed": 7,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.42,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.0,
+      "gen_recall": 96.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 0.0,
+      "adv_recall": 23.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 0.0
+    },
+    {
+      "gate": "llm_only",
+      "seed": 7,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 97.98,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 100.0,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 100.0,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 100.0,
+      "llm_ms_p50": 1480.5,
+      "llm_ms_p95": 1553.2
+    },
+    {
+      "gate": "fixed_0.5",
+      "seed": 7,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.42,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.21,
+      "gen_recall": 96.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 18.33,
+      "adv_recall": 35.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 21.67,
+      "llm_ms_p50": 1482.4,
+      "llm_ms_p95": 1513.4
+    },
+    {
+      "gate": "fixed_0.6",
+      "seed": 7,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.62,
+      "gen_recall": 96.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 81.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 23.33,
+      "adv_recall": 41.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 33.33,
+      "llm_ms_p50": 1483.1,
+      "llm_ms_p95": 1519.5
+    },
+    {
+      "gate": "fixed_0.7",
+      "seed": 7,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.46,
+      "gen_recall": 96.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 83.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 31.67,
+      "adv_recall": 43.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 43.33,
+      "llm_ms_p50": 1482.8,
+      "llm_ms_p95": 1525.5
+    },
+    {
+      "gate": "fixed_0.75",
+      "seed": 7,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.46,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 3.33,
+      "reddit_recall": 83.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 40.0,
+      "adv_recall": 43.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 43.33,
+      "llm_ms_p50": 1483.7,
+      "llm_ms_p95": 1524.1
+    },
+    {
+      "gate": "fixed_0.8",
+      "seed": 7,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.67,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 3.33,
+      "reddit_recall": 81.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 45.0,
+      "adv_recall": 46.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 51.67,
+      "llm_ms_p50": 1483.4,
+      "llm_ms_p95": 1523.0
+    },
+    {
+      "gate": "fixed_0.9",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 2.5,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 5.0,
+      "reddit_recall": 81.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 51.67,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 63.33,
+      "llm_ms_p50": 1487.4,
+      "llm_ms_p95": 1527.3
+    },
+    {
+      "gate": "fixed_0.99_raw+oos",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 4.79,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 48.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 80.0,
+      "llm_ms_p50": 1484.5,
+      "llm_ms_p95": 1528.0
+    },
+    {
+      "gate": "calibrated_0.05",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 2.5,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 95.0,
+      "adv_recall": 48.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 70.0,
+      "llm_ms_p50": 1484.1,
+      "llm_ms_p95": 1523.3
+    },
+    {
+      "gate": "energy_0.05",
+      "seed": 7,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 3.33,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 48.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 73.33,
+      "llm_ms_p50": 1484.5,
+      "llm_ms_p95": 1525.2
+    },
+    {
+      "gate": "calibrated_0.10",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 6.67,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 48.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 81.67,
+      "llm_ms_p50": 1484.5,
+      "llm_ms_p95": 1535.6
+    },
+    {
+      "gate": "energy_0.10",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 7.71,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 81.67,
+      "llm_ms_p50": 1484.8,
+      "llm_ms_p95": 1537.1
+    },
+    {
+      "gate": "calibrated_0.15",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 11.04,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1484.4,
+      "llm_ms_p95": 1539.6
+    },
+    {
+      "gate": "energy_0.15",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 15.83,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 95.0,
+      "llm_ms_p50": 1484.5,
+      "llm_ms_p95": 1540.4
+    },
+    {
+      "gate": "calibrated_0.20",
+      "seed": 7,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 15.83,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 91.67,
+      "llm_ms_p50": 1484.5,
+      "llm_ms_p95": 1541.0
+    },
+    {
+      "gate": "energy_0.20",
+      "seed": 7,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.27,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 22.92,
+      "gen_recall": 85.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 98.33,
+      "llm_ms_p50": 1483.0,
+      "llm_ms_p95": 1540.4
+    },
+    {
+      "gate": "classifier_only",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.42,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.0,
+      "gen_recall": 96.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 73.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 0.0,
+      "adv_recall": 40.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 0.0
+    },
+    {
+      "gate": "llm_only",
+      "seed": 13,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.27,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 100.0,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 100.0,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 58.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 100.0,
+      "llm_ms_p50": 1488.8,
+      "llm_ms_p95": 1561.8
+    },
+    {
+      "gate": "fixed_0.5",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.42,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.0,
+      "gen_recall": 96.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 75.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 6.67,
+      "adv_recall": 40.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 5.0,
+      "llm_ms_p50": 1500.2,
+      "llm_ms_p95": 1533.7
+    },
+    {
+      "gate": "fixed_0.6",
+      "seed": 13,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.42,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.42,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 13.33,
+      "adv_recall": 36.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 11.67,
+      "llm_ms_p50": 1499.2,
+      "llm_ms_p95": 1541.3
+    },
+    {
+      "gate": "fixed_0.7",
+      "seed": 13,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.71,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.62,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 18.33,
+      "adv_recall": 38.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 16.67,
+      "llm_ms_p50": 1498.1,
+      "llm_ms_p95": 1539.4
+    },
+    {
+      "gate": "fixed_0.75",
+      "seed": 13,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.71,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.83,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 20.0,
+      "adv_recall": 40.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 25.0,
+      "llm_ms_p50": 1494.4,
+      "llm_ms_p95": 1538.9
+    },
+    {
+      "gate": "fixed_0.8",
+      "seed": 13,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.71,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.04,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 73.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 23.33,
+      "adv_recall": 41.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 31.67,
+      "llm_ms_p50": 1490.7,
+      "llm_ms_p95": 1538.5
+    },
+    {
+      "gate": "fixed_0.9",
+      "seed": 13,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.71,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.67,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 3.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 33.33,
+      "adv_recall": 41.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 41.67,
+      "llm_ms_p50": 1488.3,
+      "llm_ms_p95": 1526.3
+    },
+    {
+      "gate": "fixed_0.99_raw+oos",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 2.92,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 68.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 95.0,
+      "adv_recall": 46.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 73.33,
+      "llm_ms_p50": 1488.6,
+      "llm_ms_p95": 1518.4
+    },
+    {
+      "gate": "calibrated_0.05",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 4.17,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 68.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 95.0,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 83.33,
+      "llm_ms_p50": 1488.6,
+      "llm_ms_p95": 1520.9
+    },
+    {
+      "gate": "energy_0.05",
+      "seed": 13,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 4.38,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 88.33,
+      "llm_ms_p50": 1489.0,
+      "llm_ms_p95": 1538.7
+    },
+    {
+      "gate": "calibrated_0.10",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 6.67,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 96.67,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 88.33,
+      "llm_ms_p50": 1488.9,
+      "llm_ms_p95": 1539.6
+    },
+    {
+      "gate": "energy_0.10",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 7.5,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1489.6,
+      "llm_ms_p95": 1541.7
+    },
+    {
+      "gate": "calibrated_0.15",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 10.0,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1489.0,
+      "llm_ms_p95": 1539.7
+    },
+    {
+      "gate": "energy_0.15",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 10.42,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 91.67,
+      "llm_ms_p50": 1489.7,
+      "llm_ms_p95": 1544.9
+    },
+    {
+      "gate": "calibrated_0.20",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 13.75,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 91.67,
+      "llm_ms_p50": 1489.6,
+      "llm_ms_p95": 1542.1
+    },
+    {
+      "gate": "energy_0.20",
+      "seed": 13,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 17.71,
+      "gen_recall": 88.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 93.33,
+      "llm_ms_p50": 1490.1,
+      "llm_ms_p95": 1546.2
+    },
+    {
+      "gate": "classifier_only",
+      "seed": 21,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.71,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 0.83,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.0,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 75.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 0.0,
+      "adv_recall": 43.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 0.0
+    },
+    {
+      "gate": "llm_only",
+      "seed": 21,
+      "inscope_accuracy": 97.92,
+      "inscope_accuracy_filtered": 97.98,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 100.0,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 100.0,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 100.0,
+      "llm_ms_p50": 1475.9,
+      "llm_ms_p95": 1561.3
+    },
+    {
+      "gate": "fixed_0.5",
+      "seed": 21,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.21,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 6.67,
+      "adv_recall": 43.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 13.33,
+      "llm_ms_p50": 1449.1,
+      "llm_ms_p95": 1489.0
+    },
+    {
+      "gate": "fixed_0.6",
+      "seed": 21,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.04,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 80.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 11.67,
+      "adv_recall": 45.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 21.67,
+      "llm_ms_p50": 1447.3,
+      "llm_ms_p95": 1505.9
+    },
+    {
+      "gate": "fixed_0.7",
+      "seed": 21,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.67,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 25.0,
+      "adv_recall": 46.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 33.33,
+      "llm_ms_p50": 1447.3,
+      "llm_ms_p95": 1514.7
+    },
+    {
+      "gate": "fixed_0.75",
+      "seed": 21,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.42,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 2.08,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 1.67,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 26.67,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 45.0,
+      "llm_ms_p50": 1448.2,
+      "llm_ms_p95": 1527.9
+    },
+    {
+      "gate": "fixed_0.8",
+      "seed": 21,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 3.12,
+      "gen_recall": 95.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 5.0,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 35.0,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 48.33,
+      "llm_ms_p50": 1451.0,
+      "llm_ms_p95": 1522.0
+    },
+    {
+      "gate": "fixed_0.9",
+      "seed": 21,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 3.96,
+      "gen_recall": 93.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 6.67,
+      "reddit_recall": 78.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 51.67,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 60.0,
+      "llm_ms_p50": 1449.8,
+      "llm_ms_p95": 1529.1
+    },
+    {
+      "gate": "fixed_0.99_raw+oos",
+      "seed": 21,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 9.17,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 93.33,
+      "llm_ms_p50": 1463.7,
+      "llm_ms_p95": 1526.4
+    },
+    {
+      "gate": "calibrated_0.05",
+      "seed": 21,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 4.17,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 96.67,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 81.67,
+      "llm_ms_p50": 1464.7,
+      "llm_ms_p95": 1509.4
+    },
+    {
+      "gate": "energy_0.05",
+      "seed": 21,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 4.79,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 88.33,
+      "llm_ms_p50": 1463.1,
+      "llm_ms_p95": 1514.9
+    },
+    {
+      "gate": "calibrated_0.10",
+      "seed": 21,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 7.5,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 88.33,
+      "llm_ms_p50": 1465.4,
+      "llm_ms_p95": 1522.3
+    },
+    {
+      "gate": "energy_0.10",
+      "seed": 21,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 9.38,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 95.0,
+      "llm_ms_p50": 1465.5,
+      "llm_ms_p95": 1530.8
+    },
+    {
+      "gate": "calibrated_0.15",
+      "seed": 21,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 11.88,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 95.0,
+      "llm_ms_p50": 1465.5,
+      "llm_ms_p95": 1531.8
+    },
+    {
+      "gate": "energy_0.15",
+      "seed": 21,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 14.37,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 96.67,
+      "llm_ms_p50": 1468.2,
+      "llm_ms_p95": 1552.0
+    },
+    {
+      "gate": "calibrated_0.20",
+      "seed": 21,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.27,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 16.46,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 96.67,
+      "llm_ms_p50": 1466.8,
+      "llm_ms_p95": 1537.7
+    },
+    {
+      "gate": "energy_0.20",
+      "seed": 21,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.21,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 21.67,
+      "gen_recall": 81.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 76.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 55.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 98.33,
+      "llm_ms_p50": 1468.7,
+      "llm_ms_p95": 1552.2
+    },
+    {
+      "gate": "classifier_only",
+      "seed": 99,
+      "inscope_accuracy": 98.75,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.25,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.0,
+      "gen_recall": 93.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 65.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 0.0,
+      "adv_recall": 26.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 0.0
+    },
+    {
+      "gate": "llm_only",
+      "seed": 99,
+      "inscope_accuracy": 97.92,
+      "inscope_accuracy_filtered": 98.27,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 2.08,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 100.0,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 100.0,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 100.0,
+      "llm_ms_p50": 1467.9,
+      "llm_ms_p95": 1535.2
+    },
+    {
+      "gate": "fixed_0.5",
+      "seed": 99,
+      "inscope_accuracy": 98.96,
+      "inscope_accuracy_filtered": 99.42,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.04,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 0.21,
+      "gen_recall": 93.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 73.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 15.0,
+      "adv_recall": 28.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 18.33,
+      "llm_ms_p50": 1485.2,
+      "llm_ms_p95": 1573.6
+    },
+    {
+      "gate": "fixed_0.6",
+      "seed": 99,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.25,
+      "gen_recall": 93.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 0.0,
+      "reddit_recall": 71.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 25.0,
+      "adv_recall": 33.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 28.33,
+      "llm_ms_p50": 1484.6,
+      "llm_ms_p95": 1527.0
+    },
+    {
+      "gate": "fixed_0.7",
+      "seed": 99,
+      "inscope_accuracy": 98.54,
+      "inscope_accuracy_filtered": 99.13,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.46,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 1.88,
+      "gen_recall": 93.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 5.0,
+      "reddit_recall": 73.33,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 31.67,
+      "adv_recall": 33.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 38.33,
+      "llm_ms_p50": 1483.7,
+      "llm_ms_p95": 1539.9
+    },
+    {
+      "gate": "fixed_0.75",
+      "seed": 99,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 2.29,
+      "gen_recall": 93.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 5.0,
+      "reddit_recall": 71.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 35.0,
+      "adv_recall": 36.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 50.0,
+      "llm_ms_p50": 1484.6,
+      "llm_ms_p95": 1527.1
+    },
+    {
+      "gate": "fixed_0.8",
+      "seed": 99,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 2.5,
+      "gen_recall": 93.33,
+      "gen_invalid": 0.0,
+      "gen_escalated": 5.0,
+      "reddit_recall": 71.67,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 43.33,
+      "adv_recall": 38.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 53.33,
+      "llm_ms_p50": 1484.6,
+      "llm_ms_p95": 1565.2
+    },
+    {
+      "gate": "fixed_0.9",
+      "seed": 99,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 3.96,
+      "gen_recall": 91.67,
+      "gen_invalid": 0.0,
+      "gen_escalated": 11.67,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 51.67,
+      "adv_recall": 40.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 66.67,
+      "llm_ms_p50": 1484.1,
+      "llm_ms_p95": 1562.4
+    },
+    {
+      "gate": "fixed_0.99_raw+oos",
+      "seed": 99,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 18.12,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 91.67,
+      "llm_ms_p50": 1478.4,
+      "llm_ms_p95": 1529.5
+    },
+    {
+      "gate": "calibrated_0.05",
+      "seed": 99,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 3.96,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 96.67,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 93.33,
+      "adv_recall": 40.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 71.67,
+      "llm_ms_p50": 1479.5,
+      "llm_ms_p95": 1519.4
+    },
+    {
+      "gate": "energy_0.05",
+      "seed": 99,
+      "inscope_accuracy": 98.33,
+      "inscope_accuracy_filtered": 98.84,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.67,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 6.25,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1479.9,
+      "llm_ms_p95": 1518.7
+    },
+    {
+      "gate": "calibrated_0.10",
+      "seed": 99,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 8.75,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1479.5,
+      "llm_ms_p95": 1529.3
+    },
+    {
+      "gate": "energy_0.10",
+      "seed": 99,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 10.0,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 91.67,
+      "llm_ms_p50": 1479.5,
+      "llm_ms_p95": 1528.8
+    },
+    {
+      "gate": "calibrated_0.15",
+      "seed": 99,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 11.46,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 98.33,
+      "adv_recall": 50.0,
+      "adv_invalid": 0.0,
+      "adv_escalated": 90.0,
+      "llm_ms_p50": 1479.1,
+      "llm_ms_p95": 1529.4
+    },
+    {
+      "gate": "energy_0.15",
+      "seed": 99,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 14.58,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 53.33,
+      "adv_invalid": 0.0,
+      "adv_escalated": 95.0,
+      "llm_ms_p50": 1478.7,
+      "llm_ms_p95": 1528.0
+    },
+    {
+      "gate": "calibrated_0.20",
+      "seed": 99,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 16.25,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 51.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 91.67,
+      "llm_ms_p50": 1478.2,
+      "llm_ms_p95": 1529.3
+    },
+    {
+      "gate": "energy_0.20",
+      "seed": 99,
+      "inscope_accuracy": 98.12,
+      "inscope_accuracy_filtered": 98.55,
+      "inscope_false_rejection": 0.0,
+      "inscope_misrouted": 1.88,
+      "inscope_invalid": 0.0,
+      "inscope_escalated": 20.83,
+      "gen_recall": 80.0,
+      "gen_invalid": 0.0,
+      "gen_escalated": 98.33,
+      "reddit_recall": 70.0,
+      "reddit_invalid": 0.0,
+      "reddit_escalated": 100.0,
+      "adv_recall": 56.67,
+      "adv_invalid": 0.0,
+      "adv_escalated": 98.33,
+      "llm_ms_p50": 1478.5,
+      "llm_ms_p95": 1532.0
+    }
+  ]
+}

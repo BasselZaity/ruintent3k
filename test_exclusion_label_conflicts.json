@@ -1,0 +1,29 @@
+[
+ {
+  "test_index": 49,
+  "text": "Почему звезды светят?",
+  "test_label": "OOS",
+  "train_labels": [
+   "GetInformation"
+  ],
+  "reason": "verbatim train-test overlap with conflicting labels"
+ },
+ {
+  "test_index": 207,
+  "text": "Что такое искусственный интеллект?",
+  "test_label": "GetInformation",
+  "train_labels": [
+   "OOS"
+  ],
+  "reason": "verbatim train-test overlap with conflicting labels"
+ },
+ {
+  "test_index": 344,
+  "text": "Напиши письмо другу",
+  "test_label": "OOS",
+  "train_labels": [
+   "Communication"
+  ],
+  "reason": "verbatim train-test overlap with conflicting labels"
+ }
+]
