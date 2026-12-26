@@ -1,0 +1,8 @@
+﻿id,text,dataset_label,votes,final_label
+4,напомни мне когда закончится этот кошмар,OOS,SetReminder 2; OOS 2,
+5,"Включи музыку ""Солнечный день""",PlayMedia,PlayMedia 2; SmartHomeControl 2,
+11,посоветуйте подкаст для длинной дороги,OOS,PlayMedia 2; GetInformation 2,
+17,напомни мне не верить политикам,OOS,SetReminder 2; OOS 2,
+35,Напомни о встрече вчера,Communication,SetReminder 2; OOS 2,
+37,Покажи видео в чат,Communication,Communication 2; PlayMedia 1; GetInformation 1,
+42,когда всё наладится,OOS,GetInformation 2; OOS 1; Communication 1,

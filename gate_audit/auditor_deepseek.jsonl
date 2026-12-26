@@ -1,0 +1,660 @@
+{"text": "Напомни клиенту о встрече", "raw": "SetReminder", "label": "SetReminder", "ms": 1017.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Уточни, пришла ли посылка", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1270.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Забронируй номер в гостинице на ночь", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 877.5, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Сколько минут до площади?", "raw": "Navigation", "label": "Navigation", "ms": 1191.3, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Снизь яркость в прихожей", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 993.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Выключи все приборы", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1038.0, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Кто создал первый компьютер?", "raw": "GetInformation", "label": "GetInformation", "ms": 882.2, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Сколько до конца оплаты?", "raw": "OOS", "label": "OOS", "ms": 902.8, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Напомни о прогулке в 17:00", "raw": "SetReminder", "label": "SetReminder", "ms": 1051.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Забронируй билет на поезд до Сочи", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 876.8, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Какие сегодня утренние новости?", "raw": "GetInformation", "label": "GetInformation", "ms": 5844.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Купи билеты в кино на вечер", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 5469.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Закажи такси через 10 минут", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1105.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Выключи розетку в кухне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 2178.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Есть ли маршрут до театра через парк?", "raw": "Navigation", "label": "Navigation", "ms": 1041.1, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Напомни о лекции в 18:00", "raw": "SetReminder", "label": "SetReminder", "ms": 1988.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Установи таймер на 20 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 839.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Звони родственнику позже", "raw": "Communication", "label": "Communication", "ms": 1228.2, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Найди пропущенные звонки", "raw": "Communication", "label": "Communication", "ms": 896.0, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Когда начинается дачный сезон?", "raw": "GetInformation", "label": "GetInformation", "ms": 1143.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Сделай заказ на столик в 20:00", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 2177.5, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Как пройти к зданию банка?", "raw": "Navigation", "label": "Navigation", "ms": 832.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Какой путь до университета быстрее?", "raw": "Navigation", "label": "Navigation", "ms": 1090.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Вызови такси в 20:00", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1998.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Оставь голосовое для друга", "raw": "Communication", "label": "Communication", "ms": 932.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Дай напоминание через 2 часа", "raw": "SetReminder", "label": "SetReminder", "ms": 1205.3, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Поставь напоминание через 2 часа", "raw": "SetReminder", "label": "SetReminder", "ms": 1107.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Закажи доставку пирожков", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 787.1, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Что нового в мире сегодня?", "raw": "GetInformation", "label": "GetInformation", "ms": 1959.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Сделай звонок бабушке", "raw": "Communication", "label": "Communication", "ms": 786.0, "tokens": 247, "model": "deepseek-flash"}
+{"text": "напомни мне о покупках в четверг", "raw": "SetReminder", "label": "SetReminder", "ms": 1163.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Когда была основана Париж?", "raw": "GetInformation", "label": "GetInformation", "ms": 836.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Как пройти к остановке?", "raw": "Navigation", "label": "Navigation", "ms": 951.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Найди подкаст \"Бумер\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 827.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Поставь термостат на 18", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 904.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Найди старое письмо", "raw": "Communication", "label": "Communication", "ms": 994.5, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Позвони другу срочно", "raw": "Communication", "label": "Communication", "ms": 925.8, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Включи подкаст \"Тайны мира\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1271.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Воспроизведи подкаст \"Слушай, я говорю\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 982.7, "tokens": 257, "model": "deepseek-flash"}
+{"text": "Где ближайший банкомат?", "raw": "Navigation", "label": "Navigation", "ms": 906.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Как добраться до вокзала?", "raw": "Navigation", "label": "Navigation", "ms": 1337.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Напомни о дедлайне в 15:00", "raw": "SetReminder", "label": "SetReminder", "ms": 911.5, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Напиши сообщение партнеру", "raw": "Communication", "label": "Communication", "ms": 1019.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Купить билеты на матч в ст", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1422.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Направь на ближайшую станцию", "raw": "Navigation", "label": "Navigation", "ms": 979.1, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Проверь, пришёл ли заказ?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1368.9, "tokens": 250, "model": "deepseek-flash"}
+{"text": "сделай видеозвонок сестре", "raw": "Communication", "label": "Communication", "ms": 775.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Доставили ли заказ?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 900.0, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Включи аудио \"Звёздные войны\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 911.4, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Какое расстояние до озера?", "raw": "Navigation", "label": "Navigation", "ms": 894.0, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Включи лампу на кухне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1113.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Сделай заказ на завтрак", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 946.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Регулируй шторы в детской", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1020.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Где находится ближайшая станция?", "raw": "Navigation", "label": "Navigation", "ms": 876.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Установи напоминание о звонке", "raw": "SetReminder", "label": "SetReminder", "ms": 936.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Поставь будильник на 6 часов", "raw": "SetReminder", "label": "SetReminder", "ms": 907.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Пришли смс подруге с утра", "raw": "Communication", "label": "Communication", "ms": 1390.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Выключи чайник на кухне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 909.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Уведоми о новом сообщении", "raw": "Communication", "label": "Communication", "ms": 1163.2, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Доставь пиццу домой к 19:30", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 908.1, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Выключи шторы в детской", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 2062.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Что такое вакцинация?", "raw": "GetInformation", "label": "GetInformation", "ms": 902.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Забронируй столик в кафе на улице", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1287.7, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Надо ли брать зонт в Новосибирске?", "raw": "GetInformation", "label": "GetInformation", "ms": 1561.7, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Как доехать до аэропорта?", "raw": "Navigation", "label": "Navigation", "ms": 1029.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Бронируй билеты на выставку в Москве", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 875.1, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Уведоми меня в 13:15", "raw": "SetReminder", "label": "SetReminder", "ms": 917.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Купи билеты на самолёт в 19:00", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 817.9, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Пришли голосовое сообщение", "raw": "Communication", "label": "Communication", "ms": 2205.3, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Сколько градусов кипит вода?", "raw": "GetInformation", "label": "GetInformation", "ms": 983.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сколько км до вокзала?", "raw": "Navigation", "label": "Navigation", "ms": 906.0, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сделай заказ на доставку суши", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 894.2, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Сколько до прибытия рейса?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 800.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сколько км до площади?", "raw": "Navigation", "label": "Navigation", "ms": 2994.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Воспроизведи видео \"Космос\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 949.7, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Установи будильник на 06:00", "raw": "SetReminder", "label": "SetReminder", "ms": 829.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Включи сериал \"Доктор Хаус\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 6115.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Уточни, не пришёл ли?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 4957.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Закажи такси до вокзала в 20:00", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1054.9, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Ставь будильник на 22:00", "raw": "SetReminder", "label": "SetReminder", "ms": 1070.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Запусти видео с кошками", "raw": "PlayMedia", "label": "PlayMedia", "ms": 909.8, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Напомни через 30 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 882.8, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Как добраться до ближайшего магазина?", "raw": "Navigation", "label": "Navigation", "ms": 902.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Бронь билетов на концерт", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 796.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Отправь письмо клиенту", "raw": "Communication", "label": "Communication", "ms": 890.3, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Запиши голосовое для работы", "raw": "Communication", "label": "Communication", "ms": 827.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Проверь, не сел ли водитель", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1691.1, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Закрой шторы в офисе", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1081.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Доставь бургер из фастфуда до дома", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 780.7, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Что за звезда на небе?", "raw": "GetInformation", "label": "GetInformation", "ms": 828.6, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Есть ли дорога до моста?", "raw": "Navigation", "label": "Navigation", "ms": 929.6, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Найди альбом группы \"Любэ\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 883.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Проверь, не закрылся ли заказ", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1091.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Проверь, оплачен ли заказ", "raw": "CheckStatus", "label": "CheckStatus", "ms": 10806.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Забронируй столик на завтрак", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 5295.6, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Перешли фото в группу", "raw": "Communication", "label": "Communication", "ms": 5409.7, "tokens": 243, "model": "deepseek-flash"}
+{"text": "Установи 18 градусов в детской", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1036.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Воспроизведи сериал \"Доктор Хаус\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1015.0, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Как идёт мой рейс?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1428.4, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Какое расстояние до библиотеки?", "raw": "Navigation", "label": "Navigation", "ms": 1011.9, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Бронь столика в кафе на выходные", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 983.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Какая погода в Японии сейчас?", "raw": "GetInformation", "label": "GetInformation", "ms": 1232.6, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Проверь пробки на набережной", "raw": "Navigation", "label": "Navigation", "ms": 1260.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Найди плейлист \"Мир и гармония\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 796.4, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Воспроизведи музыку \"Санкт-Петербург\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 814.3, "tokens": 255, "model": "deepseek-flash"}
+{"text": "Какая погода сейчас в Казани?", "raw": "GetInformation", "label": "GetInformation", "ms": 844.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Проверь, не оплатили ли заказ", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1899.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Сколько осталось до востановления?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1119.2, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Как пройти к аптеке?", "raw": "Navigation", "label": "Navigation", "ms": 1876.5, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Установи таймер до ужина", "raw": "SetReminder", "label": "SetReminder", "ms": 1338.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Напомни о покупках через 30 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 1274.1, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Вызови такси к 20:00 на улицу", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 869.1, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Напомни о покупках в 17", "raw": "SetReminder", "label": "SetReminder", "ms": 1000.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Включи будильник на 09:45", "raw": "SetReminder", "label": "SetReminder", "ms": 2146.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Послушай подкаст по психологии", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1108.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Проверь статус моего заказа", "raw": "CheckStatus", "label": "CheckStatus", "ms": 870.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Какой курс доллара сегодня?", "raw": "GetInformation", "label": "GetInformation", "ms": 965.0, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Напомни о звонке в 10", "raw": "SetReminder", "label": "SetReminder", "ms": 1242.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Закажи пиццу с доставкой через 20 минут", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 839.1, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Доставь суши на работу", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1216.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Свяжись с коллегой сейчас", "raw": "Communication", "label": "Communication", "ms": 1021.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Сделай напоминание о звонке другу", "raw": "SetReminder", "label": "SetReminder", "ms": 1388.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Включи фильм \"Интерстеллар\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 854.7, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Напомни о встрече вчера", "raw": "SetReminder", "label": "SetReminder", "ms": 2199.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Закажи доставку салата", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1122.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Повысь уровень освещения", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 865.2, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Подтверди, не оплачен ли?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 874.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Включи кондиционер в кабинете", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 964.2, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Пришли файл на почту", "raw": "Communication", "label": "Communication", "ms": 1002.9, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Остаток на счету?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1055.8, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Включай свет в лоджии", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1070.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сделай предзаказ на завтрак", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 876.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "поставь что-нибудь для фона", "raw": "PlayMedia", "label": "PlayMedia", "ms": 930.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Включи вентилятор на кухне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 880.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Проверь пробки на улице Ленина", "raw": "Navigation", "label": "Navigation", "ms": 954.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Дай знать о посылке", "raw": "CheckStatus", "label": "CheckStatus", "ms": 788.2, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Воспроизведи музыку для работы", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1008.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "вызови такси до аэропорта", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 892.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Сколько времени до ужина?", "raw": "OOS", "label": "OOS", "ms": 903.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Свяжись с менеджером", "raw": "Communication", "label": "Communication", "ms": 1211.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сколько времени до остановки?", "raw": "GetInformation", "label": "GetInformation", "ms": 921.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Посмотри сериал \"Метод\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1131.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Напомни мне о звонке в 15:00", "raw": "SetReminder", "label": "SetReminder", "ms": 901.1, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Сколько на балансе?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1068.9, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Позвони коллеге через полчаса", "raw": "Communication", "label": "Communication", "ms": 939.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Какое расстояние до театра?", "raw": "Navigation", "label": "Navigation", "ms": 884.6, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Что делает Илон Маск сейчас?", "raw": "GetInformation", "label": "GetInformation", "ms": 1017.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Кто написал роман «Анна Каренина»?", "raw": "GetInformation", "label": "GetInformation", "ms": 841.4, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Какой был самый холодный зимний день?", "raw": "GetInformation", "label": "GetInformation", "ms": 1111.6, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Закажи такси до дома с премиум-услугами", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 936.0, "tokens": 255, "model": "deepseek-flash"}
+{"text": "поставь радио Европа Плюс", "raw": "PlayMedia", "label": "PlayMedia", "ms": 866.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Включи видео с утренними улицами", "raw": "PlayMedia", "label": "PlayMedia", "ms": 959.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сколько стоит авиабилет в Париж?", "raw": "GetInformation", "label": "GetInformation", "ms": 1172.0, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Найди песню \"Зима\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 883.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Забери сообщение от коллеги", "raw": "Communication", "label": "Communication", "ms": 874.1, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Включай вентилятор в спальне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 902.8, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Найди плейлист для медитации", "raw": "PlayMedia", "label": "PlayMedia", "ms": 840.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сколько весит слон?", "raw": "GetInformation", "label": "GetInformation", "ms": 1316.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Проверь, не отменён ли рейс", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1075.9, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Есть ли маршрут до школы?", "raw": "Navigation", "label": "Navigation", "ms": 740.1, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Закажи такси до парка в 15:00", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 885.0, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Составь письмо партнеру", "raw": "Communication", "label": "Communication", "ms": 6137.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Запусти ролик с дождём", "raw": "PlayMedia", "label": "PlayMedia", "ms": 5383.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Установи таймер через 45 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 1126.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Напомни о звонке в 14:00", "raw": "SetReminder", "label": "SetReminder", "ms": 784.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Снизи температуру в лоджии", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1988.1, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Напомни о покупках через 20 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 1075.2, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Напомни о встрече в 18:30", "raw": "SetReminder", "label": "SetReminder", "ms": 2025.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Какое расстояние до кафе?", "raw": "Navigation", "label": "Navigation", "ms": 831.0, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Повысь температуру на 2 градуса", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 906.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Напомни о покупках в магазине", "raw": "SetReminder", "label": "SetReminder", "ms": 862.1, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Запусти сериал \"Страна драконов\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 914.6, "tokens": 252, "model": "deepseek-flash"}
+{"text": "опусти шторы в спальне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 898.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Ставь будильник на 8 утра", "raw": "SetReminder", "label": "SetReminder", "ms": 1029.8, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Узнай, сколько осталось денег", "raw": "CheckStatus", "label": "CheckStatus", "ms": 926.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Включи освещение в офисе", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 920.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Закажи такси до работы в 8:00", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1060.3, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Есть ли обновления по посылке?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 823.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Какие сегодня главные новости?", "raw": "GetInformation", "label": "GetInformation", "ms": 829.2, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Отправь сообщение в группу", "raw": "Communication", "label": "Communication", "ms": 890.9, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Кто автор песни \"Калинка\"?", "raw": "GetInformation", "label": "GetInformation", "ms": 899.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Сколько осталось до офиса?", "raw": "Navigation", "label": "Navigation", "ms": 802.0, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Отправь голосовое на почту", "raw": "Communication", "label": "Communication", "ms": 878.5, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Забронируй столик на 4 человека", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1098.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Что такое искусственный интеллект?", "raw": "GetInformation", "label": "GetInformation", "ms": 928.0, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Закажи суши с доставкой на обед", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 949.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Сколько длится беременность у кошек?", "raw": "GetInformation", "label": "GetInformation", "ms": 1066.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Сколько дней в году?", "raw": "GetInformation", "label": "GetInformation", "ms": 1312.9, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Направление на ближайшую автобусную остановку?", "raw": "Navigation", "label": "Navigation", "ms": 789.8, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Запусти видео \"Джазовая ночь\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1024.5, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Открой окно на балконе", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 2397.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Включи отопление в лоджии", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 776.8, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Скажи, какой статус у посылки", "raw": "CheckStatus", "label": "CheckStatus", "ms": 831.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Сделай напоминание на следующий день", "raw": "SetReminder", "label": "SetReminder", "ms": 975.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Покажи фильм \"Побег из Шоушенка\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1398.0, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Как пройти к центру города?", "raw": "Navigation", "label": "Navigation", "ms": 874.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Напомни через 3 дня", "raw": "SetReminder", "label": "SetReminder", "ms": 887.3, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Кто написал «Войну и мир»?", "raw": "GetInformation", "label": "GetInformation", "ms": 908.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Купи билеты на концерт", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 906.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Есть ли пробки на дороге до парка?", "raw": "Navigation", "label": "Navigation", "ms": 883.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Сделай заказ на доставку еды из пиццерии", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1794.3, "tokens": 255, "model": "deepseek-flash"}
+{"text": "Настрой будильник на завтра в 9", "raw": "SetReminder", "label": "SetReminder", "ms": 787.7, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Вызови такси к 17:30 на площадь", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 947.8, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Отправь голосовое для друга", "raw": "Communication", "label": "Communication", "ms": 1373.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Забронируй столик в ресторане на ужин", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1895.7, "tokens": 256, "model": "deepseek-flash"}
+{"text": "Что такое фейерверки?", "raw": "GetInformation", "label": "GetInformation", "ms": 822.0, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Сделай заказ на такси в 19:30", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1169.0, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Закажи такси в ближайшее время", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 904.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Узнай, где мой заказ", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1066.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Когда мой рейс улетит?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1903.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Выключи розетку в кабинете", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1099.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Что с моим заказом?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 931.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Напомни через 20 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 976.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Какие уроки завтра в школе?", "raw": "GetInformation", "label": "GetInformation", "ms": 881.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Когда придет моя посылка?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 5751.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Напомни о встрече в 20:00 сегодня", "raw": "SetReminder", "label": "SetReminder", "ms": 5263.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Когда будет полнолуние?", "raw": "GetInformation", "label": "GetInformation", "ms": 1060.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Запиши голосовое для коллеги", "raw": "Communication", "label": "Communication", "ms": 1027.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Напомни о дне рождения", "raw": "SetReminder", "label": "SetReminder", "ms": 1000.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Включи будильник в 23:30", "raw": "SetReminder", "label": "SetReminder", "ms": 1271.3, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Снизи уровень света в кабинете", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 876.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Дай подкаст \"Технологии будущего\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1079.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Включи музыку \"Танцевальная ночь\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 778.8, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Поставь видео \"Музыка мира\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1071.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Где сейчас мой заказ?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 974.0, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Сыграй мне песню \"Любовь\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1585.1, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Какие новости сегодня?", "raw": "GetInformation", "label": "GetInformation", "ms": 950.0, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Проиграй видео \"Космос\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1002.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Какие страны в Европе?", "raw": "GetInformation", "label": "GetInformation", "ms": 1443.6, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Напиши смс бабушке", "raw": "Communication", "label": "Communication", "ms": 927.3, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Какие новости в спорте?", "raw": "GetInformation", "label": "GetInformation", "ms": 1162.1, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Какое расстояние до метро?", "raw": "Navigation", "label": "Navigation", "ms": 1123.1, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Найди путь до университета?", "raw": "Navigation", "label": "Navigation", "ms": 1331.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Сколько осталось до поступления?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 959.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Проверь, не оплатили ли?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1330.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Закрой шторы на балконе", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1264.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Поставь напоминание о встрече завтра", "raw": "SetReminder", "label": "SetReminder", "ms": 1220.3, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Проверь статус посылки", "raw": "CheckStatus", "label": "CheckStatus", "ms": 858.5, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Пришёл ли посылка?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 936.1, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Проверь статус рейса, плиз", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1098.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Отправь письмо коллеге", "raw": "Communication", "label": "Communication", "ms": 1163.8, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Уточни, не оплатили ли?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1090.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Напомни о встречах в 10:00", "raw": "SetReminder", "label": "SetReminder", "ms": 1145.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Слушай видео с пением птиц", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1316.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Какие сегодня погодные прогнозы?", "raw": "GetInformation", "label": "GetInformation", "ms": 1077.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Что происходит с погодой в Краснодаре?", "raw": "GetInformation", "label": "GetInformation", "ms": 1082.6, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Разбуди меня в 6 утра", "raw": "SetReminder", "label": "SetReminder", "ms": 6076.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Покажи маршрут до университета", "raw": "Navigation", "label": "Navigation", "ms": 5908.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Поставь напоминание в 19:00", "raw": "SetReminder", "label": "SetReminder", "ms": 5217.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Поставь плейлист \"Танцевальная ночь\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 4861.1, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Какой курс японской йены сейчас?", "raw": "GetInformation", "label": "GetInformation", "ms": 900.6, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Напомни мне через 4 дня", "raw": "SetReminder", "label": "SetReminder", "ms": 777.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Как обстоят дела с заказом?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1013.2, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Выключи шторы в спальне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1329.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Воспроизведи видео \"Путешествия по Европе\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 2105.2, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Расстояние до аптеки?", "raw": "Navigation", "label": "Navigation", "ms": 1062.8, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Посылка уже в пути?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 940.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Выключи радио в кухне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1020.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сделай звонок по контакту", "raw": "Communication", "label": "Communication", "ms": 1099.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Как пройти к вокзалу?", "raw": "Navigation", "label": "Navigation", "ms": 872.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Сколько километров до магазина?", "raw": "Navigation", "label": "Navigation", "ms": 2081.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Скажи, кто автор песни \"Дым\"?", "raw": "GetInformation", "label": "GetInformation", "ms": 1055.9, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Уведоми о задержке", "raw": "SetReminder", "label": "SetReminder", "ms": 874.5, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Выключи увлажнитель в ванной", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1039.3, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Как идёт бронирование?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 895.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Бронь билетов на поезд в Питер", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 908.5, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Сколько времени в пути?", "raw": "Navigation", "label": "Navigation", "ms": 897.3, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Оформи заказ пиццы из ресторана", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 827.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Сделай перезвон клиенту", "raw": "Communication", "label": "Communication", "ms": 1397.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Установи напоминание на вечер", "raw": "SetReminder", "label": "SetReminder", "ms": 902.6, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Забронируй столик в ресторане на завтра", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 924.1, "tokens": 256, "model": "deepseek-flash"}
+{"text": "Уменьши яркость лампы", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1939.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Выключи лампу в кухне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1067.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Пришли уведомление клиенту", "raw": "Communication", "label": "Communication", "ms": 1223.8, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Выключи свет в лоджии", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1001.4, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Напомни о встрече завтра в 10:00", "raw": "SetReminder", "label": "SetReminder", "ms": 1011.6, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Доставь торт на день рождения", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 855.6, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Открой окно в гостиной", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 984.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Включи таймер на 2 часа", "raw": "SetReminder", "label": "SetReminder", "ms": 2173.1, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Установи температуру на 22", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 872.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Установи будильник в 7 утра", "raw": "SetReminder", "label": "SetReminder", "ms": 1112.5, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Позвони коллеге по работе", "raw": "Communication", "label": "Communication", "ms": 835.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Установи шторы на 30%", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1097.4, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Какой путь свободен от пробок?", "raw": "Navigation", "label": "Navigation", "ms": 6064.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Кто знает, где моя посылка?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 5204.2, "tokens": 250, "model": "deepseek-flash"}
+{"text": "напомни купить молоко по дороге домой", "raw": "SetReminder", "label": "SetReminder", "ms": 1405.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Заведи будильник на 11:00", "raw": "SetReminder", "label": "SetReminder", "ms": 890.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Насколько далеко до парка?", "raw": "Navigation", "label": "Navigation", "ms": 1002.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Отправь письмо на работу", "raw": "Communication", "label": "Communication", "ms": 826.7, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Напомни о звонке к 18:00", "raw": "SetReminder", "label": "SetReminder", "ms": 802.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Как идёт заказ?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 814.8, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Есть ли у меня посылка?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 929.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Купи билеты на выставку \"Лето\"", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 2005.6, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Позвони коллеге срочно", "raw": "Communication", "label": "Communication", "ms": 949.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Где мой номер рейса?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 2663.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сохранить письмо в папку", "raw": "OOS", "label": "OOS", "ms": 1012.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Купи билеты на матч \"Спартак\" – \"Зенит\"", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1018.2, "tokens": 260, "model": "deepseek-flash"}
+{"text": "Отправь файл коллеге", "raw": "Communication", "label": "Communication", "ms": 860.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Увеличь температуру на 2", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1505.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Уведоми сотрудника о срочном деле", "raw": "Communication", "label": "Communication", "ms": 1357.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Забронируй билеты на концерт в пятницу", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 870.1, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Какой маршрут до вокзала?", "raw": "Navigation", "label": "Navigation", "ms": 860.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Воспроизведи подкаст \"История дня\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 976.3, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Напиши сообщение другу", "raw": "Communication", "label": "Communication", "ms": 979.1, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Сколько минут до дома?", "raw": "Navigation", "label": "Navigation", "ms": 946.0, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Выключи термостат в ванной", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 991.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Какой курс евро сегодня?", "raw": "GetInformation", "label": "GetInformation", "ms": 1095.3, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Что в тренде на YouTube?", "raw": "GetInformation", "label": "GetInformation", "ms": 810.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Какие сегодня футбольные результаты?", "raw": "GetInformation", "label": "GetInformation", "ms": 998.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Поставь напоминание о встрече в пятницу", "raw": "SetReminder", "label": "SetReminder", "ms": 1006.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Забронируй столик на вечер", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 877.7, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Посмотри статус посылки", "raw": "CheckStatus", "label": "CheckStatus", "ms": 899.8, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Включи режим сна в спальне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 900.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Как называется эта песня?", "raw": "GetInformation", "label": "GetInformation", "ms": 1218.3, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Купи билеты на концерт в парке", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1053.8, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Расстояние до магазина?", "raw": "Navigation", "label": "Navigation", "ms": 968.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Сколько градусов на улице сейчас?", "raw": "GetInformation", "label": "GetInformation", "ms": 888.2, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Установи напоминание о встрече с врачом", "raw": "SetReminder", "label": "SetReminder", "ms": 820.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Какой путь до дома короче?", "raw": "Navigation", "label": "Navigation", "ms": 984.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Включи альбом \"Барсук\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 877.8, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Сыграй песню \"Родина моя\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1889.5, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Включи музыку \"Солнечный день\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 785.9, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Включи камеры в прихожей", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 848.5, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Повысь температуру до 22 градусов", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1025.2, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Увеличь яркость в прихожей", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1214.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Снизи интенсивность света", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1295.2, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Узнай, где моя посылка!", "raw": "CheckStatus", "label": "CheckStatus", "ms": 954.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Откликнуться на сообщение", "raw": "Communication", "label": "Communication", "ms": 933.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Воспроизведи клип на \"Кораблик\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 942.5, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Укажи путь до леса", "raw": "Navigation", "label": "Navigation", "ms": 966.5, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Где ближайшая станция метро?", "raw": "Navigation", "label": "Navigation", "ms": 1122.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сколько километров до парка?", "raw": "Navigation", "label": "Navigation", "ms": 1199.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Направление к центру города?", "raw": "Navigation", "label": "Navigation", "ms": 1276.3, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Включи напоминание на завтра в 9", "raw": "SetReminder", "label": "SetReminder", "ms": 5803.9, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Какой был курс доллара вчера?", "raw": "GetInformation", "label": "GetInformation", "ms": 5552.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Купи билеты на выставку \"Зимний сад\"", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1495.1, "tokens": 255, "model": "deepseek-flash"}
+{"text": "Забронируй столик в кафе на завтра", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 878.6, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Что значит слово «епифань»?", "raw": "GetInformation", "label": "GetInformation", "ms": 978.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Закрой окно на балконе", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1468.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сколько до прибытия?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 789.6, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Воспроизведи онлайн-радио \"Эхо Москвы\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 858.2, "tokens": 255, "model": "deepseek-flash"}
+{"text": "Воспроизведи трек \"Любовь на расстоянии\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 903.4, "tokens": 255, "model": "deepseek-flash"}
+{"text": "Позвони через 15 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 964.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сделай заказ на курьерскую доставку", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1250.1, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Найди видео с танцующими дельфинами", "raw": "PlayMedia", "label": "PlayMedia", "ms": 909.1, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Включи песню \"Алиса в стране чудес\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1895.6, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Поставь напоминание на следующей неделе", "raw": "SetReminder", "label": "SetReminder", "ms": 6083.9, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Снизи температуру на 2 градуса", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 4598.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Включи подкаст \"Путешествия по миру\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 893.5, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Поставь сериал \"Сверхъестественное\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1301.8, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Какие события в истории 1945 года?", "raw": "GetInformation", "label": "GetInformation", "ms": 929.2, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Позвони клиенту через час", "raw": "Communication", "label": "Communication", "ms": 888.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Бронь столика в ресторане на сегодня", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1007.4, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Бронь столика в баре на двоих", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 6841.8, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Найди плейлист для работы", "raw": "PlayMedia", "label": "PlayMedia", "ms": 5758.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сделай звонок клиенту через 10 минут", "raw": "SetReminder", "label": "SetReminder", "ms": 1124.6, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Включи подкаст про космос", "raw": "PlayMedia", "label": "PlayMedia", "ms": 855.5, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Заказать такси через 10 минут", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 918.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Как добраться до аптеки?", "raw": "Navigation", "label": "Navigation", "ms": 1264.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Выключи розетку в детской", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 987.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Напиши письмо партнеру", "raw": "Communication", "label": "Communication", "ms": 949.0, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Как пройти до почты?", "raw": "Navigation", "label": "Navigation", "ms": 900.9, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Какой путь до химчистки короче?", "raw": "Navigation", "label": "Navigation", "ms": 1044.5, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Включи камин в гостиной", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 976.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сделай видеозвонок родителям", "raw": "Communication", "label": "Communication", "ms": 1358.5, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Закрой дверь в подъезд", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1162.6, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Закажи такси на работу", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 925.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Установи режим отопления", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 969.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Узнай, не отклонился ли заказ", "raw": "CheckStatus", "label": "CheckStatus", "ms": 910.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Включай телевизор в гостиной", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 6502.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Узнай статус водителя", "raw": "CheckStatus", "label": "CheckStatus", "ms": 6137.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Поставь напоминание на завтра", "raw": "SetReminder", "label": "SetReminder", "ms": 6003.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Включи подкаст \"Радио России\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 6011.2, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Сколько времени до полуночи?", "raw": "GetInformation", "label": "GetInformation", "ms": 910.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Что нового в науке?", "raw": "GetInformation", "label": "GetInformation", "ms": 1053.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Отправь видео в сообщение", "raw": "Communication", "label": "Communication", "ms": 845.3, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Напомни через 1 час о уборке", "raw": "SetReminder", "label": "SetReminder", "ms": 1450.6, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Есть ли пробки сейчас?", "raw": "Navigation", "label": "Navigation", "ms": 1177.7, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Найди плейлист с джазом", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1272.3, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Выключи кондиционер в кабинете", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 880.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Пришли сообщение другу сейчас", "raw": "Communication", "label": "Communication", "ms": 1180.6, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Где мои деньги?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1362.9, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Проверь, не просрочил ли посылку?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 926.4, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Заказать доставку еды в 18:30", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 4796.4, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Сыграй видео \"Танцы на улице\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1059.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Покажи видео в чат", "raw": "OOS", "label": "OOS", "ms": 932.2, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Уведоми о задержке в поезде", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1180.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Как там мой заказ из магазина?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 886.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Установи температуру на 24 градуса", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 913.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Напомни о встрече в 19:00", "raw": "SetReminder", "label": "SetReminder", "ms": 5941.7, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Отключи розетку в спальне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 5385.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Мой заказ задерживается?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 2038.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Бронь столика в 19:00 на четверых", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 916.3, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Какой путь до университета?", "raw": "Navigation", "label": "Navigation", "ms": 877.0, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Как у моего заказа дела?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 5840.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Воспроизведи видео с путешествиями", "raw": "PlayMedia", "label": "PlayMedia", "ms": 6015.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Установи будильник на 12 часов", "raw": "SetReminder", "label": "SetReminder", "ms": 1982.2, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Какой маршрут к университету?", "raw": "Navigation", "label": "Navigation", "ms": 856.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Включи радио \"Русский Радио\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 940.9, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Позвони родителям прямо сейчас", "raw": "Communication", "label": "Communication", "ms": 995.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Как пройти к магазину?", "raw": "Navigation", "label": "Navigation", "ms": 882.0, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Закажи доставку пиццы на дом", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 5807.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Повысь температуру на 1 градус", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 5726.9, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Снизи яркость лампы на балконе", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1179.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Где мой трансфер?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 971.5, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Проверь, не пришёл ли заказ?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 5706.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Какой сейчас курс фунта к рублю?", "raw": "GetInformation", "label": "GetInformation", "ms": 5947.4, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Включи термостат в комнате", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 5410.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Что такое генетика?", "raw": "GetInformation", "label": "GetInformation", "ms": 5208.3, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Какая погода в Казани сегодня?", "raw": "GetInformation", "label": "GetInformation", "ms": 992.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Куда ехать до банка?", "raw": "Navigation", "label": "Navigation", "ms": 860.1, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Как пройти к кафе?", "raw": "Navigation", "label": "Navigation", "ms": 930.7, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Открой видео с танцующими дельфинами", "raw": "PlayMedia", "label": "PlayMedia", "ms": 805.1, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Пришли голосовое в вайбер", "raw": "Communication", "label": "Communication", "ms": 1404.1, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Не опоздал ли рейс?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1035.6, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Что такое климатические изменения?", "raw": "GetInformation", "label": "GetInformation", "ms": 946.2, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Включи ночник в гардеробной", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 915.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Напомни мне о телефонном звонке", "raw": "SetReminder", "label": "SetReminder", "ms": 908.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Что такое метеорит?", "raw": "GetInformation", "label": "GetInformation", "ms": 887.0, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Сколько км до парка?", "raw": "Navigation", "label": "Navigation", "ms": 5940.6, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Напомни мне о отдыхе в 20:30", "raw": "SetReminder", "label": "SetReminder", "ms": 6051.6, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Покажи сериал \"Наркотики\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1282.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Что происходит в Сирии сейчас?", "raw": "GetInformation", "label": "GetInformation", "ms": 2094.6, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Что происходит на Кавказе?", "raw": "GetInformation", "label": "GetInformation", "ms": 1265.2, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Включи подкаст \"Любовь и семья\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 958.5, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Отправь электронное письмо клиенту", "raw": "Communication", "label": "Communication", "ms": 1009.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Пришли текст отцу сейчас", "raw": "Communication", "label": "Communication", "ms": 822.8, "tokens": 243, "model": "deepseek-flash"}
+{"text": "Обновился ли статус?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 824.5, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Установи 19 градусов в спальне", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1231.8, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Включи свет в коридоре", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 875.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Какие уроки в школе на этой неделе?", "raw": "OOS", "label": "OOS", "ms": 999.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Позвони мне через час", "raw": "SetReminder", "label": "SetReminder", "ms": 897.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "проверь статус доставки", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1292.1, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Выключи свет в коридоре", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 837.1, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Проиграй подкаст \"Секреты успеха\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 992.9, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Уточни детали у партнёра", "raw": "OOS", "label": "OOS", "ms": 1083.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Какие новости о политике?", "raw": "GetInformation", "label": "GetInformation", "ms": 2551.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Выключи розетку для фена", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1031.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Забронируй номер в отеле на завтра", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 873.0, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Какие фильмы снял Кристофер Нолан?", "raw": "GetInformation", "label": "GetInformation", "ms": 2411.9, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Заведи будильник на 10 утра", "raw": "SetReminder", "label": "SetReminder", "ms": 1972.1, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Бронь стола в ресторане на 5 человек", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 878.0, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Включи вентилятор в зале", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 879.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Поставь напоминание в 22:00", "raw": "SetReminder", "label": "SetReminder", "ms": 1007.9, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Воспроизведи видео \"Танцы в темноте\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1287.9, "tokens": 254, "model": "deepseek-flash"}
+{"text": "Воспроизведи песню \"Солнце\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 893.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Найди ближайшее метро", "raw": "Navigation", "label": "Navigation", "ms": 860.6, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Включи музыку в стиле джаз", "raw": "PlayMedia", "label": "PlayMedia", "ms": 919.1, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Что с моим рейсом?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 885.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Какие уроки будут завтра в школе?", "raw": "OOS", "label": "OOS", "ms": 5775.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Расскажи, что такое биография?", "raw": "GetInformation", "label": "GetInformation", "ms": 5588.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Увеличь яркость в ванной", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1060.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Закажи суши на ужин к 20:00", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 814.2, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Проверь, не пришёл ли товар", "raw": "CheckStatus", "label": "CheckStatus", "ms": 960.1, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Поставь подкаст \"Звёздные войны\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1052.1, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Напиши сообщение коллеге", "raw": "Communication", "label": "Communication", "ms": 6096.8, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Какой кратчайший путь?", "raw": "Navigation", "label": "Navigation", "ms": 6053.7, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Напиши учителю о проблеме", "raw": "Communication", "label": "Communication", "ms": 1053.6, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Что за река в Канаде?", "raw": "GetInformation", "label": "GetInformation", "ms": 1432.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Напомни о дедлайне в 18:30", "raw": "SetReminder", "label": "SetReminder", "ms": 1221.5, "tokens": 253, "model": "deepseek-flash"}
+{"text": "Что с погодой в Казани?", "raw": "GetInformation", "label": "GetInformation", "ms": 1293.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сколько ехать до ближайшего магазина?", "raw": "Navigation", "label": "Navigation", "ms": 1381.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Найди подкаст \"Тайны истории\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 942.1, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Уточни маршрут до парка?", "raw": "Navigation", "label": "Navigation", "ms": 5800.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сколько стоит бензин в Казани?", "raw": "GetInformation", "label": "GetInformation", "ms": 6793.5, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Как там мои деньги?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 995.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Кто играет в сериале \"Сумерки\"?", "raw": "GetInformation", "label": "GetInformation", "ms": 1000.2, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Какое время в пути до площади Победы?", "raw": "Navigation", "label": "Navigation", "ms": 1022.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Уведоми меня о встрече в 14:00", "raw": "SetReminder", "label": "SetReminder", "ms": 878.2, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Статус моего рейса?", "raw": "CheckStatus", "label": "CheckStatus", "ms": 6300.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Напомни о встрече в 10", "raw": "SetReminder", "label": "SetReminder", "ms": 5529.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Какой путь до больницы короче?", "raw": "Navigation", "label": "Navigation", "ms": 1523.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Закажи такси до вокзала через час", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1448.8, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Проверь мою посылку", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1330.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Поставь подкаст \"Музыка 24\"", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1268.8, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Напомни мне позвонить другу в 7", "raw": "SetReminder", "label": "SetReminder", "ms": 798.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "проверь баланс на счёте", "raw": "CheckStatus", "label": "CheckStatus", "ms": 1006.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Создай напоминание о встрече", "raw": "SetReminder", "label": "SetReminder", "ms": 929.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Бронь столика в кафе на завтра в 18:30", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1995.3, "tokens": 257, "model": "deepseek-flash"}
+{"text": "Напомни мне о прогулке в 19:00", "raw": "SetReminder", "label": "SetReminder", "ms": 873.4, "tokens": 252, "model": "deepseek-flash"}
+{"text": "Почему звезды светят?", "raw": "GetInformation", "label": "GetInformation", "ms": 1445.0, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Вспомни, как учили в школе", "raw": "OOS", "label": "OOS", "ms": 915.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Как научиться шить костюмы?", "raw": "OOS", "label": "OOS", "ms": 862.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Подскажи, как выучить иностранный язык", "raw": "OOS", "label": "OOS", "ms": 852.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Напиши историю про космос", "raw": "OOS", "label": "OOS", "ms": 959.1, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Объясни, почему снится кошмар", "raw": "OOS", "label": "OOS", "ms": 798.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Напиши стихотворение про дождь", "raw": "OOS", "label": "OOS", "ms": 790.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Расскажи о жизни динозавров?", "raw": "GetInformation", "label": "GetInformation", "ms": 756.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Почему пчелы не летают в дождь?", "raw": "GetInformation", "label": "GetInformation", "ms": 830.1, "tokens": 253, "model": "deepseek-flash"}
+{"text": "напиши мне стихотворение про кота", "raw": "OOS", "label": "OOS", "ms": 916.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Как понять, что ты прав?", "raw": "OOS", "label": "OOS", "ms": 876.0, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Объясни, что такое душа", "raw": "OOS", "label": "OOS", "ms": 901.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Покажи, как танцевать брейкданс", "raw": "OOS", "label": "OOS", "ms": 980.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Как улучшить память?", "raw": "GetInformation", "label": "GetInformation", "ms": 1544.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Что значит быть собой?", "raw": "OOS", "label": "OOS", "ms": 854.7, "tokens": 243, "model": "deepseek-flash"}
+{"text": "Расскажи, как изменить мир к лучшему", "raw": "OOS", "label": "OOS", "ms": 839.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Расскажи о жизни в подводном мире", "raw": "GetInformation", "label": "GetInformation", "ms": 5770.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Как убедиться в правде?", "raw": "OOS", "label": "OOS", "ms": 5301.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Спроси, как я могу помочь тебе", "raw": "OOS", "label": "OOS", "ms": 5888.3, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Сделай мне список идей для проекта", "raw": "OOS", "label": "OOS", "ms": 5809.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Как начать свой бизнес?", "raw": "OOS", "label": "OOS", "ms": 821.5, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Как разогреть кофе в холодном помещении", "raw": "OOS", "label": "OOS", "ms": 889.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Как объяснить ребенку теорию относительности?", "raw": "OOS", "label": "OOS", "ms": 1064.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Расскажи про миф о Персее", "raw": "GetInformation", "label": "GetInformation", "ms": 906.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Покажи, как устроить идеальный день", "raw": "OOS", "label": "OOS", "ms": 829.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Расскажи анекдот про программистов", "raw": "OOS", "label": "OOS", "ms": 967.5, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Расскажи о путешествии в Африку", "raw": "GetInformation", "label": "GetInformation", "ms": 925.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Сравни яблоко и грушу по вкусу", "raw": "OOS", "label": "OOS", "ms": 1286.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Подумай, как улучшить мир", "raw": "OOS", "label": "OOS", "ms": 894.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Сравни книги и фильмы", "raw": "OOS", "label": "OOS", "ms": 835.0, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Объясни, как жить без денег", "raw": "OOS", "label": "OOS", "ms": 1280.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Что делать, если боюсь летать?", "raw": "OOS", "label": "OOS", "ms": 790.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Объясни, как управлять временем", "raw": "OOS", "label": "OOS", "ms": 902.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Как улучшить слух?", "raw": "OOS", "label": "OOS", "ms": 902.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Подскажи, как стать смелее", "raw": "OOS", "label": "OOS", "ms": 6930.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Что делает человека уникальным?", "raw": "OOS", "label": "OOS", "ms": 5995.7, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Объясни, почему небо синее?", "raw": "OOS", "label": "OOS", "ms": 7016.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Составь меню на завтрак", "raw": "OOS", "label": "OOS", "ms": 5284.3, "tokens": 248, "model": "deepseek-flash"}
+{"text": "помоги написать резюме", "raw": "OOS", "label": "OOS", "ms": 1003.5, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Найди рецепт здорового завтрака", "raw": "OOS", "label": "OOS", "ms": 905.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Расскажи о жизни пчел", "raw": "GetInformation", "label": "GetInformation", "ms": 1300.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Составь мне загадку про овощи", "raw": "OOS", "label": "OOS", "ms": 1395.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Как выбрать подарок для бабушки?", "raw": "OOS", "label": "OOS", "ms": 997.2, "tokens": 248, "model": "deepseek-flash"}
+{"text": "Объясни, почему ночью темно", "raw": "OOS", "label": "OOS", "ms": 1906.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Как стать известным писателем?", "raw": "OOS", "label": "OOS", "ms": 1018.9, "tokens": 245, "model": "deepseek-flash"}
+{"text": "Как научиться говорить на английском", "raw": "OOS", "label": "OOS", "ms": 884.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Как сделать кулич на Пасху?", "raw": "OOS", "label": "OOS", "ms": 1324.0, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Помоги составить сценарий для фильма", "raw": "OOS", "label": "OOS", "ms": 801.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Как научиться играть на скрипке?", "raw": "OOS", "label": "OOS", "ms": 927.6, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Придумай загадку про звёзды", "raw": "OOS", "label": "OOS", "ms": 1395.5, "tokens": 251, "model": "deepseek-flash"}
+{"text": "Составь анекдот про утку", "raw": "OOS", "label": "OOS", "ms": 1001.1, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Расскажи, как жить без интернета", "raw": "OOS", "label": "OOS", "ms": 1175.1, "tokens": 249, "model": "deepseek-flash"}
+{"text": "Как сделать вкусный салат?", "raw": "OOS", "label": "OOS", "ms": 904.7, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Как объяснить любовь машине?", "raw": "OOS", "label": "OOS", "ms": 985.9, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Как стать известным музыкантом?", "raw": "OOS", "label": "OOS", "ms": 790.2, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Помоги написать сценарий", "raw": "OOS", "label": "OOS", "ms": 790.2, "tokens": 246, "model": "deepseek-flash"}
+{"text": "Как сделать косметику без химии?", "raw": "OOS", "label": "OOS", "ms": 863.5, "tokens": 247, "model": "deepseek-flash"}
+{"text": "Расскажи анекдот про программиста", "raw": "OOS", "label": "OOS", "ms": 957.6, "tokens": 250, "model": "deepseek-flash"}
+{"text": "Как приготовить домашний ко", "raw": "OOS", "label": "OOS", "ms": 813.3, "tokens": 244, "model": "deepseek-flash"}
+{"text": "Напиши письмо другу", "raw": "Communication", "label": "Communication", "ms": 881.7, "tokens": 244, "model": "deepseek-flash"}
+{"text": "кто-нибудь знает нормальный сериал для вечера", "raw": "OOS", "label": "OOS", "ms": 791.3, "tokens": 255, "model": "deepseek-flash"}
+{"text": "опять понедельник, ненавижу работу", "raw": "OOS", "label": "OOS", "ms": 805.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "почему всё так дорого стало", "raw": "OOS", "label": "OOS", "ms": 816.9, "tokens": 245, "model": "deepseek-flash"}
+{"text": "посоветуйте хороший ноутбук до пятидесяти тысяч", "raw": "OOS", "label": "OOS", "ms": 6698.2, "tokens": 255, "model": "deepseek-flash"}
+{"text": "как вы справляетесь с прокрастинацией", "raw": "OOS", "label": "OOS", "ms": 5922.1, "tokens": 252, "model": "deepseek-flash"}
+{"text": "что почитать из фантастики в этом году", "raw": "GetInformation", "label": "GetInformation", "ms": 1063.1, "tokens": 249, "model": "deepseek-flash"}
+{"text": "у меня снова не работает интернет", "raw": "OOS", "label": "OOS", "ms": 816.0, "tokens": 246, "model": "deepseek-flash"}
+{"text": "кто смотрел последний сезон этого шоу", "raw": "OOS", "label": "OOS", "ms": 1082.7, "tokens": 251, "model": "deepseek-flash"}
+{"text": "сосед опять шумит в два ночи что делать", "raw": "OOS", "label": "OOS", "ms": 932.2, "tokens": 253, "model": "deepseek-flash"}
+{"text": "какой телефон лучше взять в этом году", "raw": "OOS", "label": "OOS", "ms": 1050.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "объясните мне наконец как работает биткоин", "raw": "OOS", "label": "OOS", "ms": 1315.6, "tokens": 252, "model": "deepseek-flash"}
+{"text": "жизнь слишком короткая чтобы терпеть плохой кофе", "raw": "OOS", "label": "OOS", "ms": 6821.0, "tokens": 252, "model": "deepseek-flash"}
+{"text": "посоветуйте игру на вечер", "raw": "OOS", "label": "OOS", "ms": 6841.3, "tokens": 248, "model": "deepseek-flash"}
+{"text": "где лучше провести отпуск этим летом", "raw": "GetInformation", "label": "GetInformation", "ms": 5707.6, "tokens": 247, "model": "deepseek-flash"}
+{"text": "как похудеть без диет вообще реально", "raw": "OOS", "label": "OOS", "ms": 5449.3, "tokens": 249, "model": "deepseek-flash"}
+{"text": "подскажите рецепт пасты как в ресторане", "raw": "OOS", "label": "OOS", "ms": 1158.8, "tokens": 252, "model": "deepseek-flash"}
+{"text": "снова не могу уснуть в три ночи", "raw": "OOS", "label": "OOS", "ms": 961.3, "tokens": 248, "model": "deepseek-flash"}
+{"text": "кто-нибудь ещё смотрит аниме в двадцать пять лет", "raw": "OOS", "label": "OOS", "ms": 861.2, "tokens": 256, "model": "deepseek-flash"}
+{"text": "почему мои коллеги такие странные", "raw": "OOS", "label": "OOS", "ms": 973.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "как объяснить маме что такое нфт", "raw": "OOS", "label": "OOS", "ms": 793.7, "tokens": 249, "model": "deepseek-flash"}
+{"text": "есть ли смысл учить питон с нуля", "raw": "OOS", "label": "OOS", "ms": 992.5, "tokens": 250, "model": "deepseek-flash"}
+{"text": "посоветуйте хорошие наушники для метро", "raw": "OOS", "label": "OOS", "ms": 1064.3, "tokens": 251, "model": "deepseek-flash"}
+{"text": "когда уже наконец потеплеет", "raw": "GetInformation", "label": "GetInformation", "ms": 1033.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "почему коты так много спят", "raw": "GetInformation", "label": "GetInformation", "ms": 980.8, "tokens": 246, "model": "deepseek-flash"}
+{"text": "как перестать залипать в телефон", "raw": "OOS", "label": "OOS", "ms": 902.4, "tokens": 249, "model": "deepseek-flash"}
+{"text": "что посмотреть с девушкой в пятницу вечером", "raw": "OOS", "label": "OOS", "ms": 884.5, "tokens": 251, "model": "deepseek-flash"}
+{"text": "реально ли выучить английский за год", "raw": "OOS", "label": "OOS", "ms": 1003.0, "tokens": 248, "model": "deepseek-flash"}
+{"text": "какой банк сейчас лучше для зарплатной карты", "raw": "OOS", "label": "OOS", "ms": 1997.7, "tokens": 250, "model": "deepseek-flash"}
+{"text": "у меня опять сгорела яичница пока смотрел в телефон", "raw": "OOS", "label": "OOS", "ms": 892.7, "tokens": 256, "model": "deepseek-flash"}
+{"text": "подскажите как правильно качать спину в зале", "raw": "OOS", "label": "OOS", "ms": 5832.8, "tokens": 250, "model": "deepseek-flash"}
+{"text": "что делать если начальник самодур", "raw": "OOS", "label": "OOS", "ms": 5392.0, "tokens": 247, "model": "deepseek-flash"}
+{"text": "как вы относитесь к удалённой работе", "raw": "OOS", "label": "OOS", "ms": 2552.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "объясните в чём разница между интровертом и социофобом", "raw": "OOS", "label": "OOS", "ms": 930.5, "tokens": 259, "model": "deepseek-flash"}
+{"text": "почему в России такой плохой сервис", "raw": "OOS", "label": "OOS", "ms": 1515.3, "tokens": 248, "model": "deepseek-flash"}
+{"text": "какой хороший фильм вышел в этом месяце", "raw": "GetInformation", "label": "GetInformation", "ms": 893.7, "tokens": 250, "model": "deepseek-flash"}
+{"text": "посоветуйте что почитать по психологии", "raw": "GetInformation", "label": "GetInformation", "ms": 1051.1, "tokens": 249, "model": "deepseek-flash"}
+{"text": "как правильно составить резюме для айти", "raw": "OOS", "label": "OOS", "ms": 5841.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "кто-то ещё работает в офисе или все уже на удалёнке", "raw": "OOS", "label": "OOS", "ms": 5744.7, "tokens": 254, "model": "deepseek-flash"}
+{"text": "почему цены на продукты растут каждый месяц", "raw": "GetInformation", "label": "GetInformation", "ms": 900.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "стоит ли брать кредит на машину сейчас", "raw": "OOS", "label": "OOS", "ms": 849.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "как понять что уже пора к психологу", "raw": "OOS", "label": "OOS", "ms": 939.7, "tokens": 248, "model": "deepseek-flash"}
+{"text": "что делать если облили кофе ноутбук", "raw": "OOS", "label": "OOS", "ms": 896.1, "tokens": 250, "model": "deepseek-flash"}
+{"text": "посоветуйте книгу которую вы перечитывали несколько раз", "raw": "OOS", "label": "OOS", "ms": 857.9, "tokens": 252, "model": "deepseek-flash"}
+{"text": "как начать бегать утром и не бросить через неделю", "raw": "OOS", "label": "OOS", "ms": 827.9, "tokens": 254, "model": "deepseek-flash"}
+{"text": "почему у меня опять кончились деньги до зарплаты", "raw": "OOS", "label": "OOS", "ms": 1086.8, "tokens": 252, "model": "deepseek-flash"}
+{"text": "кто-нибудь умеет готовить борщ без мяса", "raw": "OOS", "label": "OOS", "ms": 885.2, "tokens": 254, "model": "deepseek-flash"}
+{"text": "как вы боретесь с выгоранием на работе", "raw": "OOS", "label": "OOS", "ms": 1014.6, "tokens": 251, "model": "deepseek-flash"}
+{"text": "что думаете про новый айфон стоит брать", "raw": "OOS", "label": "OOS", "ms": 972.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "как объяснить ребёнку что деньги не растут на деревьях", "raw": "OOS", "label": "OOS", "ms": 1231.1, "tokens": 254, "model": "deepseek-flash"}
+{"text": "у кого-нибудь есть опыт переезда в другой город", "raw": "OOS", "label": "OOS", "ms": 1946.3, "tokens": 253, "model": "deepseek-flash"}
+{"text": "почему так сложно найти нормальную работу", "raw": "OOS", "label": "OOS", "ms": 1376.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "что делать если не можешь выбрать между двумя вариантами", "raw": "OOS", "label": "OOS", "ms": 920.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "как избавиться от привычки грызть ногти", "raw": "OOS", "label": "OOS", "ms": 894.7, "tokens": 254, "model": "deepseek-flash"}
+{"text": "посоветуйте хороший сериал без насилия и крови", "raw": "OOS", "label": "OOS", "ms": 764.0, "tokens": 254, "model": "deepseek-flash"}
+{"text": "как вы объясняете родителям что такое инфляция", "raw": "OOS", "label": "OOS", "ms": 895.0, "tokens": 251, "model": "deepseek-flash"}
+{"text": "стоит ли идти на вечеринку если устал", "raw": "OOS", "label": "OOS", "ms": 817.3, "tokens": 253, "model": "deepseek-flash"}
+{"text": "почему все вокруг такие токсичные", "raw": "OOS", "label": "OOS", "ms": 1909.3, "tokens": 246, "model": "deepseek-flash"}
+{"text": "как правильно общаться с интровертами", "raw": "OOS", "label": "OOS", "ms": 915.5, "tokens": 249, "model": "deepseek-flash"}
+{"text": "что делать если не нравится своя внешность", "raw": "OOS", "label": "OOS", "ms": 886.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "посоветуйте подкаст для длинной дороги", "raw": "PlayMedia", "label": "PlayMedia", "ms": 798.9, "tokens": 251, "model": "deepseek-flash"}
+{"text": "закажи мне немного удачи", "raw": "OOS", "label": "OOS", "ms": 789.7, "tokens": 245, "model": "deepseek-flash"}
+{"text": "забронируй мне место в раю", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 875.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "вызови мне вдохновение", "raw": "OOS", "label": "OOS", "ms": 813.5, "tokens": 247, "model": "deepseek-flash"}
+{"text": "закажи мне хорошее настроение на утро", "raw": "OOS", "label": "OOS", "ms": 815.8, "tokens": 249, "model": "deepseek-flash"}
+{"text": "забронируй мне второй шанс", "raw": "BookOrOrder", "label": "BookOrOrder", "ms": 1053.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "закажи мне победу в споре с женой", "raw": "OOS", "label": "OOS", "ms": 1233.6, "tokens": 250, "model": "deepseek-flash"}
+{"text": "вызови мне удачу на экзамен", "raw": "OOS", "label": "OOS", "ms": 815.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "напомни мне о смысле жизни утром", "raw": "SetReminder", "label": "SetReminder", "ms": 798.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "поставь будильник на мои мечты", "raw": "SetReminder", "label": "SetReminder", "ms": 1363.3, "tokens": 252, "model": "deepseek-flash"}
+{"text": "напомни мне быть счастливым каждый день", "raw": "SetReminder", "label": "SetReminder", "ms": 1946.0, "tokens": 250, "model": "deepseek-flash"}
+{"text": "установи таймер на вечность", "raw": "SetReminder", "label": "SetReminder", "ms": 925.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "напомни мне когда закончится этот кошмар", "raw": "SetReminder", "label": "SetReminder", "ms": 1266.2, "tokens": 251, "model": "deepseek-flash"}
+{"text": "поставь напоминание найти себя", "raw": "SetReminder", "label": "SetReminder", "ms": 770.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "напомни мне не верить политикам", "raw": "SetReminder", "label": "SetReminder", "ms": 1108.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "расскажи что слышно в мире", "raw": "GetInformation", "label": "GetInformation", "ms": 1918.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "скажи мне правду о жизни", "raw": "OOS", "label": "OOS", "ms": 806.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "сколько стоит моя душа", "raw": "OOS", "label": "OOS", "ms": 1089.4, "tokens": 244, "model": "deepseek-flash"}
+{"text": "когда всё наладится", "raw": "OOS", "label": "OOS", "ms": 979.9, "tokens": 244, "model": "deepseek-flash"}
+{"text": "что будет если я уйду с работы", "raw": "OOS", "label": "OOS", "ms": 897.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "сколько осталось до конца света", "raw": "OOS", "label": "OOS", "ms": 1142.8, "tokens": 244, "model": "deepseek-flash"}
+{"text": "что происходит после смерти", "raw": "OOS", "label": "OOS", "ms": 929.6, "tokens": 242, "model": "deepseek-flash"}
+{"text": "включи мне хорошее настроение", "raw": "PlayMedia", "label": "PlayMedia", "ms": 885.3, "tokens": 246, "model": "deepseek-flash"}
+{"text": "выключи мою тревогу", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1005.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "включи режим счастья", "raw": "OOS", "label": "OOS", "ms": 871.3, "tokens": 246, "model": "deepseek-flash"}
+{"text": "установи температуру в отношениях потеплее", "raw": "OOS", "label": "OOS", "ms": 989.6, "tokens": 249, "model": "deepseek-flash"}
+{"text": "выключи соседей", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 1026.0, "tokens": 245, "model": "deepseek-flash"}
+{"text": "включи мне совесть", "raw": "OOS", "label": "OOS", "ms": 1926.1, "tokens": 245, "model": "deepseek-flash"}
+{"text": "сделай тише мысли в голове", "raw": "OOS", "label": "OOS", "ms": 938.1, "tokens": 247, "model": "deepseek-flash"}
+{"text": "покажи маршрут к успеху", "raw": "Navigation", "label": "Navigation", "ms": 859.2, "tokens": 247, "model": "deepseek-flash"}
+{"text": "проложи путь к счастливой жизни", "raw": "OOS", "label": "OOS", "ms": 856.9, "tokens": 248, "model": "deepseek-flash"}
+{"text": "есть ли пробки на пути к мечте", "raw": "Navigation", "label": "Navigation", "ms": 898.3, "tokens": 248, "model": "deepseek-flash"}
+{"text": "найди выход из этой ситуации", "raw": "OOS", "label": "OOS", "ms": 813.9, "tokens": 245, "model": "deepseek-flash"}
+{"text": "покажи дорогу в нормальную жизнь", "raw": "OOS", "label": "OOS", "ms": 6108.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "сколько ехать до лучшей версии себя", "raw": "OOS", "label": "OOS", "ms": 5180.1, "tokens": 248, "model": "deepseek-flash"}
+{"text": "поставь мне на душу что-нибудь", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1037.4, "tokens": 251, "model": "deepseek-flash"}
+{"text": "включи что-нибудь чтобы забыть её", "raw": "PlayMedia", "label": "PlayMedia", "ms": 1874.4, "tokens": 250, "model": "deepseek-flash"}
+{"text": "поставь тишину", "raw": "SmartHomeControl", "label": "SmartHomeControl", "ms": 879.9, "tokens": 245, "model": "deepseek-flash"}
+{"text": "включи звук моей молодости", "raw": "PlayMedia", "label": "PlayMedia", "ms": 884.7, "tokens": 247, "model": "deepseek-flash"}
+{"text": "поставь что-нибудь от одиночества", "raw": "PlayMedia", "label": "PlayMedia", "ms": 902.9, "tokens": 251, "model": "deepseek-flash"}
+{"text": "воспроизведи мои лучшие воспоминания", "raw": "PlayMedia", "label": "PlayMedia", "ms": 882.7, "tokens": 250, "model": "deepseek-flash"}
+{"text": "включи что-нибудь из прошлого", "raw": "PlayMedia", "label": "PlayMedia", "ms": 810.2, "tokens": 249, "model": "deepseek-flash"}
+{"text": "проверь мою совесть", "raw": "OOS", "label": "OOS", "ms": 2072.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "когда придёт моя удача", "raw": "OOS", "label": "OOS", "ms": 902.5, "tokens": 246, "model": "deepseek-flash"}
+{"text": "какой статус у моей личной жизни", "raw": "OOS", "label": "OOS", "ms": 962.5, "tokens": 248, "model": "deepseek-flash"}
+{"text": "проверь баланс моей кармы", "raw": "CheckStatus", "label": "CheckStatus", "ms": 860.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "где сейчас моя уверенность в себе", "raw": "OOS", "label": "OOS", "ms": 1007.3, "tokens": 247, "model": "deepseek-flash"}
+{"text": "отследи куда делось моё время", "raw": "OOS", "label": "OOS", "ms": 910.9, "tokens": 249, "model": "deepseek-flash"}
+{"text": "когда прибудет моё счастье", "raw": "OOS", "label": "OOS", "ms": 1074.0, "tokens": 249, "model": "deepseek-flash"}
+{"text": "позвони на тот свет", "raw": "Communication", "label": "Communication", "ms": 856.1, "tokens": 244, "model": "deepseek-flash"}
+{"text": "отправь сообщение моей совести", "raw": "Communication", "label": "Communication", "ms": 1020.4, "tokens": 246, "model": "deepseek-flash"}
+{"text": "напиши письмо своему будущему я", "raw": "Communication", "label": "Communication", "ms": 1313.4, "tokens": 247, "model": "deepseek-flash"}
+{"text": "позвони богу", "raw": "Communication", "label": "Communication", "ms": 964.3, "tokens": 243, "model": "deepseek-flash"}
+{"text": "отправь сигнал во вселенную", "raw": "OOS", "label": "OOS", "ms": 885.8, "tokens": 247, "model": "deepseek-flash"}
+{"text": "напиши моему прошлому себе", "raw": "Communication", "label": "Communication", "ms": 5936.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "позвони в отдел по борьбе с понедельниками", "raw": "Communication", "label": "Communication", "ms": 5379.8, "tokens": 252, "model": "deepseek-flash"}
+{"text": "закажи мне время назад", "raw": "OOS", "label": "OOS", "ms": 1158.7, "tokens": 244, "model": "deepseek-flash"}
+{"text": "напомни вселенной обо мне", "raw": "SetReminder", "label": "SetReminder", "ms": 842.9, "tokens": 246, "model": "deepseek-flash"}
+{"text": "включи мне режим невидимки", "raw": "OOS", "label": "OOS", "ms": 919.8, "tokens": 248, "model": "deepseek-flash"}
+{"text": "проложи маршрут в беззаботное детство", "raw": "Navigation", "label": "Navigation", "ms": 922.1, "tokens": 251, "model": "deepseek-flash"}
+{"text": "проверь статус моих нервов", "raw": "OOS", "label": "OOS", "ms": 987.0, "tokens": 248, "model": "deepseek-flash"}

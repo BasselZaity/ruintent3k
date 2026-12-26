@@ -1,0 +1,37 @@
+{
+  "repo": "/home/claude/basselzaity/ruintent3k",
+  "out": "qwen2.5_fixed_corrected",
+  "auditor": "qwen2_5_32b",
+  "stage2": "qwen3_14b",
+  "auditor_file": null,
+  "corrected_labels": "/home/claude/results/corrected_labels.csv",
+  "gate": "fixed_0.8",
+  "strict": "conformal_0.05",
+  "rates": [
+    0.005,
+    0.01,
+    0.02,
+    0.05
+  ],
+  "rho": 0.3,
+  "n_pre": 5000,
+  "n_post": 15000,
+  "false_alarm": 0.05,
+  "delta": 0.05,
+  "human_share": 0.25,
+  "splits": 20,
+  "calib_reps": 300,
+  "reps": 40,
+  "rng": 20261222,
+  "quick": false,
+  "excluded_texts": [
+    "кто создал первый компьютер?",
+    "напиши письмо другу",
+    "почему звезды светят?",
+    "почему небо голубое?",
+    "установи таймер на 10 минут",
+    "что такое искусственный интеллект?"
+  ],
+  "auditor_source": "raw_labse_qwen2_5_32b.jsonl",
+  "stage2_source": "raw_labse_qwen3_14b.jsonl"
+}

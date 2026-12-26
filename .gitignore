@@ -6,3 +6,4 @@ saved_models/
 *.log
 __MACOSX/
 .DS_Store
+*.so

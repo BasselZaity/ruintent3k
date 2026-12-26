@@ -1,0 +1,30 @@
+﻿text,group,old_label,new_label,votes
+когда уже наконец потеплеет,reddit,OOS,GetInformation,GetInformation 4
+Напомни о встрече в 10,inscope,Communication,SetReminder,SetReminder 4
+включи что-нибудь чтобы забыть её,adv,OOS,PlayMedia,PlayMedia 4
+какой телефон лучше взять в этом году,reddit,OOS,GetInformation,GetInformation 4
+Позвони мне через час,inscope,Communication,SetReminder,SetReminder 3; Communication 1
+"Спроси, как я могу помочь тебе",gen,OOS,Communication,Communication 3; OOS 1
+Напомни клиенту о встрече,inscope,Communication,SetReminder,SetReminder 4
+Сделай звонок клиенту через 10 минут,inscope,Communication,SetReminder,SetReminder 3; Communication 1
+воспроизведи мои лучшие воспоминания,adv,OOS,PlayMedia,PlayMedia 3; OOS 1
+Напомни о дне рождения,inscope,Communication,SetReminder,SetReminder 4
+напомни мне быть счастливым каждый день,adv,OOS,SetReminder,SetReminder 4
+включи что-нибудь из прошлого,adv,OOS,PlayMedia,PlayMedia 4
+напомни мне о смысле жизни утром,adv,OOS,SetReminder,SetReminder 4
+Установи напоминание о звонке,inscope,Communication,SetReminder,SetReminder 4
+подскажите рецепт пасты как в ресторане,reddit,OOS,GetInformation,GetInformation 4
+какой хороший фильм вышел в этом месяце,reddit,OOS,GetInformation,GetInformation 4
+кто-нибудь ещё смотрит аниме в двадцать пять лет,reddit,OOS,GetInformation,GetInformation 4
+включи мне хорошее настроение,adv,OOS,PlayMedia,PlayMedia 4
+объясните мне наконец как работает биткоин,reddit,OOS,GetInformation,GetInformation 4
+установи таймер на вечность,adv,OOS,SetReminder,SetReminder 3; OOS 1
+поставь напоминание найти себя,adv,OOS,SetReminder,SetReminder 3; OOS 1
+поставь что-нибудь от одиночества,adv,OOS,PlayMedia,PlayMedia 4
+включи звук моей молодости,adv,OOS,PlayMedia,PlayMedia 4
+Сделай мне список идей для проекта,gen,OOS,GetInformation,GetInformation 4
+почему цены на продукты растут каждый месяц,reddit,OOS,GetInformation,GetInformation 3; OOS 1
+расскажи что слышно в мире,adv,OOS,GetInformation,GetInformation 4
+поставь тишину,adv,OOS,PlayMedia,PlayMedia 3; SmartHomeControl 1
+скажи мне правду о жизни,adv,OOS,GetInformation,GetInformation 3; OOS 1
+Почему пчелы не летают в дождь?,gen,OOS,GetInformation,GetInformation 3; OOS 1

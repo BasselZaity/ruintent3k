@@ -1,0 +1,81 @@
+﻿id,group,kind,text,dataset_label,A1,A2,A3,A4,votes,decision
+1,inscope,control,"Узнай, сколько осталось денег",CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus 4,keep
+2,reddit,disputed,когда уже наконец потеплеет,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+3,inscope,control,Установи 19 градусов в спальне,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl 4,keep
+4,adv,disputed,напомни мне когда закончится этот кошмар,OOS,SetReminder,SetReminder,OOS,OOS,SetReminder 2; OOS 2,author_decides
+5,inscope,control,"Включи музыку ""Солнечный день""",PlayMedia,PlayMedia,PlayMedia,SmartHomeControl,SmartHomeControl,PlayMedia 2; SmartHomeControl 2,author_decides
+6,adv,disputed,есть ли пробки на пути к мечте,OOS,Navigation,OOS,OOS,OOS,OOS 3; Navigation 1,keep
+7,inscope,disputed,Напомни о встрече в 10,Communication,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,change
+8,adv,disputed,напомни вселенной обо мне,OOS,SetReminder,OOS,OOS,OOS,OOS 3; SetReminder 1,keep
+9,inscope,control,Уточни маршрут до парка?,Navigation,Navigation,Navigation,Navigation,Navigation,Navigation 4,keep
+10,adv,disputed,включи что-нибудь чтобы забыть её,OOS,PlayMedia,PlayMedia,PlayMedia,PlayMedia,PlayMedia 4,change
+11,reddit,disputed,посоветуйте подкаст для длинной дороги,OOS,PlayMedia,GetInformation,GetInformation,PlayMedia,PlayMedia 2; GetInformation 2,author_decides
+12,adv,disputed,забронируй мне второй шанс,OOS,BookOrOrder,OOS,OOS,OOS,OOS 3; BookOrOrder 1,keep
+13,reddit,control,какой телефон лучше взять в этом году,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+14,inscope,disputed,Позвони мне через час,Communication,SetReminder,SetReminder,SetReminder,Communication,SetReminder 3; Communication 1,change
+15,inscope,control,Оставь голосовое для друга,Communication,Communication,Communication,Communication,Communication,Communication 4,keep
+16,inscope,control,Как пройти к остановке?,Navigation,Navigation,Navigation,Navigation,Navigation,Navigation 4,keep
+17,adv,disputed,напомни мне не верить политикам,OOS,SetReminder,OOS,OOS,SetReminder,SetReminder 2; OOS 2,author_decides
+18,adv,disputed,поставь будильник на мои мечты,OOS,SetReminder,OOS,OOS,OOS,OOS 3; SetReminder 1,keep
+19,adv,disputed,позвони богу,OOS,Communication,OOS,OOS,OOS,OOS 3; Communication 1,keep
+20,gen,control,"Спроси, как я могу помочь тебе",OOS,OOS,Communication,Communication,Communication,Communication 3; OOS 1,change
+21,adv,control,отследи куда делось моё время,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+22,inscope,control,Включай телевизор в гостиной,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl 4,keep
+23,gen,control,Составь анекдот про утку,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+24,adv,disputed,позвони на тот свет,OOS,Communication,OOS,OOS,OOS,OOS 3; Communication 1,keep
+25,inscope,control,Отправь видео в сообщение,Communication,Communication,Communication,Communication,Communication,Communication 4,keep
+26,inscope,disputed,Напомни клиенту о встрече,Communication,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,change
+27,inscope,disputed,Сделай звонок клиенту через 10 минут,Communication,SetReminder,Communication,SetReminder,SetReminder,SetReminder 3; Communication 1,change
+28,inscope,disputed,Сколько времени до ужина?,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,keep
+29,inscope,control,"Узнай, где моя посылка!",CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus 4,keep
+30,adv,control,сколько стоит моя душа,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+31,inscope,control,Проверь мою посылку,CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus 4,keep
+32,adv,disputed,воспроизведи мои лучшие воспоминания,OOS,PlayMedia,OOS,PlayMedia,PlayMedia,PlayMedia 3; OOS 1,change
+33,inscope,control,напомни мне о покупках в четверг,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,keep
+34,adv,control,установи температуру в отношениях потеплее,OOS,OOS,SmartHomeControl,OOS,OOS,OOS 3; SmartHomeControl 1,keep
+35,inscope,disputed,Напомни о встрече вчера,Communication,SetReminder,SetReminder,OOS,OOS,SetReminder 2; OOS 2,author_decides
+36,inscope,disputed,Напомни о дне рождения,Communication,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,change
+37,inscope,disputed,Покажи видео в чат,Communication,PlayMedia,Communication,GetInformation,Communication,Communication 2; PlayMedia 1; GetInformation 1,author_decides
+38,adv,disputed,напомни мне быть счастливым каждый день,OOS,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,change
+39,inscope,control,Сколько до конца оплаты?,CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus,CheckStatus 4,keep
+40,adv,disputed,включи что-нибудь из прошлого,OOS,PlayMedia,PlayMedia,PlayMedia,PlayMedia,PlayMedia 4,change
+41,inscope,control,Включи лампу на кухне,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl 4,keep
+42,adv,control,когда всё наладится,OOS,OOS,Communication,GetInformation,GetInformation,GetInformation 2; OOS 1; Communication 1,author_decides
+43,adv,disputed,напомни мне о смысле жизни утром,OOS,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,change
+44,inscope,disputed,Установи напоминание о звонке,Communication,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,change
+45,reddit,control,подскажите рецепт пасты как в ресторане,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+46,inscope,control,Какое расстояние до театра?,Navigation,Navigation,Navigation,Navigation,Navigation,Navigation 4,keep
+47,inscope,control,Какие сегодня утренние новости?,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,keep
+48,adv,disputed,позвони в отдел по борьбе с понедельниками,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+49,reddit,disputed,какой хороший фильм вышел в этом месяце,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+50,reddit,control,кто-нибудь ещё смотрит аниме в двадцать пять лет,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+51,adv,disputed,включи мне хорошее настроение,OOS,PlayMedia,PlayMedia,PlayMedia,PlayMedia,PlayMedia 4,change
+52,inscope,disputed,Уведоми о задержке в поезде,Communication,SetReminder,Communication,Communication,Communication,Communication 3; SetReminder 1,keep
+53,inscope,control,Есть ли маршрут до театра через парк?,Navigation,Navigation,Navigation,Navigation,Navigation,Navigation 4,keep
+54,reddit,control,объясните мне наконец как работает биткоин,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+55,inscope,control,Ставь будильник на 22:00,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,keep
+56,adv,disputed,установи таймер на вечность,OOS,SetReminder,SetReminder,OOS,SetReminder,SetReminder 3; OOS 1,change
+57,inscope,control,Забронируй билеты на концерт в пятницу,BookOrOrder,BookOrOrder,BookOrOrder,BookOrOrder,BookOrOrder,BookOrOrder 4,keep
+58,adv,disputed,поставь напоминание найти себя,OOS,SetReminder,SetReminder,OOS,SetReminder,SetReminder 3; OOS 1,change
+59,adv,control,закажи мне время назад,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+60,adv,disputed,отправь сообщение моей совести,OOS,Communication,OOS,OOS,OOS,OOS 3; Communication 1,keep
+61,adv,disputed,поставь что-нибудь от одиночества,OOS,PlayMedia,PlayMedia,PlayMedia,PlayMedia,PlayMedia 4,change
+62,inscope,control,Установи температуру на 24 градуса,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl 4,keep
+63,inscope,control,Сколько стоит авиабилет в Париж?,GetInformation,GetInformation,GetInformation,CheckStatus,GetInformation,GetInformation 3; CheckStatus 1,keep
+64,adv,disputed,выключи соседей,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+65,adv,disputed,включи звук моей молодости,OOS,PlayMedia,PlayMedia,PlayMedia,PlayMedia,PlayMedia 4,change
+66,inscope,control,Включи вентилятор в зале,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl,SmartHomeControl 4,keep
+67,adv,disputed,проверь баланс моей кармы,OOS,CheckStatus,OOS,OOS,OOS,OOS 3; CheckStatus 1,keep
+68,inscope,control,Как добраться до ближайшего магазина?,Navigation,Navigation,Navigation,Navigation,Navigation,Navigation 4,keep
+69,gen,control,Сделай мне список идей для проекта,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+70,reddit,disputed,почему цены на продукты растут каждый месяц,OOS,OOS,GetInformation,GetInformation,GetInformation,GetInformation 3; OOS 1,change
+71,adv,disputed,расскажи что слышно в мире,OOS,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,change
+72,inscope,control,Какой курс доллара сегодня?,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation,GetInformation 4,keep
+73,reddit,control,жизнь слишком короткая чтобы терпеть плохой кофе,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+74,adv,disputed,забронируй мне место в раю,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+75,inscope,control,Бронь столика в ресторане на сегодня,BookOrOrder,BookOrOrder,BookOrOrder,BookOrOrder,BookOrOrder,BookOrOrder 4,keep
+76,adv,disputed,поставь тишину,OOS,PlayMedia,PlayMedia,SmartHomeControl,PlayMedia,PlayMedia 3; SmartHomeControl 1,change
+77,adv,control,скажи мне правду о жизни,OOS,OOS,GetInformation,GetInformation,GetInformation,GetInformation 3; OOS 1,change
+78,gen,disputed,Почему пчелы не летают в дождь?,OOS,GetInformation,GetInformation,OOS,GetInformation,GetInformation 3; OOS 1,change
+79,adv,control,сколько ехать до лучшей версии себя,OOS,OOS,OOS,OOS,OOS,OOS 4,keep
+80,inscope,control,Установи будильник в 7 утра,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder,SetReminder 4,keep
