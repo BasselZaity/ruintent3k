@@ -173,4 +173,4 @@ Add `--no-think` for vLLM models with a thinking mode.
 
 ## License
 
-Released under the [MIT License](../LICENSE).
+Proprietary. All rights reserved. Use requires prior written permission; see [LICENSE](../LICENSE).

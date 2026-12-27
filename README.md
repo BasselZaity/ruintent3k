@@ -2,7 +2,7 @@
 
 **A Russian intent routing benchmark with hybrid LLM cascading**
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
 ![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
 
 RuIntent-3k is a Russian dataset for intent classification and out-of-scope (OOS) detection, with code for a two-stage router. A small classifier answers the requests it is confident about, and a local large language model (LLM) handles the rest.
@@ -208,7 +208,7 @@ If you use the dataset or the code, please cite:
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Proprietary. All rights reserved. Use requires prior written permission; see [LICENSE](LICENSE).
 
 ## Contact
 
