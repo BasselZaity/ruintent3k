@@ -1,273 +1,215 @@
-# RuIntent-3k — Two-Stage Hybrid Intent Router
+# RuIntent-3k
 
-CNN-BiLSTM + LLM-fallback two-stage intent router for Russian dialogue agents,
-evaluated on RuIntent-3k and a banking domain (RuBanking-400), with OOS
-detection, calibration, conformal prediction, and cross-domain transfer
-studies.
+**A Russian intent routing benchmark with hybrid LLM cascading**
 
-## Requirements
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)
 
-- Python 3.10+
-- Ollama running locally with at least one model (used as the Stage-2 LLM fallback)
-- GPU recommended (NVIDIA A100/RTX) but CPU / Apple Silicon (MPS) also work
+RuIntent-3k is a Russian dataset for intent classification and out-of-scope (OOS) detection, with code for a two-stage router. A small classifier answers the requests it is confident about, and a local large language model (LLM) handles the rest.
 
-```bash
-pip install -r requirements.txt
-```
+This repository contains the data, code, and stored outputs for two papers:
 
-Some supplementary scripts pull public datasets/models from HuggingFace on
-first run (`transformers`, `datasets`) — an internet connection is needed the
-first time you run them.
+| Paper | Location |
+|---|---|
+| *RuIntent-3k: A Russian Intent Routing Benchmark with Hybrid LLM Cascading* | Repository root |
+| *Auditing the Gate: Estimating Errors in Intent Cascades with LLM Audits and Simulated Labels* | [`gate_audit/`](gate_audit/) |
 
-## Step 0 — Verify Ollama
+## Contents
 
-```bash
-ollama serve          # start if not running
-ollama list           # check available models
-# e.g. qwen3, llama3/llama3.2, mistral/mixtral
-```
+- [Quick start](#quick-start)
+- [Dataset](#dataset)
+- [Results](#results)
+- [Training and evaluation](#training-and-evaluation)
+- [Repository structure](#repository-structure)
+- [Known issues and corrections](#known-issues-and-corrections)
+- [Citation](#citation)
 
-## Step 1 — Dataset
+## Quick start
 
-The dataset is included under `data/`: `train.json` (2,520 utterances),
-`val.json` (540), `test.json` (540: 480 in-scope and 60 OOS-Gen), and the OOS
-tiers `test/OOS_reddit.json` and `test/OOS_adversarial.json` (60 each), 3,720
-utterances in total. The cross-domain transfer data are under `data/banking/`
-(1,280 utterances, 160 per class; also referred to as RuBanking-1.3k).
-
-In-scope and OOS-Gen utterances were expanded from 10 hand-written seeds per
-class with a local Qwen-family model. The second-stage models also belong to
-the Qwen family.
-
-## Step 2 — Train CNN-BiLSTM + All Baselines
-
-Downloads ruBERT and all baseline models from HuggingFace (first run only).
+The classifier logits and LLM answers are stored in the repository, so the end-to-end results can be rebuilt without a GPU and without calling an LLM.
 
 ```bash
-# Train everything (takes 2–4 hours on GPU, longer on CPU)
-python train.py --all
-
-# Or train individually:
-python train.py --model cnn_bilstm   # main model (5 seeds)
-python train.py --model mbert
-python train.py --model xlmr
-python train.py --model distilbert
-python train.py --model minilm
-python train.py --model rubert
-```
-
-Results saved to: `saved_models/` and `results/training_results.json`.
-
-For a multi-seed mean ± std report on every baseline in one pass:
-
-```bash
-python run_multiseed_baselines.py                    # all 6 baselines, 5 seeds
-python run_multiseed_baselines.py --model rubert      # single model
-python run_multiseed_baselines.py --seeds 42 7 13     # custom seeds
-python run_multiseed_baselines.py --skip_trained      # resume an interrupted run
-```
-
-Output: `results/multiseed_results.json`.
-
-## Step 3 — Run Router + Threshold Sweep
-
-```bash
-# Threshold sweep (Table VIII)
-python router.py --sweep --stage2_model qwen3:14b
-
-# Compare all available LLMs (Table XII)
-python router.py --compare_llms --stage2_model qwen3:14b
-
-# Zero-shot LLM baselines
-python router.py --zero_shot
-
-# Single run at T=0.75
-python router.py --threshold 0.75 --stage2_model qwen3:14b
-```
-
-`run_threshold_sweep.py` is a standalone variant of the same sweep that takes
-an explicit model/data path and a `tau` (logit-margin) threshold instead of a
-softmax-confidence threshold, and can run Stage-1-only (no Ollama calls):
-
-```bash
-python run_threshold_sweep.py \
-    --model_path ./rubert_linear_head \
-    --test_data  ./data/ruintent3k_test.json \
-    --tau        1.3 \
-    --stage2     ollama \
-    --ollama_model qwen3:14b
-```
-
-## Step 4 — Stage-2 Prompt Ablation (Table XI)
-
-Runs the full validation set through four prompt variants (full / no-hints /
-no-system / zero-shot) to measure the contribution of each component of the
-Stage-2 prompting strategy.
-
-```bash
-python ablation_stage2.py --stage2_model qwen3:14b
-```
-
-Output: `results/ablation_results.json` (not stored here). The reported values
-are in `results/extra/ablation_fixed.json`.
-
-## Run the Core Pipeline at Once
-
-```bash
-python run_all.py --stage2_model qwen3:14b
-```
-
-To skip already-completed steps:
-
-```bash
-python run_all.py --skip_train --stage2_model qwen3:14b
-```
-
-Output: `results/tables.txt` (paste-ready for LaTeX), plus the individual
-JSON result files above.
-
-## Supplementary Experiments
-
-Six additional studies live under `results/extra/`. `run_extra_experiments.py`
-runs most of them (items 1–6 below) in a single pass and can skip any that
-have already finished:
-
-```bash
-python run_extra_experiments.py --stage2_model qwen3:14b
-
-# Resume, skipping finished experiments:
-python run_extra_experiments.py --stage2_model qwen3:14b \
-    --skip_learning_curve --skip_arch_ablation
-```
-
-| # | Script | What it does | Output |
-|---|--------|---------------|--------|
-| 1 | `run_extra_experiments.py` | Confusion matrix (from existing `router_results.json`, no training) | `results/extra/confusion_matrix.{json,png}` |
-| 2 | `run_extra_experiments.py` | Escalation curve (from existing `router_results.json`, no training) | `results/extra/escalation_curve.png` |
-| 3 | `run_calibration.py` | Temperature scaling + ECE + reliability diagrams for ruBERT, LaBSE, mBERT, XLM-R, and CNN-BiLSTM (seed 42) | `results/extra/calibration_per_model.json`, `results/extra/calibration_ece.json`, `results/extra/reliability_diagrams.png`, `results/extra/calibration_plot.png` |
-| 4 | `run_extra_experiments.py` | Learning curve — trains CNN-BiLSTM on 4 data fractions | `results/extra/learning_curve.{json,png}` |
-| 5 | `run_extra_experiments.py` | Architecture ablation — CNN-only / BiLSTM-only / full model | `results/extra/arch_ablation.{json,png}` |
-| 6 | `run_extra_experiments.py` | Stage-2 prompt ablation re-run with a fixed parser | `results/extra/ablation_fixed.json` |
-
-Independent supplementary studies (not covered by `run_extra_experiments.py`):
-
-```bash
-# OOS detection across generated / reddit / adversarial subsets + threshold sweep
-python run_oos_analysis.py
-python run_oos_analysis.py --model_path saved_models/rubert_stage1_seed42.pt
-python run_oos_analysis.py --threshold 0.2   # single threshold
-python run_oos_analysis.py --sweep           # threshold sweep
-# -> results/extra/oos_subtype_analysis.json
-
-# Cascade OOS recovery: how well Stage-1 + Stage-2 recovers OOS slip-throughs
-python run_cascade_oos.py
-python run_cascade_oos.py --model qwen3:14b --threshold 0.20
-# -> results/extra/cascade_oos_recovery.json
-
-# Split conformal prediction over the cascade (coverage guarantees)
-python run_conformal_cascade.py
-# -> results/extra/conformal_cascade.json
-
-# Confidence-inversion study (Section 5.7): trains/evaluates 3 models in-process
-python run_confidence_inversion_study.py
-# -> results/extra/confidence_inversion_comparison.json
-
-# MASSIVE (ru-RU): stored results withdrawn, see "Corrections"; rerun needed
-pip install datasets   # beyond requirements.txt
-python run_massive_validation.py
-# -> results/extra/massive_validation.json (+ per-model massive_*_seed7.json)
-
-# Cross-domain transfer: RuIntent-3k checkpoint vs. from-scratch, on RuBanking-400
-# (expects data/banking/ to already exist)
-python run_cross_domain_transfer.py
-# -> results/extra/cross_domain_transfer.json
-
-# Re-runs the cascade experiments using LaBSE instead of ruBERT as Stage-1
-python run_reproducible_cascade.py
-python run_reproducible_cascade.py --dry_run   # print selected seed only, no LLM calls
-# -> results/escalation_curve.json, results/extra/cascade_oos_recovery.json,
-#    results/extra/massive_validation.json
-```
-
-## End-to-End Cascade Evaluation
-
-Runs all 660 test utterances through the gates for five LaBSE seeds. The saved
-first-stage logits (`results/revision4/logits_cache.npz`) and LLM answers
-(`results/e2e/raw_*.jsonl`) are included, so the summaries are rebuilt without
-a GPU and without calling a language model:
-
-```bash
+git clone https://github.com/BasselZaity/ruintent3k
+cd ruintent3k
+pip install numpy
 python run_e2e_all_seeds.py --llm qwen3:14b --api openai --workers 8
 python run_e2e_all_seeds.py --llm qwen2.5:32b --workers 8
 ```
 
-Standard deviations in `results/e2e/summary_*.json` use n-1; the dissertation
-reports the population form (n).
+The summaries are written to `results/e2e/summary_*.json`.
 
-## File Structure
+To train models or query an LLM, install all dependencies and start [Ollama](https://ollama.com):
 
+```bash
+pip install -r requirements.txt
+ollama pull qwen3:14b
 ```
+
+A GPU is recommended for training. CPU and Apple Silicon (MPS) also work. Pretrained models are downloaded from Hugging Face on first use.
+
+## Dataset
+
+RuIntent-3k contains 3,720 utterances in eight in-scope intents and one OOS class.
+
+| Split | File | Utterances |
+|---|---|---:|
+| Train | `data/train.json` | 2,520 |
+| Validation | `data/val.json` | 540 |
+| Test | `data/test.json` | 540 (480 in-scope, 60 OOS-Gen) |
+| OOS-Reddit | `data/test/OOS_reddit.json` | 60 |
+| OOS-Adv | `data/test/OOS_adversarial.json` | 60 |
+
+**In-scope intents:** `BookOrOrder`, `SetReminder`, `GetInformation`, `SmartHomeControl`, `Navigation`, `PlayMedia`, `CheckStatus`, `Communication`.
+
+**OOS subsets:**
+
+- **OOS-Gen:** generated together with the in-scope data.
+- **OOS-Reddit:** written in the format of informal Reddit posts.
+- **OOS-Adv:** written to resemble in-scope requests.
+
+Each record has a `text` and a `label`:
+
+```json
+{"text": "Не отменён ли рейс?", "label": "CheckStatus"}
+```
+
+The in-scope and OOS-Gen utterances were expanded from 10 handwritten seeds per class with a local Qwen-family model.
+
+The transfer experiments use a second dataset in `data/banking/`, with 1,280 banking and e-commerce utterances in eight classes.
+
+## Results
+
+### Classification
+
+Mean ± standard deviation over five seeds on the 540 test requests (`results/multiseed_results.json`):
+
+| Model | Weighted F1 (%) | OOS F1 (%) |
+|---|---:|---:|
+| **LaBSE** | **98.29 ± 0.36** | **95.66 ± 0.96** |
+| XLM-R | 97.85 ± 0.28 | 95.04 ± 0.50 |
+| MiniLM | 97.76 ± 0.12 | 95.21 ± 0.62 |
+| ruBERT | 97.43 ± 0.36 | 94.83 ± 0.85 |
+| mBERT | 97.40 ± 0.26 | 93.75 ± 1.13 |
+| DistilBERT | 97.10 ± 0.28 | 94.10 ± 1.57 |
+
+### End-to-end cascade
+
+LaBSE with qwen3:14b as the second stage, mean over five seeds in percent (`results/e2e/summary_labse_qwen3_14b.json`):
+
+| Configuration | In-scope accuracy | In-scope escalated | OOS-Gen recall | OOS-Reddit recall | OOS-Adv recall |
+|---|---:|---:|---:|---:|---:|
+| Classifier only | 98.62 | 0.00 | 95.67 | 73.00 | 35.67 |
+| Fixed gate, τ = 0.9 | 98.21 | 2.83 | 94.67 | 89.67 | 63.33 |
+| Calibrated gate, α = 0.05 | 98.00 | 3.84 | 93.66 | 92.67 | 66.33 |
+| LLM only | 92.50 | 100.00 | 93.66 | 95.67 | 80.00 |
+
+The LaBSE models in this evaluation were retrained, so their per-seed values differ from those in the classification table. Standard deviations in `results/e2e/` use *n* − 1.
+
+## Training and evaluation
+
+Scripts overwrite the stored files in `results/` when they are run again.
+
+### Train the classifiers
+
+```bash
+python run_multiseed_baselines.py
+python run_multiseed_baselines.py --model labse
+python train.py --model cnn_bilstm
+python train.py --all
+```
+
+The first command trains all six pretrained baselines with five seeds. `train.py --all` trains the CNN-BiLSTM model and one run of each baseline. Add `--skip_trained` to resume an interrupted run. Checkpoints are saved in `saved_models/`, which is not tracked by Git.
+
+### Evaluate the router
+
+```bash
+python router.py --sweep --stage2_model qwen3:14b
+python router.py --compare_llms --stage2_model qwen3:14b
+python router.py --zero_shot
+python router.py --threshold 0.75 --stage2_model qwen3:14b
+```
+
+### Run the core pipeline
+
+```bash
+python run_all.py --stage2_model qwen3:14b
+python run_all.py --skip_train --stage2_model qwen3:14b
+```
+
+### Additional experiments
+
+| Script | Purpose | Output in `results/` |
+|---|---|---|
+| `ablation_stage2.py` | Ablation of the LLM prompt | `ablation_results.json` |
+| `run_extra_experiments.py` | Confusion matrix, escalation curve, learning curve, architecture and prompt ablations | `extra/` |
+| `run_calibration.py` | Temperature scaling and calibration error | `extra/calibration_*.json` |
+| `run_oos_analysis.py` | OOS detection by subset | `extra/oos_subtype_analysis.json` |
+| `run_cascade_oos.py` | OOS recovery by the cascade | `extra/cascade_oos_recovery.json` |
+| `run_conformal_cascade.py` | Split conformal prediction | `extra/conformal_cascade.json` |
+| `run_cross_domain_transfer.py` | Few-shot transfer to the banking data | `extra/cross_domain_transfer.json` |
+| `run_reproducible_cascade.py` | Cascade experiments with LaBSE as the first stage | `escalation_curve.json`, `extra/` |
+| `run_revision4_experiments.py` | Retrained models and gates by OOS subset | `revision4/` |
+| `run_review_audit.py` | Overlap between training and test data, bootstrap intervals | `extra/revision_results.json` |
+| `run_massive_validation.py` | External validation on MASSIVE (ru-RU); see [corrections](#known-issues-and-corrections) | `extra/massive_validation.json` |
+
+## Repository structure
+
+```text
 .
-├── config.py                         # all hyperparameters and paths
-├── dataset.py                        # dataset loader
-├── model.py                          # CNN-BiLSTM + baseline model definitions
-├── train.py                          # training (Stage 1 + baselines)
-├── run_multiseed_baselines.py        # multi-seed baseline training
-├── stage2_llm.py                     # Ollama LLM fallback (Stage 2)
-├── router.py                         # two-stage router + evaluation
-├── run_threshold_sweep.py            # standalone threshold sweep (tau-based)
-├── ablation_stage2.py                # Stage-2 prompt ablation (Table XI)
-├── run_all.py                        # master runner → core result tables
-├── run_extra_experiments.py          # supplementary experiments 1-6
-├── run_calibration.py                # per-model calibration + reliability diagrams
-├── run_oos_analysis.py               # OOS detection by subtype + threshold sweep
-├── run_cascade_oos.py                # cascade OOS recovery
-├── run_conformal_cascade.py          # split conformal prediction
-├── run_confidence_inversion_study.py # confidence-inversion hypothesis (Section 5.7)
-├── run_massive_validation.py         # external validation on MASSIVE (ru-RU)
-├── run_cross_domain_transfer.py      # transfer vs. from-scratch on RuBanking-400
-├── run_reproducible_cascade.py       # re-run cascade experiments with LaBSE
-├── requirements.txt
-├── run_e2e_all_seeds.py              # end-to-end cascade, 5 seeds
-├── analyse_e2e.py                    # detailed end-to-end analysis
-├── run_revision_experiments.py       # 5-seed calibration and transfer
-├── run_revision4_experiments.py      # 20 retrained models, gates per tier
-├── run_review_audit.py               # train/test overlap audit
-├── data/                             # dataset
-├── saved_models/                     # trained model checkpoints (gitignored, regenerate via Step 2)
-└── results/                          # JSON results + tables
-    └── extra/                        # supplementary-experiment outputs
+├── data/            RuIntent-3k and the banking dataset
+├── gate_audit/      Code and results for "Auditing the Gate"
+├── results/         Stored outputs
+│   ├── e2e/         End-to-end cascade: LLM answers and summaries
+│   ├── extra/       Additional experiments
+│   └── revision4/   Classifier logits and gate results
+├── config.py        Hyperparameters and paths
+├── dataset.py       Dataset loader
+├── model.py         Model definitions
+├── train.py         Classifier training
+├── stage2_llm.py    LLM client for the second stage
+├── router.py        Two-stage router
+└── run_*.py         Experiment scripts
 ```
 
-`saved_models/` is not tracked; regenerate it with Step 2. The files in
-`results/` are outputs of the original runs; scripts overwrite them when re-run.
+## Known issues and corrections
 
-## Produced Tables
+**Conflicting labels.** Four test requests also occur in the training or validation data with a different label:
 
-| Table | Script | Description |
-|-------|--------|-------------|
-| VI    | `train.py` | Classification results (all models) |
-| VII   | `router.py` | OOS detection metrics |
-| VIII  | `router.py --sweep` | Threshold sweep |
-| XI    | `ablation_stage2.py` | Stage-2 prompt ablation |
-| XII   | `router.py --compare_llms` | LLM fallback comparison (qwen3/llama3/mistral) |
+| Test index | Text | Test label | Other label | Other split |
+|---:|---|---|---|---|
+| 7 | Кто создал первый компьютер? | `GetInformation` | `OOS` | Validation |
+| 49 | Почему звезды светят? | `OOS` | `GetInformation` | Train |
+| 207 | Что такое искусственный интеллект? | `GetInformation` | `OOS` | Train |
+| 344 | Напиши письмо другу | `OOS` | `Communication` | Train |
 
-## Stage-2 Models
+The published files keep all 660 test requests. `test_exclusion_label_conflicts.json` lists the three conflicts with the training data. The experiments in `gate_audit/` exclude all four requests and use 656.
 
-Served locally: qwen2.5:3b, qwen2.5:7b, qwen2.5:32b, qwen3:14b, qwen3:30b-a3b
-and qwen3.6:35b-a3b. The end-to-end evaluation uses qwen3:14b and qwen2.5:32b.
+**December 2026 corrections:**
 
-## Corrections (December 2026)
-
-- **MASSIVE results withdrawn.** The earlier `data/ru-RU.jsonl` had wrong intent
-  labels: integer labels were decoded in alphabetical order instead of the
-  dataset's own order. All values computed from it, including the 9.80%
-  weighted F1 and the confidence-inversion study, are invalid. The labels and the script are fixed; the evaluation
-  has not been rerun yet.
+- **MASSIVE results withdrawn.** An earlier version of `data/ru-RU.jsonl` had wrong intent labels, because integer labels were decoded in the wrong order. All values computed from it are invalid, including the weighted F1 of 9.80% and the confidence-inversion study. The labels and the script are fixed, but the evaluation has not been rerun.
 - **Transfer results** now cover five seeds instead of two.
-- **Prompt ablation:** the outdated `results/ablation_results.json` was removed.
-- **End-to-end evaluation** data and scripts were added.
+- **Prompt ablation:** the outdated `results/ablation_results.json` was removed. The reported values are in `results/extra/ablation_fixed.json`.
+- **End-to-end evaluation:** data and scripts were added.
+
+## Citation
+
+If you use the dataset or the code, please cite:
+
+```bibtex
+@article{zaity2027ruintent3k,
+  author  = {Zaity, B. and Drobintsev, P. and Chernoruckiy, I.},
+  title   = {{RuIntent-3k}: A {Russian} Intent Routing Benchmark with Hybrid {LLM} Cascading},
+  journal = {International Journal of Open Information Technologies},
+  volume  = {15},
+  number  = {1},
+  year    = {2027}
+}
+```
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Released under the [MIT License](LICENSE).
+
+## Contact
+
+Bassel Zaity, Peter the Great St. Petersburg Polytechnic University. For questions and bug reports, please open an [issue](https://github.com/BasselZaity/ruintent3k/issues).
